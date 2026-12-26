@@ -9,15 +9,18 @@ import Security
 /// sealed with AES-256-GCM. The key is generated once and kept in the login keychain (this device only),
 /// never on disk next to the data.
 ///
-/// Not for tests and sample data: when another program than the installed app asks for the key, macOS
-/// asks the user for the keychain password.
+/// macOS lets only the build that created the key read it, unless the app is signed with a Developer ID. For any
+/// other build it would ask the user for the keychain password, so every update would begin with that question.
+/// Instead, a new build replaces the key without asking. The files of the build before are then unreadable, and the
+/// phone sends their content again.
+///
+/// Not for tests and sample data: they would replace the key of the installed app.
 enum EncryptedCache {
     private static let keychainService = "com.ardademir.pocketbridge.cache"
     private static let keychainAccount = "cache-key-v1"
 
-    /// Read from the keychain once, on first use. nil = access was refused. The app then goes on without
-    /// the cache until it is started again: asking for every file would mean one password prompt after
-    /// the other.
+    /// Read from the keychain once, on first use. nil = the keychain is locked or does not work. The app then goes on
+    /// without the cache until it is started again.
     private static let key: SymmetricKey? = loadOrCreateKey()
 
     static func save<T: Encodable>(_ value: T, as name: String) {
@@ -46,30 +49,38 @@ enum EncryptedCache {
     }
 
     private static func loadOrCreateKey() -> SymmetricKey? {
-        let query: [String: Any] = [
+        // Deprecated, but the only switch that is known to work for the login keychain.
+        SecKeychainSetUserInteractionAllowed(false)
+        defer { SecKeychainSetUserInteractionAllowed(true) }
+
+        let identity: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: keychainService,
-            kSecAttrAccount as String: keychainAccount,
+            kSecAttrAccount as String: keychainAccount
+        ]
+        let query = identity.merging([
             kSecReturnData as String: true,
             kSecMatchLimit as String: kSecMatchLimitOne
-        ]
+        ]) { $1 }
         var item: CFTypeRef?
-        let status = SecItemCopyMatching(query as CFDictionary, &item)
-        if status == errSecSuccess, let data = item as? Data, data.count == 32 {
+        switch SecItemCopyMatching(query as CFDictionary, &item) {
+        case errSecSuccess:
+            guard let data = item as? Data, data.count == 32 else { return nil }
             return SymmetricKey(data: data)
+        case errSecItemNotFound:
+            break
+        case errSecAuthFailed: // the key of another build
+            guard SecItemDelete(identity as CFDictionary) == errSecSuccess else { return nil }
+        default: // for example a locked keychain: the key may be readable next time
+            return nil
         }
-        // Access denied, or the user cancelled: the key exists and must not be replaced.
-        guard status == errSecItemNotFound else { return nil }
 
         let newKey = SymmetricKey(size: .bits256)
-        let add: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: keychainService,
-            kSecAttrAccount as String: keychainAccount,
+        let add = identity.merging([
             kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly,
             kSecAttrLabel as String: "PocketBridge cache key",
             kSecValueData as String: newKey.withUnsafeBytes { Data($0) }
-        ]
+        ]) { $1 }
         return SecItemAdd(add as CFDictionary, nil) == errSecSuccess ? newKey : nil
     }
 }

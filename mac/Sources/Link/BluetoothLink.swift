@@ -113,6 +113,7 @@ final class BluetoothLink: NSObject {
             }
             self.targetPhone = phone
             self.failedAttempts = 0
+            self.serviceLookup.allowRefresh()
             self.startAttempt(with: phone)
         }
     }

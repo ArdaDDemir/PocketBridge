@@ -2,6 +2,14 @@
 
 The Mac app and the phone app are released together and share one version number.
 
+## 1.0.1
+
+- The Mac finds the phone app also when it was installed after the phone had been paired. Until now, macOS could
+  answer with an old list of the phone's services, and the Mac said *PocketBridge service is not running on the
+  phone* although it was.
+- macOS no longer asks for the keychain password after an update of the Mac app. The phone sends the cached
+  messages, contacts and calls again instead.
+
 ## 1.0.0
 
 The first public release.

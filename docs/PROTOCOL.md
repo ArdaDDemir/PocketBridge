@@ -53,7 +53,9 @@ The phone is the server. It registers an RFCOMM service with these values and wa
 | Service name | `PocketBridge` |
 | Service UUID | `a0a8e3e5-97e3-4ef7-b94e-2d44b8e2c6a0` |
 
-The Mac looks the service up over SDP on the paired phone and connects to the channel it finds.
+The Mac looks the service up over SDP on the paired phone and connects to the channel it finds. While the
+phone is connected, macOS may answer with an old list in which the service is missing. The Mac then closes
+the Bluetooth connection and asks again: once per click on *Connect*, otherwise every 5 minutes at most.
 
 The phone serves one Mac. When a connection arrives, it compares the Bluetooth address with the one
 it has stored:

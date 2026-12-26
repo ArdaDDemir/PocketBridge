@@ -49,7 +49,7 @@ esac
 codesign --verify --deep --strict "$APP" \
     || stop "the signature of the Mac app is not valid. Run sh mac/build_mac.sh again."
 APP_SIGNATURE="$(codesign -dvv "$APP" 2>&1)"
-# After an update with such a signature, macOS would ask everybody again for the permissions and the keychain.
+# After an update with such a signature, macOS would ask everybody again for the permissions.
 case "$APP_SIGNATURE" in
     *"Signature=adhoc"*) stop "the Mac app has only an ad-hoc signature. See the warning of mac/build_mac.sh." ;;
 esac

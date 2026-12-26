@@ -212,7 +212,7 @@ missing.
 | Problem | What to do |
 | --- | --- |
 | The phone is not in the list on the Mac | Pair it in **System Settings → Bluetooth** first, then click refresh |
-| *PocketBridge service is not running on the phone* | Open the phone app and turn on **Bluetooth bridge** |
+| *PocketBridge service is not running on the phone* | Open the phone app and turn on **Bluetooth bridge**, then click **Connect** again. If that does not help, turn Bluetooth off and on again on the phone |
 | *The phone does not know this Mac* | Tap **Pair New Mac** on the phone and click **Connect** within 60 seconds |
 | *The saved Mac identity on the phone is different* | The Mac app's data was reset, or this is another Mac. If that is what you expect, tap **Pair New Mac** and connect again |
 | A security warning about a changed phone identity | Expected after you reinstalled the phone app. Then click **Reset Pinned Phone Identity** on the **Security** page and compare the code again. Otherwise do not connect |

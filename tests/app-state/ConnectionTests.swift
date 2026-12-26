@@ -4,11 +4,17 @@ import IOBluetooth
 // Connecting: the encrypted session, and which phone the Mac trusts. The encryption itself is tested in tests/interop,
 // against the classes of the real phone app.
 
-/// A phone in the Bluetooth settings of the Mac, on which PocketBridge does not run.
+/// A phone in the Bluetooth settings of the Mac. PocketBridge does not run on it, unless a test says so.
 private final class PairedPhone: IOBluetoothDevice {
     /// Keeps every phone until the program ends, for the same reason as `FakeChannel`.
     private static var allPhones: [PairedPhone] = []
     private var address = ""
+    /// Whether PocketBridge runs, and whether macOS knows it: like macOS, the phone answers with the list it made when
+    /// it was last connected.
+    var hasService = false
+    private var isServiceInList = false
+    private var isLinkUp = false
+    private(set) var closedConnections = 0
 
     static func make(address: String) -> PairedPhone {
         let phone = PairedPhone()
@@ -19,8 +25,45 @@ private final class PairedPhone: IOBluetoothDevice {
 
     override var addressString: String! { address }
     /// The answer comes when a test calls `sdpQueryComplete`.
-    override func performSDPQuery(_ target: Any!) -> IOReturn { kIOReturnSuccess }
-    override func getServiceRecord(for uuid: IOBluetoothSDPUUID!) -> IOBluetoothSDPServiceRecord! { nil }
+    override func performSDPQuery(_ target: Any!) -> IOReturn {
+        if !isLinkUp {
+            isLinkUp = true
+            isServiceInList = hasService
+        }
+        return kIOReturnSuccess
+    }
+    override func getServiceRecord(for uuid: IOBluetoothSDPUUID!) -> IOBluetoothSDPServiceRecord! {
+        isServiceInList ? Self.serviceRecord : nil
+    }
+    override func isConnected() -> Bool { isLinkUp }
+    override func closeConnection() -> IOReturn {
+        isLinkUp = false
+        closedConnections += 1
+        return kIOReturnSuccess
+    }
+
+    private static let serviceRecord = ServiceRecord()
+}
+
+/// The entry of PocketBridge in the list of services.
+private final class ServiceRecord: IOBluetoothSDPServiceRecord {
+    override func getRFCOMMChannelID(_ channelID: UnsafeMutablePointer<BluetoothRFCOMMChannelID>!) -> IOReturn {
+        channelID.pointee = 8
+        return kIOReturnSuccess
+    }
+}
+
+/// Looks for the service on a phone whose list was made before `startApp`, and answers the first query.
+private func lookUp(_ phone: PairedPhone, with lookup: ServiceLookup, startApp: Bool) throws -> String {
+    _ = phone.performSDPQuery(nil)
+    phone.hasService = startApp
+    var result: String?
+    lookup.onFound = { _, channel in result = "channel \(channel)" }
+    lookup.onFailed = { _, reason in result = reason }
+    lookup.start(on: phone)
+    lookup.sdpQueryComplete(phone, status: kIOReturnSuccess)
+    try run(until: "the lookup ends") { result != nil }
+    return result ?? ""
 }
 
 func testConnecting() {
@@ -49,6 +92,25 @@ func testConnecting() {
         check("the Mac still waits for the phone chosen now", lookup.isRunning, expected: true)
         lookup.sdpQueryComplete(phone, status: kIOReturnError)
         try run(until: "the answer about that phone ends the lookup") { !lookup.isRunning }
+    }
+
+    test("a phone app that was installed while the phone was connected is found") { _ in
+        let phone = PairedPhone.make(address: "00-00-5e-00-53-03")
+        let lookup = ServiceLookup(timeout: 1, pauseAfterClosing: 0.1)
+        check("the result", try lookUp(phone, with: lookup, startApp: true), expected: "channel 8")
+        check("how often the connection was closed", phone.closedConnections, expected: 1)
+        check("the lookup goes on", lookup.isRunning, expected: false)
+    }
+
+    test("without the phone app, the connection is closed once and not again with every attempt") { _ in
+        let phone = PairedPhone.make(address: "00-00-5e-00-53-04")
+        let lookup = ServiceLookup(timeout: 0.5, pauseAfterClosing: 0.1)
+        let notRunning = L("PocketBridge service is not running on the phone")
+        check("the first result", try lookUp(phone, with: lookup, startApp: false), expected: notRunning)
+        check("the second result", try lookUp(phone, with: lookup, startApp: false), expected: notRunning)
+        check("how often the connection was closed", phone.closedConnections, expected: 1)
+        lookup.allowRefresh() // the user clicks Connect
+        check("the result after the click", try lookUp(phone, with: lookup, startApp: true), expected: "channel 8")
     }
 
     test("the connection is closed at once, because nothing can wait when the app quits") { state in

@@ -122,8 +122,7 @@ For maintainers:
    - The phone app is signed with the release key in `android/signing/`, which `android/create_release_key.sh`
      creates once. Without this key, installed phone apps can never be updated again.
    - The Mac app is signed with the certificate *PocketBridge Local Signing* in the login keychain, or with
-     your Developer ID. After an update with another certificate, every Mac asks again for Bluetooth and for
-     the key of the encrypted caches.
+     your Developer ID. After an update with another certificate, every Mac asks again for Bluetooth.
 3. `sh tools/release.sh` puts the DMG, the APK and their checksums into `build/release/`.
 4. Publish these files as a GitHub release with the tag `v<version>`.
 5. `python3 site/build.py` builds the website and takes the version and file sizes from `build/release/`.

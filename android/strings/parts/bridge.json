@@ -1,0 +1,292 @@
+{
+  "bridge_status_service_off": {
+    "en": "Service off",
+    "tr": "Servis kapalı",
+    "de": "Dienst inaktiv"
+  },
+  "bridge_status_service_stopped": {
+    "en": "Service stopped",
+    "tr": "Servis durduruldu",
+    "de": "Dienst beendet"
+  },
+  "bridge_status_bt_off_auto": {
+    "en": "Bluetooth is off — resumes automatically when it turns back on",
+    "tr": "Bluetooth kapalı — açılınca otomatik devam edecek",
+    "de": "Bluetooth ist aus — wird automatisch fortgesetzt, wenn es wieder an ist"
+  },
+  "bridge_status_fg_permission_error": {
+    "en": "Foreground permission error",
+    "tr": "Ön plan izni hatası",
+    "de": "Fehler bei der Vordergrund-Berechtigung"
+  },
+  "bridge_status_bt_permission_missing": {
+    "en": "Bluetooth permission missing",
+    "tr": "Bluetooth izni eksik",
+    "de": "Bluetooth-Berechtigung fehlt"
+  },
+  "bridge_status_btconnect_permission_missing": {
+    "en": "BLUETOOTH_CONNECT permission missing",
+    "tr": "BLUETOOTH_CONNECT izni eksik",
+    "de": "BLUETOOTH_CONNECT-Berechtigung fehlt"
+  },
+  "bridge_status_no_bt_hardware": {
+    "en": "No Bluetooth hardware",
+    "tr": "Bluetooth donanımı yok",
+    "de": "Keine Bluetooth-Hardware"
+  },
+  "bridge_status_waiting_mac": {
+    "en": "Waiting for the Mac",
+    "tr": "Mac bağlantısı bekleniyor",
+    "de": "Warte auf den Mac"
+  },
+  "bridge_status_handshake": {
+    "en": "TOFU + E2EE handshake: %1$s",
+    "tr": "TOFU + E2EE el sıkışma: %1$s",
+    "de": "TOFU + E2EE-Handshake: %1$s"
+  },
+  "bridge_status_connected": {
+    "en": "Connected (encrypted): %1$s",
+    "tr": "Şifreli Bağlı: %1$s",
+    "de": "Verbunden (verschlüsselt): %1$s"
+  },
+  "bridge_coarse_waiting": {
+    "en": "Waiting for Mac",
+    "tr": "Mac bekleniyor",
+    "de": "Warte auf Mac"
+  },
+  "bridge_coarse_connected": {
+    "en": "Connected to Mac",
+    "tr": "Mac'e bağlı",
+    "de": "Mit Mac verbunden"
+  },
+  "bridge_coarse_bt_off": {
+    "en": "Bluetooth off",
+    "tr": "Bluetooth kapalı",
+    "de": "Bluetooth aus"
+  },
+  "bridge_coarse_permission": {
+    "en": "Permission required",
+    "tr": "İzin gerekli",
+    "de": "Berechtigung erforderlich"
+  },
+  "bridge_allowed_mac_none": {
+    "en": "None · Pair a new Mac for the first connection",
+    "tr": "Yok · İlk bağlantı için 'Yeni Mac eşle'",
+    "de": "Keine · Kopple für die erste Verbindung einen neuen Mac"
+  },
+  "bridge_channel_foreground_name": {
+    "en": "PocketBridge background connection",
+    "tr": "PocketBridge arka plan bağlantısı",
+    "de": "PocketBridge-Hintergrundverbindung"
+  },
+  "bridge_channel_foreground_desc": {
+    "en": "Silent notification that keeps the Mac connection alive. No sound, vibration or badge.",
+    "tr": "Mac bağlantısını açık tutan sessiz bildirim. Ses, titreşim veya rozet yok.",
+    "de": "Stille Benachrichtigung, die die Mac-Verbindung offen hält. Kein Ton, keine Vibration, kein Badge."
+  },
+  "bridge_channel_requests_name": {
+    "en": "Requests from the Mac",
+    "tr": "Mac'ten gelen istekler",
+    "de": "Anfragen vom Mac"
+  },
+  "bridge_channel_requests_desc": {
+    "en": "Links, calls, camera and mirroring that the Mac asks for while the app is in the background.",
+    "tr": "Uygulama arka plandayken Mac'ten gelen bağlantı, arama, kamera ve yansıtma istekleri.",
+    "de": "Links, Anrufe, Kamera und Spiegelung, die der Mac anfordert, während die App im Hintergrund ist."
+  },
+  "bridge_clip_image_label": {
+    "en": "Image from Mac",
+    "tr": "Mac görüntüsü",
+    "de": "Bild vom Mac"
+  },
+  "bridge_clip_file_name": {
+    "en": "Clipboard",
+    "tr": "Pano",
+    "de": "Zwischenablage"
+  },
+  "bridge_err_not_authorized": {
+    "en": "This Mac is not registered. Tap 'Pair New Mac' on the phone.",
+    "tr": "Bu Mac kayıtlı değil. Telefonda 'Yeni Mac Eşle'ye dokunun.",
+    "de": "Dieser Mac ist nicht registriert. Tippe auf dem Smartphone auf „Neuen Mac koppeln“."
+  },
+  "bridge_err_bad_handshake_first": {
+    "en": "The first packet must be key_exchange",
+    "tr": "İlk paket key_exchange olmalı",
+    "de": "Das erste Paket muss key_exchange sein"
+  },
+  "bridge_err_handshake_timeout": {
+    "en": "Handshake timed out",
+    "tr": "El sıkışma zaman aşımı",
+    "de": "Handshake-Timeout"
+  },
+  "bridge_perm_foreground_notif": {
+    "en": "Foreground notifications",
+    "tr": "Ön Plan Bildirimi",
+    "de": "Vordergrund-Benachrichtigungen"
+  },
+  "bridge_perm_notif_access": {
+    "en": "Notification access",
+    "tr": "Bildirim Erişimi",
+    "de": "Benachrichtigungszugriff"
+  },
+  "bridge_perm_sms_read": {
+    "en": "Read SMS",
+    "tr": "SMS Okuma",
+    "de": "SMS lesen"
+  },
+  "bridge_perm_sms_send": {
+    "en": "Send SMS",
+    "tr": "SMS Gönderme",
+    "de": "SMS senden"
+  },
+  "bridge_perm_contacts": {
+    "en": "Contacts",
+    "tr": "Rehber",
+    "de": "Kontakte"
+  },
+  "bridge_perm_call_control": {
+    "en": "Call control",
+    "tr": "Arama Kontrolü",
+    "de": "Anrufsteuerung"
+  },
+  "bridge_selftest_notif_ok": {
+    "en": "Android NotificationListenerService is active; encrypted test notification sent.",
+    "tr": "Android NotificationListenerService aktif; şifreli test bildirimi gönderildi.",
+    "de": "Android NotificationListenerService ist aktiv; verschlüsselte Testbenachrichtigung gesendet."
+  },
+  "bridge_selftest_notif_off": {
+    "en": "The test packet arrived, but Android notification access is off.",
+    "tr": "Test paketi ulaştı ancak Android Bildirim Erişimi kapalı.",
+    "de": "Das Testpaket ist angekommen, aber der Android-Benachrichtigungszugriff ist aus."
+  },
+  "bridge_selftest_sms_detail": {
+    "en": "%1$d SMS/MMS read; SEND_SMS %2$s",
+    "tr": "%1$d SMS/MMS okundu; SEND_SMS %2$s",
+    "de": "%1$d SMS/MMS gelesen; SEND_SMS %2$s"
+  },
+  "bridge_selftest_on": {
+    "en": "on",
+    "tr": "açık",
+    "de": "ein"
+  },
+  "bridge_selftest_off": {
+    "en": "off",
+    "tr": "kapalı",
+    "de": "aus"
+  },
+  "bridge_selftest_sms_error": {
+    "en": "%1$d SMS can be read but the SEND_SMS permission is off",
+    "tr": "%1$d SMS okunabiliyor ama SEND_SMS izni kapalı",
+    "de": "%1$d SMS sind lesbar, aber die SEND_SMS-Berechtigung ist aus"
+  },
+  "bridge_selftest_err_readsms": {
+    "en": "The READ_SMS permission is off",
+    "tr": "READ_SMS izni kapalı",
+    "de": "Die READ_SMS-Berechtigung ist aus"
+  },
+  "bridge_selftest_contacts_detail": {
+    "en": "%1$d+ contacts are accessible",
+    "tr": "%1$d+ rehber kaydına erişilebiliyor",
+    "de": "%1$d+ Kontakte sind abrufbar"
+  },
+  "bridge_selftest_err_contacts": {
+    "en": "The READ_CONTACTS permission is off",
+    "tr": "READ_CONTACTS izni kapalı",
+    "de": "Die READ_CONTACTS-Berechtigung ist aus"
+  },
+  "bridge_selftest_clip_detail": {
+    "en": "Test clipboard written to the phone (%1$s)",
+    "tr": "Telefona test panosu yazıldı (%1$s)",
+    "de": "Test-Zwischenablage auf das Smartphone geschrieben (%1$s)"
+  },
+  "bridge_selftest_err_clipboard": {
+    "en": "Could not get the ClipboardManager",
+    "tr": "ClipboardManager alınamadı",
+    "de": "ClipboardManager konnte nicht abgerufen werden"
+  },
+  "bridge_selftest_bytes_detail": {
+    "en": "%1$d bytes verified",
+    "tr": "%1$d bayt doğrulandı",
+    "de": "%1$d Bytes verifiziert"
+  },
+  "bridge_selftest_err_wifi": {
+    "en": "Wi-Fi unreachable: %1$s",
+    "tr": "Wi-Fi erişilemedi: %1$s",
+    "de": "WLAN nicht erreichbar: %1$s"
+  },
+  "bridge_selftest_caps_detail": {
+    "en": "Browser=%1$s, Camera=%2$s, Media=%3$s, Calls=%4$s, Battery=%5$s",
+    "tr": "Tarayıcı=%1$s, Kamera=%2$s, Medya=%3$s, Arama=%4$s, Pil=%5$s",
+    "de": "Browser=%1$s, Kamera=%2$s, Medien=%3$s, Anrufe=%4$s, Akku=%5$s"
+  },
+  "bridge_selftest_ok": {
+    "en": "OK",
+    "tr": "Tamam",
+    "de": "OK"
+  },
+  "bridge_selftest_missing": {
+    "en": "missing",
+    "tr": "yok",
+    "de": "fehlt"
+  },
+  "bridge_selftest_mirror_ok": {
+    "en": "MediaProjection + remote touch (accessibility) ready",
+    "tr": "MediaProjection + Uzaktan Dokunma (Erişilebilirlik) hazır",
+    "de": "MediaProjection + Fernsteuerung (Bedienungshilfen) bereit"
+  },
+  "bridge_selftest_mirror_viewonly": {
+    "en": "MediaProjection ready; remote touch (accessibility) off (view only)",
+    "tr": "MediaProjection hazır; Uzaktan Dokunma (Erişilebilirlik) kapalı (yalnız izleme)",
+    "de": "MediaProjection bereit; Fernsteuerung (Bedienungshilfen) aus (nur Zuschauen)"
+  },
+  "bridge_selftest_err_unknown": {
+    "en": "Unknown test: %1$s",
+    "tr": "Bilinmeyen test: %1$s",
+    "de": "Unbekannter Test: %1$s"
+  },
+  "bridge_launch_link_title": {
+    "en": "Link from Mac",
+    "tr": "Mac'ten bağlantı",
+    "de": "Link vom Mac"
+  },
+  "bridge_launch_link_text": {
+    "en": "Tap to open on the phone: %1$s",
+    "tr": "Telefonda açmak için dokunun: %1$s",
+    "de": "Zum Öffnen auf dem Smartphone tippen: %1$s"
+  },
+  "bridge_launch_camera_title": {
+    "en": "Photo capture from Mac",
+    "tr": "Mac'ten fotoğraf çekimi",
+    "de": "Fotoaufnahme vom Mac"
+  },
+  "bridge_launch_camera_text": {
+    "en": "Tap to capture with the phone camera and send it to the Mac",
+    "tr": "Telefonun kamerasıyla çekip Mac'e göndermek için dokunun",
+    "de": "Tippe, um mit dem Smartphone ein Foto aufzunehmen und an den Mac zu senden"
+  },
+  "bridge_launch_mirror_title": {
+    "en": "Screen mirroring from Mac",
+    "tr": "Mac'ten ekran yansıtma",
+    "de": "Bildschirmspiegelung vom Mac"
+  },
+  "bridge_launch_mirror_text": {
+    "en": "Tap to mirror the screen to the Mac and allow it",
+    "tr": "Ekranı Mac'e yansıtmak için dokunun ve izin verin",
+    "de": "Tippe, um den Bildschirm auf den Mac zu spiegeln, und erlaube es"
+  },
+  "bridge_launch_call_title": {
+    "en": "Call from Mac",
+    "tr": "Mac'ten arama",
+    "de": "Anruf vom Mac"
+  },
+  "bridge_launch_call_text": {
+    "en": "Tap to call: %1$s",
+    "tr": "Aramak için dokunun: %1$s",
+    "de": "Zum Anrufen tippen: %1$s"
+  },
+  "bridge_sms_timeout_error": {
+    "en": "No confirmation from the network within 2 minutes",
+    "tr": "Şebekeden 2 dakika içinde onay gelmedi",
+    "de": "Keine Bestätigung vom Netz innerhalb von 2 Minuten"
+  }
+}

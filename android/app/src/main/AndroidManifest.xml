@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    What PocketBridge may do on the phone, and which of its parts other apps can reach.
+
+    The permissions come first, grouped by feature. "Asks the user" means that Android shows a dialog and a "no" is
+    fine: only that feature is missing then. Bluetooth is the exception, because the connection to the Mac needs it.
+    Android grants all other permissions when the app is installed.
+
+    Two features need the user's consent in the settings of the phone instead of a permission: the notifications of
+    other apps (PhoneNotificationListener) and remote touch (RemoteInputAccessibilityService).
+
+    android/build_apk.sh replaces versionCode and versionName.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ardademir.pocketbridge"
+    android:versionCode="4"
+    android:versionName="1.0.0">
+
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+
+    <!-- Connection to the Mac (BluetoothBridgeService). The phone is the Bluetooth server, the Mac connects to it. -->
+
+    <!-- For Android 10 and 11. -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <!-- For Android 12 and later. Asks the user, once for both. The app never searches for devices, and
+         neverForLocation declares that it does not use Bluetooth to find out where the phone is. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
+
+    <!-- Staying connected while no screen of the app is open. -->
+
+    <!-- The connection runs in a foreground service. Since Android 14, each type of service has its own permission. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <!-- Connects again after a restart of the phone, if the user has turned that on (BootReceiver). -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Lets the app show the system dialog that exempts it from battery optimization (BackgroundProtection). The user
+         opens it from the main screen. Many phones stop apps in the background without this exemption. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Asks the user (Android 13 and later). For the app's own notifications: the connection is on, an update is
+         ready, or the Mac wants to open something and Android does not let an app in the background do that. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Local network. Files, updates and the mirrored screen go over Wi-Fi, encrypted and directly to the Mac. -->
+
+    <!-- Android demands this for every network connection. The app connects only to the paired Mac, not to a server
+         on the internet: address, port and a one-time key arrive over the encrypted Bluetooth connection. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Is the phone on Wi-Fi? Updates wait until it is. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Screen mirroring (ScreenCaptureService). Android asks the user before every recording. -->
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+    <!-- For the lock that keeps Wi-Fi fast. The app holds it only while it mirrors the screen. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- Messages. Asks the user, once for the three SMS permissions and once for the contacts. -->
+
+    <!-- A new message appears on the Mac at once (SmsReceiver). -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <!-- The Mac shows the conversations, SMS and MMS (SmsHelper). -->
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <!-- The phone sends what the user writes on the Mac (SmsSender). -->
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <!-- Names instead of numbers in messages and calls, and the list of contacts on the Mac (ContactHelper). -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <!-- Calls. Asks the user. -->
+
+    <!-- The Mac shows that the phone rings (CallStateReceiver). -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <!-- The Mac shows the recent calls (CallLogHelper) and who is calling: without this permission, Android does not
+         tell the app the number of a caller. -->
+    <uses-permission android:name="android.permission.READ_CALL_LOG" />
+    <!-- Accept and decline a call on the Mac. -->
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+    <!-- Call a number from the Mac. -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <!-- Photos. Asks the user. The Mac shows the most recent pictures (PhotoHelper). -->
+
+    <!-- For Android 13 and later. -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- For Android 14 and later: the user may allow only some pictures. -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+    <!-- For Android 10 to 12. -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+
+    <!-- Updates of this app (AppUpdater). The Mac app contains the matching version and sends it to the phone. The app
+         installs it only if the checksum is right, and Android only if it is signed with the same key as this app. The
+         user has to allow it in the settings of the phone ("Install unknown apps"). -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- From Android 12 on, the update then installs without asking the user each time. -->
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+
+    <!-- Android 11 and later hide the other apps on the phone. The self-test of the connection asks if there is a
+         browser and a camera app; without these lines the answer would always be no. The Java code for the test
+         "capabilities" has to ask with the same two intents as here. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+    </queries>
+
+    <!-- The parts of the app. With exported="false", other apps cannot reach a part. The comment above each part with
+         exported="true" says who needs to reach it and what keeps all others out.
+
+         allowBackup is off, so the phone does not copy the app's data, which includes the identity of the paired Mac,
+         to a cloud backup. -->
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:localeConfig="@xml/locales_config"
+        android:theme="@style/AppTheme">
+
+        <!-- The main screen. Exported for the launcher. singleTop: a tap on a notification of PocketBridge
+             does not open a second one on top of it. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- "Send to Mac" in the share menu: a link opens on the Mac, other text goes to the clipboard of the Mac, and
+             a file is sent to the Mac.
+             Exported for all apps, because the user can share something from any of them. The app that shares gets
+             nothing back, and nothing is sent while no Mac is connected. -->
+        <activity
+            android:name=".ShareActivity"
+            android:label="@string/share_activity_label"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <!-- The four invisible screens below have an empty taskAffinity, so each opens in a task of its own.
+             Otherwise Android would bring the main screen of PocketBridge to the front along with them. -->
+
+        <!-- Reads the clipboard for the Mac and closes at once. Android shows the clipboard only to the app in front,
+             so this has to be a screen, although it is invisible. ClipboardTileService opens it, and so does
+             RemoteInputAccessibilityService for the live clipboard. -->
+        <activity
+            android:name=".ClipboardTrampolineActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Takes a photo for the Mac with the camera app of the phone. That needs no camera permission. -->
+        <activity
+            android:name=".CameraCaptureActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Lets Android ask the user if the screen may be recorded, and starts ScreenCaptureService after a yes. -->
+        <activity
+            android:name=".ScreenMirrorActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Opens a web link or starts a call for the Mac, and refuses everything else. Android lets an app open other
+             apps from a screen, but not from a service in the background; that is why this invisible screen exists. -->
+        <activity
+            android:name=".MacLaunchActivity"
+            android:exported="false"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- Android reports here whether the parts of an SMS from the Mac were sent. -->
+        <receiver
+            android:name=".SmsSentReceiver"
+            android:exported="false" />
+
+        <!-- The connection to the Mac. -->
+        <service
+            android:name=".BluetoothBridgeService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+
+        <!-- Records the screen and sends the video to the Mac. -->
+        <service
+            android:name=".ScreenCaptureService"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+
+        <!-- Passes the notifications of other apps on to the Mac. The access to notifications also covers the media
+             player on the Mac (MediaMonitor). Off until the user allows it in the settings of the phone.
+             Exported for Android itself, which connects to it. The permission below keeps all other apps out. -->
+        <service
+            android:name=".PhoneNotificationListener"
+            android:label="@string/notif_listener_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!-- The tile "Send clipboard to Mac" in the quick settings.
+             Exported for Android itself, which connects to it. The permission below keeps all other apps out. -->
+        <service
+            android:name=".ClipboardTileService"
+            android:label="@string/tile_label"
+            android:icon="@drawable/ic_stat_pocketbridge"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <!-- Taps, swipes and types for the Mac, but only while the screen is mirrored, and notices that something was
+             copied (live clipboard). Optional, and off until the user allows it in the settings of the phone.
+             Exported for Android itself, which connects to it. The permission below keeps all other apps out. -->
+        <service
+            android:name=".RemoteInputAccessibilityService"
+            android:label="@string/accessibility_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!-- Starts the connection after a restart of the phone (if the user has turned that on) and after an update of
+             this app (if it was running before).
+             Exported for Android, which sends both messages. It does not let any other app send them. -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Android reports here how the installation of an update went. -->
+        <receiver
+            android:name=".UpdateStatusReceiver"
+            android:exported="false" />
+
+        <!-- Lends single files to other apps, read-only: an update to the installer of Android, and a picture that was
+             copied on the Mac to the app where the user pastes it. grantUriPermissions allows this for one file at a
+             time, although the provider itself is closed. -->
+        <provider
+            android:name=".SharedFileProvider"
+            android:authorities="com.ardademir.pocketbridge.files"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- Passes a new SMS on to the Mac.
+             Exported for the telephony service of Android, which sends the message. Only the system can hold
+             BROADCAST_SMS, so no other app can fake a message. The high priority asks for the message early. -->
+        <receiver
+            android:name=".SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Tells the Mac that the phone rings, that a call has started or that it is over.
+             Exported for Android, which sends this message. It does not let any other app send it. -->
+        <receiver
+            android:name=".CallStateReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>

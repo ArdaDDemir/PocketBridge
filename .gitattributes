@@ -1,0 +1,21 @@
+# Text files keep LF line endings everywhere, so that the shell scripts run on every system.
+* text=auto eol=lf
+*.sh text eol=lf
+
+# Binary files: no line ending conversion and no text diff.
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.ttf binary
+*.woff2 binary
+
+# Generated files: GitHub leaves them out of the language statistics and folds them in diffs. They are made by
+# brand/gen_assets.py, tools/site_shots.py, tools/phone_shots.sh and tools/readme_images.py.
+docs/images/** linguist-generated
+site/src/assets/** linguist-generated
+brand/out/** linguist-generated
+android/app/src/main/res/drawable/ic_launcher_*.xml linguist-generated
+android/app/src/main/res/drawable/ic_stat_pocketbridge.xml linguist-generated
+android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml linguist-generated

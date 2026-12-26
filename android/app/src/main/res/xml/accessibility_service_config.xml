@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    What RemoteInputAccessibilityService may see and do after the user has turned it on. Android would let a service
+    with these settings read everything on the screen; this one uses them only for the following.
+
+    accessibilityEventTypes: notice that something was copied in another app, for the live clipboard.
+        typeViewClicked: a tap on a "Copy" button
+        typeNotificationStateChanged: a short message such as "Copied to clipboard"
+        typeWindowStateChanged: the clipboard preview of Android 13 and later
+    canPerformGestures: tap and swipe for the mirroring window on the Mac, only while the screen is mirrored.
+    canRetrieveWindowContent: find the text field that has the focus, to type into it from the Mac.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeViewClicked|typeNotificationStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canPerformGestures="true"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_description"
+    android:notificationTimeout="100" />

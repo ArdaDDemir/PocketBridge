@@ -1,0 +1,32 @@
+{
+  "app_name": {
+    "en": "PocketBridge",
+    "tr": "PocketBridge",
+    "de": "PocketBridge"
+  },
+  "notif_listener_label": {
+    "en": "PocketBridge notification access",
+    "tr": "PocketBridge bildirim erişimi",
+    "de": "PocketBridge-Benachrichtigungszugriff"
+  },
+  "accessibility_label": {
+    "en": "PocketBridge live clipboard and remote touch",
+    "tr": "PocketBridge canlı pano ve uzaktan dokunma",
+    "de": "PocketBridge Live-Zwischenablage und Fernsteuerung"
+  },
+  "accessibility_description": {
+    "en": "Sends text and images you copy to your Mac instantly. To notice that you copied something, it looks at the label of the button you tap and at short messages such as “Copied”. While screen mirroring is on, it relays taps, swipes and typing from your Mac, and reads the text field you are typing in. It never records the screen and saves none of this.",
+    "tr": "Kopyaladığınız metinleri ve görselleri anında Mac'e gönderir. Bir şey kopyaladığınızı anlamak için dokunduğunuz düğmenin yazısına ve “Kopyalandı” gibi kısa iletilere bakar. Ekran yansıtma açıkken Mac'ten dokunma, kaydırma ve yazmayı iletir; bu sırada yazdığınız metin alanını okur. Ekranı asla kaydetmez ve bunların hiçbirini saklamaz.",
+    "de": "Sendet kopierte Texte und Bilder sofort an deinen Mac. Um zu erkennen, dass du etwas kopiert hast, prüft er die Beschriftung der Taste, auf die du tippst, und kurze Meldungen wie „Kopiert“. Bei aktiver Bildschirmspiegelung leitet er Tippen, Wischen und Texteingaben vom Mac weiter und liest dabei das Textfeld, in das du schreibst. Der Bildschirm wird nie aufgezeichnet, und nichts davon wird gespeichert."
+  },
+  "share_activity_label": {
+    "en": "Send to Mac (PocketBridge)",
+    "tr": "Mac'e Gönder (PocketBridge)",
+    "de": "An Mac senden (PocketBridge)"
+  },
+  "tile_label": {
+    "en": "Send clipboard to Mac",
+    "tr": "Panoyu Mac'e gönder",
+    "de": "Zwischenablage an Mac senden"
+  }
+}

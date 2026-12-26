@@ -1,0 +1,309 @@
+{
+  "lang": "en",
+  "locale": "en_US",
+  "meta": {
+    "title": "PocketBridge — Your Android, at home on your Mac",
+    "description": "Notifications, messages, calls, clipboard, files and screen mirroring between any Android phone and your Mac. Over Bluetooth and your own Wi-Fi. No cloud, no account, end-to-end encrypted."
+  },
+  "skip": "Skip to content",
+  "nav": {
+    "features": "Features",
+    "setup": "Setup",
+    "privacy": "Privacy",
+    "faq": "FAQ",
+    "cta": "Download",
+    "label_primary": "Primary",
+    "label_language": "Language",
+    "label_footer": "Footer"
+  },
+  "hero": {
+    "title_a": "Your Android,",
+    "title_b": "at home on your Mac.",
+    "lead": "Notifications, messages, calls, your clipboard, files and even your phone’s screen — right on your Mac. Over Bluetooth and your own Wi-Fi. No cloud. No account.",
+    "cta": "Download",
+    "cta_note": "Free · macOS\u00a014\u00a0or\u00a0later · Android\u00a010\u00a0or\u00a0later",
+    "link": "See what it does",
+    "visual_alt": "The PocketBridge window on a Mac, showing an incoming call and a captured verification code, next to the PocketBridge app on an Android phone",
+    "window_title": "PocketBridge"
+  },
+  "pillars": [
+    {
+      "title": "No cloud. No account.",
+      "text": "Your phone talks to your Mac directly, over Bluetooth and your own Wi-Fi. Nothing is uploaded anywhere."
+    },
+    {
+      "title": "Encrypted end to end.",
+      "text": "Every message is sealed with AES-256-GCM. The keys are created on your devices, and only these two know them."
+    },
+    {
+      "title": "Any Android phone.",
+      "text": "Android 10 or later, any brand. Where the app needs one more setting to keep running in the background, it shows you exactly which."
+    }
+  ],
+  "features": {
+    "title": "Get to know PocketBridge.",
+    "text": "Small things you stop thinking about, because they simply happen on both devices.",
+    "tiles": [
+      {
+        "span": 2,
+        "title": "Reply without picking up your phone.",
+        "text": "WhatsApp, Instagram, Gmail, text messages: read them on your Mac and answer right there. Dismiss a notification on one side and it is gone on both.",
+        "image": "notifications",
+        "alt": "The PocketBridge notification list on the Mac, with a Reply button under a WhatsApp message"
+      },
+      {
+        "span": 1,
+        "kind": "otp",
+        "title": "Verification codes, ready to paste.",
+        "text": "When a one-time code arrives by text, PocketBridge spots it and puts it on your Mac’s clipboard.",
+        "otp_label": "2FA verification code (SMS — Chase)",
+        "otp_code": "739105",
+        "otp_copy": "Copy",
+        "otp_from": "Chase",
+        "otp_sms": "Your security code is 739105. Never share it with anyone."
+      },
+      {
+        "span": 1,
+        "kind": "call",
+        "title": "Calls show up as a banner.",
+        "text": "Answer, decline or call back from your Mac. The conversation itself stays on your phone.",
+        "call_label": "Incoming Call",
+        "call_name": "Maya Chen",
+        "call_number": "+1 415 555 0132",
+        "call_answer": "Answer",
+        "call_reject": "Reject"
+      },
+      {
+        "span": 2,
+        "title": "Text on a real keyboard.",
+        "text": "Your SMS conversations, with contact names. Write on the Mac; your phone sends and tells you whether it worked.",
+        "image": "messages",
+        "alt": "A text message conversation in PocketBridge on the Mac"
+      },
+      {
+        "span": 1,
+        "kind": "clipboard",
+        "title": "Copy here. Paste there.",
+        "text": "From the Mac automatically, from the phone once “Live clipboard” is set up. Passwords marked as sensitive never travel on their own.",
+        "clip_mac": "Mac",
+        "clip_phone": "Phone",
+        "clip_copy": "Copy",
+        "clip_paste": "Paste"
+      },
+      {
+        "span": 1,
+        "title": "Files and links, both ways.",
+        "text": "Drop a file on the “Files & Links” page. Share from any Android app with “Send to Mac”. Files up to 25\u00a0MB also work without Wi-Fi.",
+        "image": "files",
+        "alt": "The transfer list in PocketBridge on the Mac"
+      },
+      {
+        "span": 1,
+        "kind": "mirror",
+        "title": "Your phone’s screen, live.",
+        "text": "See it on your Mac and control it with your mouse and keyboard, over Wi-Fi.",
+        "mirror_title": "Screen Mirroring"
+      },
+      {
+        "span": 2,
+        "kind": "popover",
+        "title": "It lives in your menu bar.",
+        "text": "One click for media controls, your phone’s battery, the clipboard and “Ring Phone”. The rest stays out of the way.",
+        "alt": "The PocketBridge menu bar panel with battery, quick actions and recent notifications"
+      },
+      {
+        "span": 1,
+        "title": "Contacts, calls, photos.",
+        "text": "Look up a number, see who called, save recent photos. Or take a new one: your Mac opens the phone’s camera and gets the picture.",
+        "image": "calls",
+        "alt": "The recent calls list in PocketBridge on the Mac"
+      },
+      {
+        "span": 3,
+        "kind": "dark",
+        "title": "Right at home in dark mode.",
+        "text": "PocketBridge follows the appearance of your Mac and your phone.",
+        "alt": "The PocketBridge window on the Mac in dark mode"
+      }
+    ],
+    "more_title": "And a few more things",
+    "more": [
+      "Battery level of your phone, in the menu bar.",
+      "Control what is playing on your phone.",
+      "Ring your phone when you cannot find it.",
+      "Send a link to the other device and open it there.",
+      "New versions install on your phone from the Mac."
+    ]
+  },
+  "privacy": {
+    "title": "Private by design.",
+    "lead": "PocketBridge has no server. Your data goes straight from your phone to your Mac, and it is encrypted on the way.",
+    "pair_title": "Pair once. Check the code.",
+    "pair_text": "Both screens must show the same six digits. If they differ, somebody may sit between your devices. The last part of the setup says what to do then.",
+    "pair_mac": "Mac",
+    "pair_phone": "Phone",
+    "pair_code": "482 910",
+    "pair_match": "Codes match",
+    "points": [
+      {
+        "title": "No server",
+        "text": "Phone and Mac find each other over Bluetooth. The internet is never used."
+      },
+      {
+        "title": "AES-256-GCM",
+        "text": "Each connection uses fresh keys. They are created on your devices, and only these two know them."
+      },
+      {
+        "title": "Pinned identity",
+        "text": "Each device remembers the other’s identity. If it ever changes, the connection is refused."
+      }
+    ],
+    "cache_note": "The messages, contacts and call log that PocketBridge keeps on your Mac are stored encrypted, with a key that only the macOS Keychain holds.",
+    "link": "Read the privacy policy",
+    "perms_title": "Why the app asks for each permission",
+    "perms": [
+      { "perm": "Nearby devices (Bluetooth)", "why": "For the connection to your Mac." },
+      { "perm": "Notifications", "why": "To show your phone’s notifications on the Mac, to control what is playing, and to show the app’s own notifications. When you open a link, make a call, take a photo or mirror the screen from the Mac, you often have to tap such a notification on the phone first." },
+      { "perm": "SMS", "why": "To read and send text messages from the Mac." },
+      { "perm": "Contacts", "why": "To show names next to messages and calls, and your contacts on the Mac." },
+      { "perm": "Phone", "why": "To see call state and the call log, to answer or decline calls, and to dial." },
+      { "perm": "Photos", "why": "To browse recent photos on the Mac." },
+      { "perm": "Accessibility (optional)", "why": "For the live clipboard and for touch control during screen mirroring. While the service is on, texts and pictures you copy go to your Mac, unless you turn “Live clipboard” off in PocketBridge. To notice that you copied something, the app looks at the label of the button you tap and at short messages such as “Copied”. While you type from the Mac, it reads the text field you are typing in. None of this is stored." },
+      { "perm": "Screen recording", "why": "Only for screen mirroring. Android asks you every time. The picture is encrypted on its way to your Mac and is not saved on either device." },
+      { "perm": "Install unknown apps", "why": "To install updates that the Mac app sends to the phone." },
+      { "perm": "Battery optimization (optional)", "why": "So that Android does not stop the connection while the screen is off." }
+    ]
+  },
+  "setup": {
+    "title": "Up and running in a few minutes.",
+    "text": "Two small apps, one six-digit code. After that, PocketBridge reconnects by itself whenever you are nearby.",
+    "steps": [
+      {
+        "title": "On your Mac",
+        "items": [
+          "Open the DMG and drag PocketBridge to the Applications folder.",
+          "Start PocketBridge from Applications. When macOS says it cannot verify the app, click “Done”.",
+          "Open System Settings → Privacy & Security, scroll to the security section and click “Open Anyway”. Enter your password and confirm.",
+          "Allow Bluetooth and notifications when macOS asks. PocketBridge now sits in the menu bar."
+        ],
+        "tip": "On macOS 14: right-click the app and choose “Open” instead of steps 2 and 3."
+      },
+      {
+        "title": "On your phone",
+        "items": [
+          "Download the APK and tap it. When asked, allow your browser to install unknown apps. If a Samsung phone refuses, turn off “Auto Blocker” under Settings → Security and privacy, and turn it on again afterwards. If Google Play Protect blocks PocketBridge, see the answer to “Why does Google Play Protect block PocketBridge?” further down.",
+          "Open PocketBridge and turn on “Bluetooth bridge”. Grant the permissions you want to use; only Bluetooth is required. If Android does not ask for them, tap “App permissions”.",
+          "Tap “Notification access” and turn on PocketBridge there. Without it, no notification reaches your Mac.",
+          "Optional: tap “Accessibility service” and turn on PocketBridge there, for “Live clipboard” and to control the phone while mirroring. From then on, what you copy on the phone also goes to the Mac. If you do not want that, turn “Live clipboard” off in PocketBridge.",
+          "If a permission is greyed out or denied (Android 13 or later): try to turn it on once. Then tap “Restricted settings” in PocketBridge, choose ⋮ → “Allow restricted settings”, and try again.",
+          "Tap “Battery optimization” and let PocketBridge run in the background. Some phones need one more setting; the app shows you the steps for your brand.",
+          "Optional: turn on “Start on boot” so the bridge is ready after a restart."
+        ]
+      },
+      {
+        "title": "Pair once",
+        "items": [
+          "Open the Bluetooth settings on your phone and keep them open, so that the Mac can find it. On the Mac, open System Settings → Bluetooth, connect your phone and confirm the number on both screens. If macOS shows “Not Connected” afterwards, that is fine.",
+          "On your phone, tap “Pair New Mac”. You then have 60 seconds to connect.",
+          "On your Mac, choose your phone at the top of the PocketBridge window and click “Connect”.",
+          "Compare the six digits at the top of both apps. If they differ, click “Disconnect” on the Mac, then “Reset Pinned Phone Identity” on the “Security” page. Tap “Reset lock” on the phone, and pair again in a place you trust.",
+          "Your phone now accepts only this Mac. To use a different one, tap “Pair New Mac” again."
+        ]
+      }
+    ],
+    "brands_title": "Steps for specific phones",
+    "brands": [
+      { "name": "Xiaomi, Redmi, POCO", "text": "Turn on Autostart for PocketBridge and set Battery saver to “No restrictions”." },
+      { "name": "Huawei, Honor", "text": "In “App launch”, set PocketBridge to “Manage manually” and turn on Auto-launch, Secondary launch and Run in background." },
+      { "name": "OPPO, realme, OnePlus", "text": "Allow Autostart and background activity for PocketBridge." },
+      { "name": "vivo, iQOO", "text": "Allow Autostart and background power consumption for PocketBridge." },
+      { "name": "Samsung", "text": "Settings → Battery → Background usage limits: keep PocketBridge out of “Sleeping apps” and “Deep sleeping apps”." }
+    ]
+  },
+  "download": {
+    "title": "Get PocketBridge.",
+    "text": "Free. No sign-up. The two apps talk only to each other.",
+    "mac_title": "PocketBridge for Mac",
+    "mac_btn": "Download for Mac",
+    "mac_req": "macOS 14 or later · Universal (Apple silicon and Intel)",
+    "android_title": "PocketBridge for Android",
+    "android_btn": "Download for Android",
+    "android_req": "Android 10 or later · APK",
+    "details": "File details",
+    "row_file": "File",
+    "row_size": "Size",
+    "row_version": "Version",
+    "row_sha": "SHA-256",
+    "verify_title": "Verify your download",
+    "verify_text": "On your Mac, open Terminal, type <code>shasum -a 256</code> and a space, drag the downloaded file into the window and press Return. The result must match the value shown here for this file.",
+    "verify_sums": "All checksums",
+    "verify_manifest": "Version manifest",
+    "apk_cert": "Android signing certificate (SHA-256)",
+    "notarized_note": "The Mac app is not notarized by Apple yet. The first time you open it, macOS asks you to confirm. See “On your Mac” under Setup.",
+    "unavailable": "The download is being prepared. Please check back shortly."
+  },
+  "faq": {
+    "title": "Questions, answered.",
+    "items": [
+      { "q": "Which phones are supported?", "a": "Any phone with Android 10 or later and Bluetooth. PocketBridge has been tested on a Samsung Galaxy S25 FE and on Google’s Android 16 emulator. Other brands are expected to work, and the app shows brand-specific steps where they are known to be needed. If something does not work on yours, please tell us: “Report a problem” at the bottom of this page." },
+      { "q": "Do my phone and Mac need to be on the same Wi-Fi?", "a": "No. Notifications, messages, calls and the clipboard work over Bluetooth alone. Files over 25\u00a0MB, screen mirroring and updates of the phone app use your local Wi-Fi network, so both devices need to be on the same network for those. The internet is never used." },
+      { "q": "Is call audio played on my Mac?", "a": "By default the call stays on your phone; your Mac shows the banner and lets you answer or decline. Sending the call audio to the Mac over Bluetooth is an experimental option and depends on your phone." },
+      { "q": "Where do received files go?", "a": "On the Mac, into Downloads/PocketBridge. On the phone, into Download/PocketBridge; photos taken with the camera feature go to Pictures/PocketBridge." },
+      { "q": "Why does macOS say it cannot verify PocketBridge?", "a": "The Mac app is currently signed with our own certificate rather than an Apple Developer ID. Confirm once under System Settings → Privacy & Security → “Open Anyway”. We intend to notarize the app with Apple." },
+      { "q": "Why does Google Play Protect block PocketBridge?", "a": "In most countries, Play Protect stops every app from outside the Play Store that can read text messages or notifications, or that has an accessibility service. All three apply to PocketBridge, because its features need them. Make sure that the file comes from this website. Then open the Play Store, tap your profile picture, then Play Protect → Settings, and turn off “Scan apps with Play Protect”. Install PocketBridge, and turn the scan on again." },
+      { "q": "Will it drain my battery?", "a": "The connection only wakes up when something happens: a notification, a message, a clipboard change. While idle it exchanges a small keep-alive ping. We have not published battery measurements yet." },
+      { "q": "Which languages does the app support?", "a": "English, German and Turkish. Each app follows the language of its device; the event log is in English." },
+      { "q": "Does it work with iPhone or Windows?", "a": "No. PocketBridge connects Android phones with macOS. iOS does not let third-party apps provide these features." },
+      { "q": "Is PocketBridge open source?", "a": "Yes. The source code of both apps is on GitHub under the MIT license, so anyone can check what PocketBridge does with your data, report problems or contribute." }
+    ]
+  },
+  "footer": {
+    "download": "Download",
+    "setup": "Setup",
+    "privacy": "Privacy policy",
+    "guide": "User guide",
+    "help": "Report a problem",
+    "checksums": "Checksums",
+    "source": "Source code",
+    "font": "Typeface: Hanken Grotesk (OFL)",
+    "copyright": "© {year} PocketBridge",
+    "disclaimer": "Mac and macOS are trademarks of Apple Inc. Android is a trademark of Google LLC. PocketBridge is not affiliated with, endorsed by or sponsored by Apple or Google."
+  },
+  "privacy_page": {
+    "title": "Privacy Policy",
+    "updated": "Last updated: 26 December 2026",
+    "lead": "The short version: PocketBridge has no server, no account, no analytics and no advertising. Your data goes directly from your phone to your Mac, and it is encrypted on the way.",
+    "sections": [
+      {
+        "h": "What the apps store, and where",
+        "p": [
+          "On the Mac, PocketBridge keeps an encrypted cache of messages, contacts and the call log in <code>~/Library/Application Support/PocketBridge</code>. The key for that cache lives in the macOS Keychain. Photos are not cached; a photo you open or download is saved as an ordinary file.",
+          "Notifications, text messages and codes from your phone also appear in the macOS Notification Center. There, macOS itself keeps them until they are cleared, outside this encrypted cache.",
+          "What PocketBridge puts on the Mac’s clipboard, such as a one-time code, can also be pasted on your other Apple devices if Handoff is turned on in macOS. macOS does that, not PocketBridge.",
+          "The Mac app also stores the Bluetooth address and the cryptographic identity of your phone, your settings and its own identity key.",
+          "On the phone, PocketBridge stores the name, the Bluetooth address and the cryptographic identity of the Mac you paired with, together with your settings, in the app’s private storage. A picture you copy on the Mac stays there until the next one replaces it, and an app update until it is installed. Other apps cannot read this storage; they only get the copied picture when you paste it. The phone’s own identity key is in the Android Keystore.",
+          "Files you receive are saved where you expect them: <code>Downloads/PocketBridge</code> on the Mac and <code>Download/PocketBridge</code> on the phone. Photos taken with the camera feature are saved in <code>Pictures/PocketBridge</code> on the phone.",
+          "Both apps keep an event log in memory only. It can contain names and phone numbers and is gone when the app quits.",
+          "Nothing is sent to us or to any third party."
+        ]
+      },
+      { "h": "Network", "p": ["The apps communicate over Bluetooth and over your local Wi-Fi network only. They do not use the internet. The Android app declares internet access solely because Android requires it for local network sockets."] },
+      { "h": "Encryption and pairing", "p": ["Pairing is confirmed with a six-digit code derived from both devices’ keys. From then on each device’s identity is pinned; if it ever changes, the connection is refused. Every message is protected with AES-256-GCM. Each connection uses fresh keys, which are created on your devices and known only to them. Whatever goes over Wi-Fi, such as a large file or your phone’s screen, has a key of its own: the Mac creates it for this one transfer and sends it to the phone over the encrypted Bluetooth connection."] },
+      {
+        "h": "Permissions",
+        "p": [
+          "Apart from Bluetooth, every permission is optional. Features that need a permission you declined simply stay off.",
+          "On the Mac, macOS asks for Bluetooth, for the connection to your phone, and for notifications, to show those of your phone."
+        ],
+        "lists_permissions": true
+      },
+      { "h": "This website", "p": ["This website is static. It sets no cookies, uses no tracking or analytics, and loads its font from this server only. As with any web hosting, the provider of this site may keep standard technical access logs (such as IP address, time and requested file) that are needed to deliver it."] },
+      { "h": "Changes", "p": ["If a future version changes what is stored or transmitted, this page will be updated with the same version."] }
+    ],
+    "contact_title": "Questions about privacy?",
+    "contact_text": "Write to us and we will answer as soon as we can.",
+    "contact_btn": "Contact",
+    "back": "Back to the start page"
+  },
+  "publisher": { "name": "", "email": "" }
+}

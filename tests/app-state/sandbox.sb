@@ -1,0 +1,34 @@
+; What the tests in this folder may not do. They run the code of the app on the computer of somebody who may be using
+; PocketBridge. With these rules, a mistake ends in a failed test; without them, it could ask for the password of the
+; keychain, replace what is on the clipboard, or change files.
+;
+; tests/run.sh passes FOLDER, the temporary folder of this suite.
+
+(version 1)
+(allow default)
+
+; The keychain, which has the key of the app's cache.
+(deny mach-lookup
+    (global-name "com.apple.SecurityServer")
+    (global-name "com.apple.securityd.xpc")
+    (global-name "com.apple.security.agent"))
+
+; The clipboard.
+(deny mach-lookup (global-name "com.apple.pasteboard.1"))
+
+; Bluetooth. The tests have a phone of their own.
+(deny mach-lookup (global-name-regex #"[Bb]luetooth"))
+
+; Files outside the folder. The exception is the temporary folder of macOS: the app collects files there that are still
+; arriving from the phone, and macOS prepares files there that are to be replaced in one step.
+(deny file-write*)
+(allow file-write*
+    (subpath (param "FOLDER"))
+    (regex #"^/private/var/folders/[^/]+/[^/]+/T/")
+    (literal "/dev/null"))
+
+; The service that saves settings. It is a program of its own, so the rule for files does not hold for it, and it would
+; save them in the real home folder. Without it, they stay in memory.
+(deny mach-lookup
+    (global-name "com.apple.cfprefsd.agent")
+    (global-name "com.apple.cfprefsd.daemon"))

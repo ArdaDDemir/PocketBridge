@@ -1,0 +1,309 @@
+{
+  "lang": "tr",
+  "locale": "tr_TR",
+  "meta": {
+    "title": "PocketBridge — Android’iniz, Mac’inizde",
+    "description": "Herhangi bir Android telefon ile Mac’iniz arasında bildirimler, mesajlar, aramalar, pano, dosyalar ve ekran yansıtma. Bluetooth ve kendi Wi-Fi ağınız üzerinden. Bulut yok, hesap yok, uçtan uca şifreli."
+  },
+  "skip": "İçeriğe atla",
+  "nav": {
+    "features": "Özellikler",
+    "setup": "Kurulum",
+    "privacy": "Gizlilik",
+    "faq": "SSS",
+    "cta": "İndir",
+    "label_primary": "Ana menü",
+    "label_language": "Dil",
+    "label_footer": "Alt bilgi"
+  },
+  "hero": {
+    "title_a": "Android’iniz,",
+    "title_b": "Mac’inizde.",
+    "lead": "Bildirimler, mesajlar, aramalar, panonuz, dosyalar, hatta telefonunuzun ekranı — artık Mac’inizde. Bluetooth ve kendi Wi-Fi ağınız üzerinden. Bulut yok. Hesap yok.",
+    "cta": "İndir",
+    "cta_note": "Ücretsiz · macOS\u00a014\u00a0ve\u00a0üzeri · Android\u00a010\u00a0ve\u00a0üzeri",
+    "link": "Neler yapabildiğini görün",
+    "visual_alt": "Mac’te PocketBridge penceresi: gelen arama ve yakalanan doğrulama kodu; yanında Android telefonda PocketBridge uygulaması",
+    "window_title": "PocketBridge"
+  },
+  "pillars": [
+    {
+      "title": "Bulut yok. Hesap yok.",
+      "text": "Telefonunuz Mac’inizle doğrudan konuşur: Bluetooth ve kendi Wi-Fi ağınız üzerinden. Hiçbir şey hiçbir yere yüklenmez."
+    },
+    {
+      "title": "Uçtan uca şifreli.",
+      "text": "Her mesaj AES-256-GCM ile mühürlenir. Anahtarlar cihazlarınızda oluşturulur ve onları yalnızca bu iki cihaz bilir."
+    },
+    {
+      "title": "Her Android telefon.",
+      "text": "Android 10 ve üzeri, her marka. Uygulamanın arka planda çalışması için ek bir ayar gerekiyorsa uygulama size hangisi olduğunu gösterir."
+    }
+  ],
+  "features": {
+    "title": "PocketBridge’i tanıyın.",
+    "text": "Artık aklınıza bile gelmeyecek küçük işler; çünkü iki cihazda da kendiliğinden olup biter.",
+    "tiles": [
+      {
+        "span": 2,
+        "title": "Telefonunuza uzanmadan yanıtlayın.",
+        "text": "WhatsApp, Instagram, Gmail, SMS: Mac’inizden okuyun, oradan yanıtlayın. Bir cihazda kapattığınız bildirim diğerinden de kaybolur.",
+        "image": "notifications",
+        "alt": "Mac’te PocketBridge bildirim listesi; bir WhatsApp mesajının altında Yanıtla düğmesi"
+      },
+      {
+        "span": 1,
+        "kind": "otp",
+        "title": "Doğrulama kodları, yapıştırmaya hazır.",
+        "text": "Tek kullanımlık bir kod SMS ile geldiğinde PocketBridge onu yakalar ve Mac’inizin panosuna koyar.",
+        "otp_label": "2FA Doğrulama Kodu (SMS — Garanti BBVA)",
+        "otp_code": "739105",
+        "otp_copy": "Kopyala",
+        "otp_from": "Garanti BBVA",
+        "otp_sms": "Güvenlik kodunuz 739105. Kimseyle paylaşmayın."
+      },
+      {
+        "span": 1,
+        "kind": "call",
+        "title": "Aramalar ekranınızda belirir.",
+        "text": "Mac’inizden cevaplayın, reddedin ya da geri arayın. Görüşme telefonda sürer.",
+        "call_label": "Gelen Arama",
+        "call_name": "Ayşe Yılmaz",
+        "call_number": "+90 532 000 00 12",
+        "call_answer": "Cevapla",
+        "call_reject": "Reddet"
+      },
+      {
+        "span": 2,
+        "title": "Gerçek bir klavyeyle yazın.",
+        "text": "SMS sohbetleriniz, kişi adlarıyla. Mac’te yazın; telefonunuz göndersin ve gönderilip gönderilmediğini bildirsin.",
+        "image": "messages",
+        "alt": "Mac’te PocketBridge içinde bir mesajlaşma"
+      },
+      {
+        "span": 1,
+        "kind": "clipboard",
+        "title": "Burada kopyalayın. Orada yapıştırın.",
+        "text": "Mac’ten otomatik, telefondan ise “Canlı pano” ayarlandıktan sonra. Hassas olarak işaretlenen parolalar asla kendiliğinden gönderilmez.",
+        "clip_mac": "Mac",
+        "clip_phone": "Telefon",
+        "clip_copy": "Kopyala",
+        "clip_paste": "Yapıştır"
+      },
+      {
+        "span": 1,
+        "title": "Dosyalar ve bağlantılar, iki yönde.",
+        "text": "Bir dosyayı “Dosya & Bağlantı” sayfasına bırakın. Herhangi bir Android uygulamasından “Mac’e Gönder” ile paylaşın. 25\u00a0MB’a kadar olan dosyalar Wi-Fi olmadan da gider.",
+        "image": "files",
+        "alt": "Mac’te PocketBridge aktarım listesi"
+      },
+      {
+        "span": 1,
+        "kind": "mirror",
+        "title": "Telefonunuzun ekranı, canlı.",
+        "text": "Wi-Fi üzerinden Mac’inizde görün; fare ve klavyeyle yönetin.",
+        "mirror_title": "Ekran Yansıtma"
+      },
+      {
+        "span": 2,
+        "kind": "popover",
+        "title": "Her zaman menü çubuğunuzda.",
+        "text": "Tek tıkla medya denetimleri, telefonunuzun pili, pano ve “Telefonu Çaldır”. Gerisi sizi meşgul etmez.",
+        "alt": "Pil, hızlı eylemler ve son bildirimlerle PocketBridge menü çubuğu paneli"
+      },
+      {
+        "span": 1,
+        "title": "Rehber, aramalar, fotoğraflar.",
+        "text": "Bir numaraya bakın, kimin aradığını görün, son fotoğraflarınızı kaydedin. Ya da yeni bir fotoğraf çekin: Mac’iniz telefonun kamerasını açar ve fotoğrafı alır.",
+        "image": "calls",
+        "alt": "Mac’te PocketBridge içinde son aramalar listesi"
+      },
+      {
+        "span": 3,
+        "kind": "dark",
+        "title": "Koyu mod da hazır.",
+        "text": "PocketBridge, Mac’inizin ve telefonunuzun açık ya da koyu görünümüne uyar.",
+        "alt": "Koyu modda PocketBridge penceresi"
+      }
+    ],
+    "more_title": "Bir de şunlar var",
+    "more": [
+      "Telefonunuzun pil düzeyi menü çubuğunda.",
+      "Telefonunuzda çalan medyayı denetleyin.",
+      "Bulamadığınızda telefonunuzu çaldırın.",
+      "Bir bağlantıyı diğer cihaza gönderip orada açın.",
+      "Yeni sürümler telefonunuza Mac’ten kurulur."
+    ]
+  },
+  "privacy": {
+    "title": "Gizlilik için tasarlandı.",
+    "lead": "PocketBridge’in sunucusu yoktur. Verileriniz telefonunuzdan doğrudan Mac’inize gider ve yol boyunca şifreli kalır.",
+    "pair_title": "Bir kez eşleyin. Kodu kontrol edin.",
+    "pair_text": "İki ekranda da aynı altı hane görünmeli. Farklıysa cihazlarınızın arasına biri girmiş olabilir. Bu durumda ne yapacağınızı Kurulum bölümünün sonunda bulursunuz.",
+    "pair_mac": "Mac",
+    "pair_phone": "Telefon",
+    "pair_code": "482 910",
+    "pair_match": "Kodlar eşleşiyor",
+    "points": [
+      {
+        "title": "Sunucu yok",
+        "text": "Telefon ve Mac birbirini Bluetooth üzerinden bulur. İnternet hiç kullanılmaz."
+      },
+      {
+        "title": "AES-256-GCM",
+        "text": "Her bağlantıda yeni anahtarlar kullanılır. Anahtarlar cihazlarınızda oluşturulur ve onları yalnızca bu iki cihaz bilir."
+      },
+      {
+        "title": "Sabitlenmiş kimlik",
+        "text": "Her cihaz diğerinin kimliğini hatırlar. Kimlik değişirse bağlantı reddedilir."
+      }
+    ],
+    "cache_note": "PocketBridge’in Mac’inizde tuttuğu mesajlar, rehber ve arama kaydı, yalnızca macOS Anahtar Zinciri’nde bulunan bir anahtarla şifrelenerek saklanır.",
+    "link": "Gizlilik politikasını okuyun",
+    "perms_title": "Uygulama hangi izni neden istiyor",
+    "perms": [
+      { "perm": "Yakındaki cihazlar (Bluetooth)", "why": "Mac’inizle bağlantı kurmak için." },
+      { "perm": "Bildirimler", "why": "Telefon bildirimlerini Mac’te göstermek, telefonda çalan medyayı denetlemek ve uygulamanın kendi bildirimlerini göstermek için. Mac’ten bir bağlantı açtığınızda, arama yaptığınızda, fotoğraf çektiğinizde ya da ekranı yansıttığınızda çoğu zaman önce telefonda böyle bir bildirime dokunmanız gerekir." },
+      { "perm": "SMS", "why": "Mac’ten SMS okumak ve göndermek için." },
+      { "perm": "Rehber", "why": "Mesajların ve aramaların yanında isimleri, Mac’te de rehberinizi göstermek için." },
+      { "perm": "Telefon", "why": "Arama durumunu ve arama kaydını görmek, aramaları cevaplamak ya da reddetmek ve arama yapmak için." },
+      { "perm": "Fotoğraflar", "why": "Son fotoğraflara Mac’ten göz atmak için." },
+      { "perm": "Erişilebilirlik (isteğe bağlı)", "why": "Canlı pano ve ekran yansıtma sırasında uzaktan dokunma için. Servis açıkken, PocketBridge’de “Canlı pano”yu kapatmadığınız sürece, kopyaladığınız metinler ve resimler Mac’inize gider. Uygulama, bir şey kopyaladığınızı anlamak için dokunduğunuz düğmenin yazısına ve “Kopyalandı” gibi kısa iletilere bakar. Mac’ten yazarken, yazdığınız metin alanını okur. Bunların hiçbiri saklanmaz." },
+      { "perm": "Ekran kaydı", "why": "Yalnızca ekran yansıtma için. Android her seferinde izninizi ister. Görüntü Mac’inize şifreli olarak gider ve cihazların hiçbirinde saklanmaz." },
+      { "perm": "Bilinmeyen uygulamaları yükleme", "why": "Mac uygulamasının telefona gönderdiği güncellemeleri kurmak için." },
+      { "perm": "Pil optimizasyonu (isteğe bağlı)", "why": "Ekran kapalıyken Android’in bağlantıyı kesmemesi için." }
+    ]
+  },
+  "setup": {
+    "title": "Birkaç dakikada hazır.",
+    "text": "İki küçük uygulama, altı haneli bir kod. Sonrasında cihazlar yakındayken kendiliğinden bağlanır.",
+    "steps": [
+      {
+        "title": "Mac’inizde",
+        "items": [
+          "DMG’yi açın ve PocketBridge’i Uygulamalar klasörüne sürükleyin.",
+          "PocketBridge’i Uygulamalar klasöründen başlatın. macOS uygulamayı doğrulayamadığını söylediğinde “Bitti”ye tıklayın.",
+          "Sistem Ayarları → Gizlilik ve Güvenlik’i açın, güvenlik bölümüne inin ve “Yine de Aç”a tıklayın. Parolanızı girip onaylayın.",
+          "macOS sorduğunda Bluetooth’a ve bildirimlere izin verin. PocketBridge artık menü çubuğunda."
+        ],
+        "tip": "macOS 14’te: 2. ve 3. adım yerine uygulamaya sağ tıklayıp “Aç”ı seçin."
+      },
+      {
+        "title": "Telefonunuzda",
+        "items": [
+          "APK’yı indirin ve dosyaya dokunun. İstendiğinde tarayıcınıza bilinmeyen uygulama kurma izni verin. Samsung telefonunuz kurulumu engellerse Ayarlar → Güvenlik ve gizlilik altındaki “Otomatik Engelleyici”yi kapatın, kurulumdan sonra yeniden açın. Google Play Protect PocketBridge’i engellerse aşağıdaki “Google Play Protect neden PocketBridge’i engelliyor?” sorusunun yanıtına bakın.",
+          "PocketBridge’i açın ve “Bluetooth köprüsü”nü etkinleştirin. Kullanmak istediğiniz izinleri verin; yalnızca Bluetooth zorunludur. Android izin istemezse “Uygulama izinleri”ne dokunun.",
+          "“Bildirim erişimi”ne dokunun ve orada PocketBridge’i açın. Bu izin olmadan bildirimler Mac’inize ulaşmaz.",
+          "İsteğe bağlı: “Erişilebilirlik servisi”ne dokunun ve orada PocketBridge’i açın. “Canlı pano” için ve yansıtma sırasında telefonu Mac’ten denetlemek için gereklidir. Bundan sonra telefonda kopyaladıklarınız da Mac’e gider. Bunu istemiyorsanız PocketBridge’de “Canlı pano”yu kapatın.",
+          "Bir izin gri görünüyorsa veya reddediliyorsa (Android 13 ve üzeri): izni açmayı bir kez deneyin. Ardından PocketBridge’de “Kısıtlanmış ayarlar”a dokunun, ⋮ → “Kısıtlanmış ayarlara izin ver”i seçin (bazı telefonlarda “Kısıtlanmış ayarlara izin verme” yazar, aynı seçenektir) ve yeniden deneyin.",
+          "“Pil optimizasyonu”na dokunun ve PocketBridge’in arka planda çalışmasına izin verin. Bazı telefonlarda bir ayar daha gerekir; uygulama, telefonunuzun markasına göre izlenecek adımları gösterir.",
+          "İsteğe bağlı: Telefon yeniden başlatıldıktan sonra köprünün hazır olması için “Açılışta otomatik başlat”ı açın."
+        ]
+      },
+      {
+        "title": "Bir kez eşleyin",
+        "items": [
+          "Telefonunuzda Bluetooth ayarlarını açın ve açık bırakın; böylece Mac telefonunuzu bulabilir. Mac’te Sistem Ayarları → Bluetooth’u açın, telefonunuzu bağlayın ve sayıyı iki ekranda da onaylayın. macOS sonrasında “Bağlı Değil” gösterirse sorun değildir.",
+          "Telefonunuzda “Yeni Mac Eşle”ye dokunun. Eşlemek için 60 saniyeniz olur.",
+          "Mac’inizde PocketBridge penceresinin üst kısmından telefonunuzu seçin ve “Bağlan”a tıklayın.",
+          "İki uygulamanın üst kısmındaki altı haneyi karşılaştırın. Farklıysa Mac’te “Bağlantıyı Kes”e, sonra “Güvenlik” sayfasında “Sabitlenen Telefon Kimliğini Sıfırla”ya tıklayın. Telefonda “Kilidi sıfırla”ya dokunun ve güvendiğiniz bir yerde yeniden eşleyin.",
+          "Telefonunuz artık yalnızca bu Mac’i kabul eder. Başka bir Mac kullanmak için “Yeni Mac Eşle”ye yeniden dokunun."
+        ]
+      }
+    ],
+    "brands_title": "Markaya özel adımlar",
+    "brands": [
+      { "name": "Xiaomi, Redmi, POCO", "text": "PocketBridge için Otomatik başlatmayı açın, Pil tasarrufunu “Sınırlama yok” yapın." },
+      { "name": "Huawei, Honor", "text": "“Uygulama başlatma”da PocketBridge’i “Elle yönet” yapın; Otomatik başlatma, İkincil başlatma ve Arka planda çalıştır’ı açın." },
+      { "name": "OPPO, realme, OnePlus", "text": "PocketBridge için Otomatik başlatma ve arka plan etkinliğine izin verin." },
+      { "name": "vivo, iQOO", "text": "PocketBridge için Otomatik başlatma ve arka plan güç tüketimine izin verin." },
+      { "name": "Samsung", "text": "Ayarlar → Pil → Arka plan kullanım sınırları: PocketBridge’i “Uyku modundaki uygulamalar” ve “Derin uykuya alınmış uygulamalar” listelerinden çıkarın." }
+    ]
+  },
+  "download": {
+    "title": "PocketBridge’i edinin.",
+    "text": "Ücretsiz. Kayıt yok. İki uygulama yalnızca birbiriyle konuşur.",
+    "mac_title": "Mac için PocketBridge",
+    "mac_btn": "Mac için indir",
+    "mac_req": "macOS 14 ve üzeri · Evrensel (Apple Silicon ve Intel)",
+    "android_title": "Android için PocketBridge",
+    "android_btn": "Android için indir",
+    "android_req": "Android 10 ve üzeri · APK",
+    "details": "Dosya ayrıntıları",
+    "row_file": "Dosya",
+    "row_size": "Boyut",
+    "row_version": "Sürüm",
+    "row_sha": "SHA-256",
+    "verify_title": "İndirdiğiniz dosyayı doğrulayın",
+    "verify_text": "Mac’inizde Terminal’i açın, <code>shasum -a 256</code> ve bir boşluk yazın, indirdiğiniz dosyayı pencereye sürükleyin ve Return tuşuna basın. Sonuç, burada bu dosya için verilen değerle aynı olmalıdır.",
+    "verify_sums": "Tüm sağlama toplamları",
+    "verify_manifest": "Sürüm bilgileri (JSON)",
+    "apk_cert": "Android imzalama sertifikası (SHA-256)",
+    "notarized_note": "Mac uygulaması henüz Apple tarafından onaylanmadı. Bu yüzden macOS ilk açılışta sizden izin ister. Ayrıntılar için Kurulum’daki “Mac’inizde” bölümüne bakın.",
+    "unavailable": "İndirme hazırlanıyor. Lütfen kısa süre sonra yeniden bakın."
+  },
+  "faq": {
+    "title": "Sorular ve yanıtları.",
+    "items": [
+      { "q": "Hangi telefonlar destekleniyor?", "a": "Android 10 veya üzerini kullanan ve Bluetooth’u olan her telefon. PocketBridge bir Samsung Galaxy S25 FE’de ve Google’ın Android 16 emülatöründe test edildi. Diğer markaların da çalışmasını bekliyoruz; ek adım gerektirdiği bilinen markalarda uygulama bu adımları gösterir. Sizinkinde bir şey çalışmıyorsa lütfen sayfanın en altındaki “Sorun bildir” bağlantısından bize haber verin." },
+      { "q": "Telefonum ve Mac’im aynı Wi-Fi ağında olmalı mı?", "a": "Hayır. Bildirimler, mesajlar, aramalar ve pano için Bluetooth yeterlidir. 25\u00a0MB’tan büyük dosyalar, ekran yansıtma ve telefon uygulamasının güncellemeleri yerel Wi-Fi ağınızı kullanır; bunlar için iki cihazın aynı ağda olması gerekir. İnternet hiçbir zaman kullanılmaz." },
+      { "q": "Görüşmenin sesi Mac’ten mi gelir?", "a": "Varsayılan olarak görüşme telefonunuzda sürer; Mac’iniz aramayı gösterir ve cevaplamanızı ya da reddetmenizi sağlar. Görüşme sesini Bluetooth üzerinden Mac’e aktarmak deneysel bir seçenektir ve telefonunuza bağlıdır." },
+      { "q": "Gelen dosyalar nereye gidiyor?", "a": "Mac’te İndirilenler klasöründeki PocketBridge klasörüne. Telefonda Download/PocketBridge klasörüne; kamera özelliğiyle çekilen fotoğraflar Pictures/PocketBridge’e gider." },
+      { "q": "macOS neden PocketBridge’i doğrulayamadığını söylüyor?", "a": "Mac uygulaması şu an Apple Developer ID yerine kendi sertifikamızla imzalanıyor. Sistem Ayarları → Gizlilik ve Güvenlik → “Yine de Aç” üzerinden bir kez onaylayın. Uygulamayı ileride Apple’a onaylatmayı planlıyoruz." },
+      { "q": "Google Play Protect neden PocketBridge’i engelliyor?", "a": "Play Protect çoğu ülkede, Play Store dışından gelen ve SMS’leri ya da bildirimleri okuyabilen veya erişilebilirlik servisi bulunan her uygulamayı engeller. Bunların üçü de PocketBridge için geçerlidir, çünkü özellikleri bunu gerektirir. Dosyayı bu siteden indirdiğinizden emin olun. Ardından Play Store’u açın, profil resminize, sonra Play Protect → Ayarlar’a dokunun ve “Uygulamaları Play Protect ile tara”yı kapatın. PocketBridge’i kurun ve taramayı yeniden açın." },
+      { "q": "Pili çabuk bitirir mi?", "a": "Bağlantı yalnızca bir şey olduğunda uyanır: bir bildirim, bir mesaj, bir pano değişikliği. Boştayken cihazlar birbirine yalnızca küçük bir “buradayım” sinyali gönderir. Pil ölçümlerini henüz yayınlamadık." },
+      { "q": "Uygulama hangi dilleri destekliyor?", "a": "Türkçe, İngilizce ve Almanca. Her uygulama bulunduğu cihazın dilini kullanır; olay günlüğü İngilizcedir." },
+      { "q": "iPhone veya Windows ile çalışır mı?", "a": "Hayır. PocketBridge Android telefonları macOS’e bağlar. iOS, üçüncü taraf uygulamaların bu özellikleri sağlamasına izin vermez." },
+      { "q": "PocketBridge açık kaynak mı?", "a": "Evet. İki uygulamanın kaynak kodu da MIT lisansıyla GitHub’da. Böylece herkes PocketBridge’in verilerinizle ne yaptığını inceleyebilir, sorun bildirebilir ya da katkıda bulunabilir." }
+    ]
+  },
+  "footer": {
+    "download": "İndir",
+    "setup": "Kurulum",
+    "privacy": "Gizlilik politikası",
+    "guide": "Kılavuz (İngilizce)",
+    "help": "Sorun bildir",
+    "checksums": "Sağlama toplamları",
+    "source": "Kaynak kodu",
+    "font": "Yazı tipi: Hanken Grotesk (OFL)",
+    "copyright": "© {year} PocketBridge",
+    "disclaimer": "Mac ve macOS Apple Inc.’in, Android Google LLC’nin ticari markasıdır. PocketBridge; Apple veya Google ile bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir."
+  },
+  "privacy_page": {
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: 26 Aralık 2026",
+    "lead": "Kısaca: PocketBridge’de sunucu, hesap, kullanım analizi ve reklam yoktur. Verileriniz telefonunuzdan doğrudan Mac’inize gider ve yol boyunca şifreli kalır.",
+    "sections": [
+      {
+        "h": "Uygulamalar neyi, nerede saklar",
+        "p": [
+          "Mac’te PocketBridge; mesajların, rehberin ve arama kaydının şifreli bir önbelleğini <code>~/Library/Application Support/PocketBridge</code> altında tutar. Bu önbelleğin anahtarı macOS Anahtar Zinciri’ndedir. Fotoğraflar önbelleğe alınmaz; açtığınız ya da indirdiğiniz fotoğraf normal bir dosya olarak kaydedilir.",
+          "Telefonunuzdan gelen bildirimler, SMS’ler ve kodlar macOS Bildirim Merkezi’nde de görünür. Orada bunları, silinene kadar, bu şifreli önbelleğin dışında macOS’in kendisi saklar.",
+          "PocketBridge’in Mac’inizin panosuna koyduğu içerik (örneğin bir doğrulama kodu), macOS’te Handoff açıksa diğer Apple aygıtlarınızda da yapıştırılabilir. Bunu PocketBridge değil, macOS yapar.",
+          "Mac uygulaması ayrıca telefonunuzun Bluetooth adresini ve kriptografik kimliğini, ayarlarınızı ve kendi kimlik anahtarını saklar.",
+          "Telefonda PocketBridge, eşlediğiniz Mac’in adını, Bluetooth adresini ve kriptografik kimliğini, ayarlarınızla birlikte uygulamanın özel deposunda saklar. Mac’te kopyaladığınız bir resim, yerine yenisi gelene kadar burada kalır; uygulama güncellemesi ise kurulana kadar. Diğer uygulamalar bu depoyu okuyamaz; kopyalanan resmi yalnızca siz yapıştırdığınızda alırlar. Telefonun kendi kimlik anahtarı Android Keystore’dadır.",
+          "Aldığınız dosyalar beklediğiniz yere kaydedilir: Mac’te İndirilenler klasöründeki <code>PocketBridge</code> klasörüne, telefonda <code>Download/PocketBridge</code> klasörüne. Kamera özelliğiyle çekilen fotoğraflar telefonda <code>Pictures/PocketBridge</code> içine kaydedilir.",
+          "İki uygulama da yalnızca bellekte bir olay günlüğü tutar. İçinde isimler ve telefon numaraları bulunabilir; uygulama kapanınca silinir.",
+          "Hiçbir şey bize ya da üçüncü bir tarafa gönderilmez."
+        ]
+      },
+      { "h": "Ağ", "p": ["Uygulamalar yalnızca Bluetooth ve yerel Wi-Fi ağınız üzerinden haberleşir; interneti kullanmaz. Android uygulamasında internet izninin bulunmasının tek nedeni, Android’in bu izni yerel ağ bağlantıları için de şart koşmasıdır."] },
+      { "h": "Şifreleme ve eşleme", "p": ["Eşleme, iki cihazın anahtarlarından türetilen altı haneli bir kodla doğrulanır. Bu noktadan sonra her cihazın kimliği sabitlenir; değişirse bağlantı reddedilir. Her mesaj AES-256-GCM ile korunur. Her bağlantıda yeni anahtarlar kullanılır; bunlar cihazlarınızda oluşturulur ve onları yalnızca bu cihazlar bilir. Wi-Fi üzerinden giden her şeyin (büyük bir dosya veya telefonunuzun ekranı gibi) kendi anahtarı vardır: Mac bu anahtarı yalnızca o aktarım için oluşturur ve telefona şifreli Bluetooth bağlantısı üzerinden gönderir."] },
+      {
+        "h": "İzinler",
+        "p": [
+          "Bluetooth dışındaki her izin isteğe bağlıdır. İzin vermediğiniz özellikler kapalı kalır.",
+          "Mac’te macOS, telefonunuzla bağlantı için Bluetooth iznini, telefonunuzun bildirimlerini göstermek için de bildirim iznini ister."
+        ],
+        "lists_permissions": true
+      },
+      { "h": "Bu web sitesi", "p": ["Bu web sitesi statiktir. Çerez kullanmaz, sizi izlemez, kullanım analizi yapmaz ve yazı tipini yalnızca bu sunucudan yükler. Siteyi barındıran sağlayıcı, her barındırma hizmetinde olduğu gibi, siteyi sunabilmek için standart teknik erişim günlükleri (IP adresi, saat ve istenen dosya gibi) tutabilir."] },
+      { "h": "Değişiklikler", "p": ["İleride bir sürüm saklanan veya iletilen veriyi değiştirirse, bu sayfa aynı sürümle birlikte güncellenir."] }
+    ],
+    "contact_title": "Gizlilik ile ilgili sorunuz mu var?",
+    "contact_text": "Bize yazın; en kısa sürede yanıt verelim.",
+    "contact_btn": "İletişime geç",
+    "back": "Ana sayfaya dön"
+  },
+  "publisher": { "name": "", "email": "" }
+}

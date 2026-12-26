@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/ArdaDDemir/PocketBridge/security/advisories/new
+    about: Please report weaknesses privately, not in a public issue.
+  - name: User guide
+    url: https://github.com/ArdaDDemir/PocketBridge/blob/main/docs/USER_GUIDE.md
+    about: Installation, pairing, every feature, and a table of common problems.

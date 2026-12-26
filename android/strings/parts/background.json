@@ -1,0 +1,92 @@
+{
+  "bg_section": {
+    "en": "Background",
+    "tr": "Arka plan",
+    "de": "Hintergrund"
+  },
+  "bg_battery_row": {
+    "en": "Battery optimization",
+    "tr": "Pil optimizasyonu",
+    "de": "Akku-Optimierung"
+  },
+  "bg_battery_off": {
+    "en": "Off — PocketBridge can run in the background",
+    "tr": "Kapalı — PocketBridge arka planda çalışabilir",
+    "de": "Aus — PocketBridge darf im Hintergrund laufen"
+  },
+  "bg_battery_on": {
+    "en": "On — the bridge may stop when the screen is off. Tap to allow.",
+    "tr": "Açık — ekran kapalıyken köprü durabilir. İzin vermek için dokunun.",
+    "de": "An — die Brücke kann bei ausgeschaltetem Display stoppen. Zum Erlauben tippen."
+  },
+  "bg_state_off": {
+    "en": "Off",
+    "tr": "Kapalı",
+    "de": "Aus"
+  },
+  "bg_state_on": {
+    "en": "On",
+    "tr": "Açık",
+    "de": "An"
+  },
+  "bg_open": {
+    "en": "Open",
+    "tr": "Aç",
+    "de": "Öffnen"
+  },
+  "bg_xiaomi_title": {
+    "en": "Autostart (Xiaomi, Redmi, POCO)",
+    "tr": "Otomatik başlatma (Xiaomi, Redmi, POCO)",
+    "de": "Autostart (Xiaomi, Redmi, POCO)"
+  },
+  "bg_xiaomi_summary": {
+    "en": "Turn on Autostart and set Battery saver to No restrictions",
+    "tr": "Otomatik başlatmayı açın, Pil tasarrufunu Sınırlama yok yapın",
+    "de": "Autostart aktivieren und Akkusparen auf Keine Einschränkungen stellen"
+  },
+  "bg_huawei_title": {
+    "en": "App launch (Huawei, Honor)",
+    "tr": "Uygulama başlatma (Huawei, Honor)",
+    "de": "App-Start (Huawei, Honor)"
+  },
+  "bg_huawei_summary": {
+    "en": "Set PocketBridge to Manage manually and turn on Auto-launch, Secondary launch and Run in background",
+    "tr": "PocketBridge'i Elle yönet yapın; Otomatik başlatma, İkincil başlatma ve Arka planda çalıştır'ı açın",
+    "de": "PocketBridge auf Manuell verwalten stellen und Automatischer Start, Sekundärer Start sowie Im Hintergrund ausführen aktivieren"
+  },
+  "bg_oppo_title": {
+    "en": "Autostart (OPPO, realme, OnePlus)",
+    "tr": "Otomatik başlatma (OPPO, realme, OnePlus)",
+    "de": "Autostart (OPPO, realme, OnePlus)"
+  },
+  "bg_oppo_summary": {
+    "en": "Allow Autostart and background activity for PocketBridge",
+    "tr": "PocketBridge için Otomatik başlatma ve arka plan etkinliğine izin verin",
+    "de": "Autostart und Hintergrundaktivität für PocketBridge erlauben"
+  },
+  "bg_vivo_title": {
+    "en": "Autostart (vivo, iQOO)",
+    "tr": "Otomatik başlatma (vivo, iQOO)",
+    "de": "Autostart (vivo, iQOO)"
+  },
+  "bg_vivo_summary": {
+    "en": "Allow Autostart and background power consumption for PocketBridge",
+    "tr": "PocketBridge için Otomatik başlatma ve arka plan güç tüketimine izin verin",
+    "de": "Autostart und Hintergrundstromverbrauch für PocketBridge erlauben"
+  },
+  "bg_samsung_title": {
+    "en": "Sleeping apps (Samsung)",
+    "tr": "Uyku modundaki uygulamalar (Samsung)",
+    "de": "Apps im Standby (Samsung)"
+  },
+  "bg_samsung_summary": {
+    "en": "Settings › Battery › Background usage limits: remove PocketBridge from Sleeping apps",
+    "tr": "Ayarlar › Pil › Arka plan kullanım sınırları: PocketBridge'i Uyku modundaki uygulamalar'dan çıkarın",
+    "de": "Einstellungen › Akku › Grenzen der Hintergrundnutzung: PocketBridge aus der Liste Apps im Standby entfernen"
+  },
+  "bg_footnote": {
+    "en": "Many phones stop apps that run in the background. To keep the bridge connected, let PocketBridge run in the background.",
+    "tr": "Birçok telefon arka planda çalışan uygulamaları durdurur. Köprü bağlantısının sürmesi için PocketBridge'in arka planda çalışmasına izin verin.",
+    "de": "Viele Smartphones beenden Apps, die im Hintergrund laufen. Damit die Brücke verbunden bleibt, erlaube PocketBridge die Ausführung im Hintergrund."
+  }
+}

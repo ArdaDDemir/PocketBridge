@@ -1,0 +1,55 @@
+name: Something does not work
+description: A feature that fails, a crash, or a connection problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. The [user guide](https://github.com/ArdaDDemir/PocketBridge/blob/main/docs/USER_GUIDE.md#if-something-does-not-work)
+        has a table of common problems. If the two devices are connected, the **Test Center** in the Mac app often
+        finds the cause.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Samsung Galaxy S25 FE, Android 16
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M3, macOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PocketBridge version
+      description: |
+        Mac: select PocketBridge in the Applications folder and press ⌘I. Phone: the last line of the app.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Event log
+      description: |
+        Mac: **Copy All** on the **Log** page. Phone: touch and hold the lines under **Event log**.
+        **Read it first and remove names, phone numbers, web addresses and other private details.** Issues are public.
+      render: text
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send this
+      options:
+        - label: I removed private information from the log and from any screenshots.
+          required: true

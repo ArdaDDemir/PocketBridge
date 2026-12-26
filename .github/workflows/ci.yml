@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  mac:
+    name: Mac app (${{ matrix.arch }})
+    runs-on: macos-26
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [arm64, x86_64]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: sh tools/check_mac.sh ${{ matrix.arch }}
+
+  android:
+    name: Phone app
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: sh tools/check_android.sh
+
+  tests:
+    name: Tests
+    runs-on: macos-26
+    timeout-minutes: 15
+    env:
+      # The phone gets org.json from Android. The test needs the same classes on the Mac.
+      JSON_JAR: ${{ github.workspace }}/build/org.json.jar
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Get org.json
+        run: |
+          mkdir -p build
+          curl -fsSL --retry 3 -o "$JSON_JAR" https://repo1.maven.org/maven2/org/json/json/20260814/json-20260814.jar
+          echo "7dd2de1533e766e2b6c07d8194da85145ad313a167a4760050f5c9b6839604fe  $JSON_JAR" | shasum -a 256 -c -
+      - run: sh tests/run.sh
+
+  texts-and-site:
+    name: Translations and website
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/l10n.py check
+      - run: python3 site/build.py
+      - run: shellcheck -x $(git ls-files '*.sh')

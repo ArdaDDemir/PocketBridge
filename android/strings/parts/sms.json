@@ -1,0 +1,52 @@
+{
+  "sms_mms_photo_placeholder": {
+    "en": "[MMS Photo]",
+    "tr": "[MMS Fotoğraf]",
+    "de": "[MMS-Foto]"
+  },
+  "sms_err_no_permission": {
+    "en": "SEND_SMS permission not granted",
+    "tr": "SEND_SMS izni verilmemiş",
+    "de": "SEND_SMS-Berechtigung nicht erteilt"
+  },
+  "sms_err_empty": {
+    "en": "Recipient or message is empty",
+    "tr": "Alıcı veya mesaj boş",
+    "de": "Empfänger oder Nachricht ist leer"
+  },
+  "sms_err_no_manager": {
+    "en": "Could not get the SmsManager",
+    "tr": "SmsManager alınamadı",
+    "de": "SmsManager konnte nicht abgerufen werden"
+  },
+  "sms_err_radio_off": {
+    "en": "The phone's radio is off (airplane mode)",
+    "tr": "Telefonun radyosu kapalı (uçak modu)",
+    "de": "Das Mobilfunkmodul des Telefons ist aus (Flugmodus)"
+  },
+  "sms_err_no_service": {
+    "en": "No network (out of coverage)",
+    "tr": "Şebeke yok (kapsama dışı)",
+    "de": "Kein Netz (außerhalb der Abdeckung)"
+  },
+  "sms_err_limit": {
+    "en": "Message limit exceeded",
+    "tr": "Mesaj limiti aşıldı",
+    "de": "Nachrichtenlimit überschritten"
+  },
+  "sms_err_fdn": {
+    "en": "The number is not on the fixed dialing list (FDN)",
+    "tr": "Numara sabit arama listesinde değil (FDN)",
+    "de": "Die Nummer ist nicht in der Festwahlliste (FDN)"
+  },
+  "sms_err_short_code": {
+    "en": "Sending to short codes is blocked on this line",
+    "tr": "Kısa numaraya gönderim bu hatta engelli",
+    "de": "Senden an Kurzwahlen ist bei diesem Anschluss gesperrt"
+  },
+  "sms_err_generic": {
+    "en": "The phone network did not send it (code %1$d)",
+    "tr": "Telefon şebekesi göndermedi (kod %1$d)",
+    "de": "Das Mobilfunknetz hat nicht gesendet (Code %1$d)"
+  }
+}

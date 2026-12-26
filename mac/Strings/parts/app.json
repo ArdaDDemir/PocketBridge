@@ -1,0 +1,2057 @@
+{
+  "%@: connecting…": {
+    "en": "%@: connecting…",
+    "tr": "%@ bağlanıyor…",
+    "de": "%@: Verbindung wird hergestellt…"
+  },
+  "%@: encrypted handshake…": {
+    "en": "%@: encrypted handshake…",
+    "tr": "%@ şifreli el sıkışma…",
+    "de": "%@: verschlüsselter Handshake…"
+  },
+  "%@: service lookup…": {
+    "en": "%@: service lookup…",
+    "tr": "%@ servisi aranıyor…",
+    "de": "%@: Dienst wird gesucht…"
+  },
+  "%ld contacts": {
+    "en": "%ld contacts",
+    "tr": "%ld kişi",
+    "de": "%ld Kontakte"
+  },
+  "%ld downloaded": {
+    "en": "%ld downloaded",
+    "tr": "%ld indirildi",
+    "de": "%ld geladen"
+  },
+  "%ld min %ld sec": {
+    "en": "%ld min %ld sec",
+    "tr": "%ld dk %ld sn",
+    "de": "%ld min %ld s"
+  },
+  "%ld ms": {
+    "en": "%ld ms",
+    "tr": "%ld ms",
+    "de": "%ld ms"
+  },
+  "%ld photos": {
+    "en": "%ld photos",
+    "tr": "%ld fotoğraf",
+    "de": "%ld Fotos"
+  },
+  "%ld sec": {
+    "en": "%ld sec",
+    "tr": "%ld sn",
+    "de": "%ld s"
+  },
+  "%ld%%": {
+    "en": "%ld%%",
+    "tr": "%%%ld",
+    "de": "%ld%%"
+  },
+  "%ld/%ld passed": {
+    "en": "%ld/%ld passed",
+    "tr": "%ld/%ld Geçti",
+    "de": "%ld/%ld bestanden"
+  },
+  "(no content)": {
+    "en": "(no content)",
+    "tr": "(İçerik yok)",
+    "de": "(kein Inhalt)"
+  },
+  "1. Bluetooth RFCOMM Connection": {
+    "en": "1. Bluetooth RFCOMM Connection",
+    "tr": "1. Bluetooth RFCOMM Bağlantısı",
+    "de": "1. Bluetooth-RFCOMM-Verbindung"
+  },
+  "10. Bluetooth File Integrity (64 KB SHA-256)": {
+    "en": "10. Bluetooth File Integrity (64 KB SHA-256)",
+    "tr": "10. Bluetooth Dosya Bütünlüğü (64 KB SHA-256)",
+    "de": "10. Bluetooth-Dateiintegrität (64 KB SHA-256)"
+  },
+  "11. Wi-Fi Accelerated Transfer (512 KB AES-GCM)": {
+    "en": "11. Wi-Fi Accelerated Transfer (512 KB AES-GCM)",
+    "tr": "11. Wi-Fi Hızlandırmalı Aktarım (512 KB AES-GCM)",
+    "de": "11. Beschleunigte WLAN-Übertragung (512 KB AES-GCM)"
+  },
+  "12. Link Opening, Media, Camera & Battery Readiness": {
+    "en": "12. Link Opening, Media, Camera & Battery Readiness",
+    "tr": "12. Bağlantı Açma, Medya, Kamera & Pil Hazırlığı",
+    "de": "12. Link-Öffnen, Medien, Kamera & Akku-Bereitschaft"
+  },
+  "13. Screen Mirroring & Accessibility Readiness": {
+    "en": "13. Screen Mirroring & Accessibility Readiness",
+    "tr": "13. Ekran Yansıtma & Erişilebilirlik Hazırlığı",
+    "de": "13. Bildschirmspiegelung & Bedienungshilfen-Bereitschaft"
+  },
+  "14. Bluetooth HFP (Voice Call) Profile": {
+    "en": "14. Bluetooth HFP (Voice Call) Profile",
+    "tr": "14. Bluetooth HFP (Sesli Arama) Profili",
+    "de": "14. Bluetooth-HFP-Profil (Sprachanruf)"
+  },
+  "2. Persistent Device Identity (TOFU P-256 ECDSA)": {
+    "en": "2. Persistent Device Identity (TOFU P-256 ECDSA)",
+    "tr": "2. Kalıcı Cihaz Kimliği (TOFU P-256 ECDSA)",
+    "de": "2. Persistente Geräteidentität (TOFU P-256 ECDSA)"
+  },
+  "2FA verification code (%@)": {
+    "en": "2FA verification code (%@)",
+    "tr": "2FA Doğrulama Kodu (%@)",
+    "de": "2FA-Bestätigungscode (%@)"
+  },
+  "3. End-to-End Encryption (AES-256-GCM)": {
+    "en": "3. End-to-End Encryption (AES-256-GCM)",
+    "tr": "3. Uçtan Uca Şifreleme (AES-256-GCM)",
+    "de": "3. Ende-zu-Ende-Verschlüsselung (AES-256-GCM)"
+  },
+  "4. Two-Way UTF-8 Echo & Latency": {
+    "en": "4. Two-Way UTF-8 Echo & Latency",
+    "tr": "4. Çift Yönlü UTF-8 Echo & Gecikme",
+    "de": "4. UTF-8-Echo in beide Richtungen & Latenz"
+  },
+  "5. Phone Permission Check": {
+    "en": "5. Phone Permission Check",
+    "tr": "5. Telefon İzin Denetimi",
+    "de": "5. Telefon-Berechtigungsprüfung"
+  },
+  "512 KB AES-256-GCM verified over Wi-Fi (~%@ MB/s, %@)": {
+    "en": "512 KB AES-256-GCM verified over Wi-Fi (~%@ MB/s, %@)",
+    "tr": "512 KB AES-256-GCM Wi-Fi üzerinden doğrulandı (~%@ MB/sn, %@)",
+    "de": "512 KB AES-256-GCM über WLAN bestätigt (~%@ MB/s, %@)"
+  },
+  "6-digit verification code:": {
+    "en": "6-digit verification code:",
+    "tr": "6 Haneli Doğrulama Kodu:",
+    "de": "6-stelliger Bestätigungscode:"
+  },
+  "6. Notification Center Bridge": {
+    "en": "6. Notification Center Bridge",
+    "tr": "6. Bildirim Merkezi Köprüsü",
+    "de": "6. Brücke zur Mitteilungszentrale"
+  },
+  "64 KB Bluetooth file test timed out": {
+    "en": "64 KB Bluetooth file test timed out",
+    "tr": "64 KB Bluetooth dosya testi zaman aşımına uğradı",
+    "de": "64-KB-Bluetooth-Dateitest: Zeitüberschreitung"
+  },
+  "64 KB SHA-256 matched exactly (~%ld KB/s)": {
+    "en": "64 KB SHA-256 matched exactly (~%ld KB/s)",
+    "tr": "64 KB SHA-256 birebir eşleşti (~%ld KB/sn)",
+    "de": "64 KB SHA-256 stimmt exakt überein (~%ld KB/s)"
+  },
+  "7. SMS & MMS Read / Send Readiness": {
+    "en": "7. SMS & MMS Read / Send Readiness",
+    "tr": "7. SMS & MMS Okuma / Gönderim Hazırlığı",
+    "de": "7. SMS- & MMS-Lese-/Sende-Bereitschaft"
+  },
+  "8. Contact Sync": {
+    "en": "8. Contact Sync",
+    "tr": "8. Rehber Senkronizasyonu",
+    "de": "8. Kontaktabgleich"
+  },
+  "9. Universal Clipboard Test": {
+    "en": "9. Universal Clipboard Test",
+    "tr": "9. Evrensel Pano Testi",
+    "de": "9. Test der universellen Zwischenablage"
+  },
+  "AES-256-GCM active — fingerprint match: %@": {
+    "en": "AES-256-GCM active — fingerprint match: %@",
+    "tr": "AES-256-GCM aktif — Parmak izi eşleşti: %@",
+    "de": "AES-256-GCM aktiv — Fingerabdruck stimmt überein: %@"
+  },
+  "About PocketBridge": {
+    "en": "About PocketBridge",
+    "tr": "PocketBridge Hakkında",
+    "de": "Über PocketBridge"
+  },
+  "Active (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)": {
+    "en": "Active (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)",
+    "tr": "Etkin (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)",
+    "de": "Aktiv (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)"
+  },
+  "Active Call": {
+    "en": "Active Call",
+    "tr": "Aktif Arama",
+    "de": "Aktiver Anruf"
+  },
+  "All %ld Android permissions granted": {
+    "en": "All %ld Android permissions granted",
+    "tr": "Tüm %ld Android izni açık",
+    "de": "Alle %ld Android-Berechtigungen erteilt"
+  },
+  "Allow screen sharing on the phone. Choose the entire screen if Android asks.": {
+    "en": "Allow screen sharing on the phone. Choose the entire screen if Android asks.",
+    "tr": "Telefonda ekran paylaşımına izin verin. Android sorarsa ekranın tamamını seçin.",
+    "de": "Erlaube die Bildschirmfreigabe auf dem Telefon. Wähle den gesamten Bildschirm, falls Android danach fragt."
+  },
+  "Android Phone": {
+    "en": "Android Phone",
+    "tr": "Android Telefon",
+    "de": "Android-Telefon"
+  },
+  "Answer": {
+    "en": "Answer",
+    "tr": "Cevapla",
+    "de": "Annehmen"
+  },
+  "App": {
+    "en": "App",
+    "tr": "Uygulama",
+    "de": "App"
+  },
+  "Apps appear here as notifications arrive from your phone; turn off the ones you do not want.": {
+    "en": "Apps appear here as notifications arrive from your phone; turn off the ones you do not want.",
+    "tr": "Telefonunuzdan bildirim geldikçe uygulamalar burada listelenir; istemediklerinizi kapatabilirsiniz.",
+    "de": "Apps erscheinen hier, sobald Benachrichtigungen von deinem Telefon eintreffen; schalte die ab, die du nicht möchtest."
+  },
+  "Back": {
+    "en": "Back",
+    "tr": "Geri",
+    "de": "Zurück"
+  },
+  "Battery: %ld%%": {
+    "en": "Battery: %ld%%",
+    "tr": "Pil: %%%ld",
+    "de": "Akku: %ld%%"
+  },
+  "Battery: %ld%% (charging)": {
+    "en": "Battery: %ld%% (charging)",
+    "tr": "Pil: %%%ld (şarjda)",
+    "de": "Akku: %ld%% (lädt)"
+  },
+  "Blocked": {
+    "en": "Blocked",
+    "tr": "Engellendi",
+    "de": "Blockiert"
+  },
+  "Bluetooth connection lost": {
+    "en": "Bluetooth connection lost",
+    "tr": "Bluetooth bağlantısı koptu",
+    "de": "Bluetooth-Verbindung verloren"
+  },
+  "Bluetooth permission off": {
+    "en": "Bluetooth permission off",
+    "tr": "Bluetooth izni kapalı",
+    "de": "Bluetooth-Berechtigung deaktiviert"
+  },
+  "Bluetooth, notification access, SMS, contacts, call permissions": {
+    "en": "Bluetooth, notification access, SMS, contacts, call permissions",
+    "tr": "Bluetooth, Bildirim Erişimi, SMS, Rehber, Arama izinleri",
+    "de": "Bluetooth, Benachrichtigungszugriff, SMS, Kontakte, Anrufberechtigungen"
+  },
+  "Bring All to Front": {
+    "en": "Bring All to Front",
+    "tr": "Tümünü Öne Getir",
+    "de": "Alle nach vorne bringen"
+  },
+  "Browser, MediaSession, camera, AudioManager, TelecomManager": {
+    "en": "Browser, MediaSession, camera, AudioManager, TelecomManager",
+    "tr": "Tarayıcı, MediaSession, Kamera, AudioManager, TelecomManager",
+    "de": "Browser, MediaSession, Kamera, AudioManager, TelecomManager"
+  },
+  "Bundled version": {
+    "en": "Bundled version",
+    "tr": "Mac'teki paket",
+    "de": "Enthaltene Version"
+  },
+  "Byte-for-byte check of 64 KB of random data and the Bluetooth speed": {
+    "en": "Byte-for-byte check of 64 KB of random data and the Bluetooth speed",
+    "tr": "Rastgele 64 KB verinin bayt-bayt doğrulaması ve BT hızı",
+    "de": "Bytegenaue Prüfung von 64 KB Zufallsdaten und die Bluetooth-Geschwindigkeit"
+  },
+  "Call back on phone": {
+    "en": "Call back on phone",
+    "tr": "Telefondan geri ara",
+    "de": "Über Telefon zurückrufen"
+  },
+  "Calls": {
+    "en": "Calls",
+    "tr": "Aramalar",
+    "de": "Anrufe"
+  },
+  "Calls from the Mac (HFP, experimental)": {
+    "en": "Calls from the Mac (HFP, experimental)",
+    "tr": "Mac'ten sesli görüşme (HFP, deneysel)",
+    "de": "Anrufe vom Mac (HFP, experimentell)"
+  },
+  "Camera: %@ (copied to clipboard)": {
+    "en": "Camera: %@ (copied to clipboard)",
+    "tr": "Kamera: %@ (panoya kopyalandı)",
+    "de": "Kamera: %@ (in die Zwischenablage kopiert)"
+  },
+  "Cancel": {
+    "en": "Cancel",
+    "tr": "Vazgeç",
+    "de": "Abbrechen"
+  },
+  "Capability query did not answer": {
+    "en": "Capability query did not answer",
+    "tr": "Yetenek sorgusu yanıt vermedi",
+    "de": "Funktionsabfrage hat nicht geantwortet"
+  },
+  "Channel opening and device identity": {
+    "en": "Channel opening and device identity",
+    "tr": "Kanal açıklığı ve cihaz kimliği",
+    "de": "Kanalöffnung und Geräteidentität"
+  },
+  "Choose File and Send to Phone": {
+    "en": "Choose File and Send to Phone",
+    "tr": "Dosya Seç ve Telefona Gönder",
+    "de": "Datei wählen und an Telefon senden"
+  },
+  "Choose a contact": {
+    "en": "Choose a contact",
+    "tr": "Bir kişi seçin",
+    "de": "Kontakt auswählen"
+  },
+  "Choose a contact from the list on the left, or dial a number with the keypad.": {
+    "en": "Choose a contact from the list on the left, or dial a number with the keypad.",
+    "tr": "Soldaki listeden bir kişi seçin veya Tuş Takımı ile numara çevirin.",
+    "de": "Wähle einen Kontakt aus der Liste links oder wähle eine Nummer auf der Tastatur."
+  },
+  "Choose a conversation": {
+    "en": "Choose a conversation",
+    "tr": "Sohbet seçin",
+    "de": "Unterhaltung auswählen"
+  },
+  "Choose a conversation on the left or start a new text message.": {
+    "en": "Choose a conversation on the left or start a new text message.",
+    "tr": "Soldan bir sohbet seçin ya da yeni bir SMS başlatın.",
+    "de": "Wähle links eine Unterhaltung oder starte eine neue Nachricht."
+  },
+  "Clear": {
+    "en": "Clear",
+    "tr": "Temizle",
+    "de": "Leeren"
+  },
+  "Click to copy.": {
+    "en": "Click to copy.",
+    "tr": "Kopyalamak için tıklayın.",
+    "de": "Zum Kopieren anklicken."
+  },
+  "Click: preview · Drag: copy to Mac": {
+    "en": "Click: preview · Drag: copy to Mac",
+    "tr": "Tıklayın: önizleme · Sürükleyin: Mac'e kopyalama",
+    "de": "Klick: Vorschau · Ziehen: auf den Mac kopieren"
+  },
+  "Clicking the video taps the phone.": {
+    "en": "Clicking the video taps the phone.",
+    "tr": "Görüntüye tıklamak telefona dokunur.",
+    "de": "Ein Klick auf das Video tippt auf dem Telefon."
+  },
+  "Clipboard Off": {
+    "en": "Clipboard Off",
+    "tr": "Pano Kapalı",
+    "de": "Zwischenablage aus"
+  },
+  "Clipboard Sync": {
+    "en": "Clipboard Sync",
+    "tr": "Pano Eşitleme",
+    "de": "Zwischenablage-Sync"
+  },
+  "Clipboard test did not answer": {
+    "en": "Clipboard test did not answer",
+    "tr": "Pano testi yanıt vermedi",
+    "de": "Zwischenablagen-Test hat nicht geantwortet"
+  },
+  "Clipboard write to the phone verified": {
+    "en": "Clipboard write to the phone verified",
+    "tr": "Telefona pano yazımı doğrulandı",
+    "de": "Schreiben in die Telefon-Zwischenablage bestätigt"
+  },
+  "Clipboard write/verify over the encrypted channel": {
+    "en": "Clipboard write/verify over the encrypted channel",
+    "tr": "Şifreli kanal üzerinden pano yazma/doğrulama",
+    "de": "Zwischenablage über den verschlüsselten Kanal schreiben/prüfen"
+  },
+  "Close": {
+    "en": "Close",
+    "tr": "Kapat",
+    "de": "Schließen"
+  },
+  "Close (Esc)": {
+    "en": "Close (Esc)",
+    "tr": "Kapat (Esc)",
+    "de": "Schließen (Esc)"
+  },
+  "Close Window": {
+    "en": "Close Window",
+    "tr": "Pencereyi Kapat",
+    "de": "Fenster schließen"
+  },
+  "Connect": {
+    "en": "Connect",
+    "tr": "Bağlan",
+    "de": "Verbinden"
+  },
+  "Connect HFP": {
+    "en": "Connect HFP",
+    "tr": "HFP Bağlan",
+    "de": "HFP verbinden"
+  },
+  "Connect to the phone first": {
+    "en": "Connect to the phone first",
+    "tr": "Önce telefona bağlanın",
+    "de": "Verbinde zuerst das Telefon"
+  },
+  "Connected: %@": {
+    "en": "Connected: %@",
+    "tr": "Bağlı: %@",
+    "de": "Verbunden: %@"
+  },
+  "Connection & Event Log": {
+    "en": "Connection & Event Log",
+    "tr": "Bağlantı ve Olay Günlüğü",
+    "de": "Verbindungs- und Ereignisprotokoll"
+  },
+  "Connection refused (code %ld)": {
+    "en": "Connection refused (code %ld)",
+    "tr": "Bağlantı reddedildi (kod %ld)",
+    "de": "Verbindung abgelehnt (Code %ld)"
+  },
+  "Connects the phone with the Bluetooth hands-free profile; call audio flows through the Mac's microphone and speakers.": {
+    "en": "Connects the phone with the Bluetooth hands-free profile; call audio flows through the Mac's microphone and speakers.",
+    "tr": "Telefonu Bluetooth eller serbest profiliyle bağlar; görüşme sesi Mac mikrofonu ve hoparlöründen akar.",
+    "de": "Verbindet das Telefon über das Bluetooth-Freisprechprofil; Anrufaudio läuft über Mikrofon und Lautsprecher des Macs."
+  },
+  "Contact": {
+    "en": "Contact",
+    "tr": "Kişi",
+    "de": "Kontakt"
+  },
+  "Contacts": {
+    "en": "Contacts",
+    "tr": "Rehber",
+    "de": "Kontakte"
+  },
+  "Contacts not loaded yet": {
+    "en": "Contacts not loaded yet",
+    "tr": "Rehber henüz gelmedi",
+    "de": "Kontakte noch nicht geladen"
+  },
+  "Contacts permission off": {
+    "en": "Contacts permission off",
+    "tr": "Rehber izni kapalı",
+    "de": "Kontakte-Berechtigung deaktiviert"
+  },
+  "Contacts read": {
+    "en": "Contacts read",
+    "tr": "Rehber okundu",
+    "de": "Kontakte gelesen"
+  },
+  "Contacts test did not answer": {
+    "en": "Contacts test did not answer",
+    "tr": "Rehber testi yanıt vermedi",
+    "de": "Kontakte-Test hat nicht geantwortet"
+  },
+  "Controls": {
+    "en": "Controls",
+    "tr": "Kontrol",
+    "de": "Steuerung"
+  },
+  "Copied to the Mac clipboard automatically (paste with Cmd+V).": {
+    "en": "Copied to the Mac clipboard automatically (paste with Cmd+V).",
+    "tr": "Otomatik olarak Mac panosuna kopyalandı (Cmd+V ile yapıştırın).",
+    "de": "Automatisch in die Mac-Zwischenablage kopiert (mit Cmd+V einfügen)."
+  },
+  "Copy": {
+    "en": "Copy",
+    "tr": "Kopyala",
+    "de": "Kopieren"
+  },
+  "Copy All": {
+    "en": "Copy All",
+    "tr": "Tümünü Kopyala",
+    "de": "Alles kopieren"
+  },
+  "Copy Code": {
+    "en": "Copy Code",
+    "tr": "Kodu Kopyala",
+    "de": "Code kopieren"
+  },
+  "Copy SMS and notification 2FA (OTP) codes to the Mac clipboard automatically": {
+    "en": "Copy SMS and notification 2FA (OTP) codes to the Mac clipboard automatically",
+    "tr": "SMS / Bildirim 2FA (OTP) kodlarını otomatik Mac panosuna kopyala",
+    "de": "2FA-Codes (OTP) aus SMS und Benachrichtigungen automatisch in die Mac-Zwischenablage kopieren"
+  },
+  "Copy number": {
+    "en": "Copy number",
+    "tr": "Numarayı kopyala",
+    "de": "Nummer kopieren"
+  },
+  "Copy to Clipboard": {
+    "en": "Copy to Clipboard",
+    "tr": "Panoya kopyala",
+    "de": "In die Zwischenablage kopieren"
+  },
+  "Could not fetch the photo from the phone": {
+    "en": "Could not fetch the photo from the phone",
+    "tr": "Fotoğraf telefondan alınamadı",
+    "de": "Foto konnte nicht vom Telefon abgerufen werden"
+  },
+  "Could not get the permission report": {
+    "en": "Could not get the permission report",
+    "tr": "İzin raporu alınamadı",
+    "de": "Berechtigungsbericht konnte nicht abgerufen werden"
+  },
+  "Could not open RFCOMM (code %ld)": {
+    "en": "Could not open RFCOMM (code %ld)",
+    "tr": "RFCOMM açılamadı (kod %ld)",
+    "de": "RFCOMM konnte nicht geöffnet werden (Code %ld)"
+  },
+  "Could not open the SCO audio channel (code %ld)": {
+    "en": "Could not open the SCO audio channel (code %ld)",
+    "tr": "SCO ses kanalı açılamadı (kod %ld)",
+    "de": "SCO-Audiokanal konnte nicht geöffnet werden (Code %ld)"
+  },
+  "Could not read RFCOMM channel": {
+    "en": "Could not read RFCOMM channel",
+    "tr": "RFCOMM kanalı okunamadı",
+    "de": "RFCOMM-Kanal konnte nicht gelesen werden"
+  },
+  "Could not send the update: %@": {
+    "en": "Could not send the update: %@",
+    "tr": "Güncelleme gönderilemedi: %@",
+    "de": "Update konnte nicht gesendet werden: %@"
+  },
+  "Could not write the clipboard": {
+    "en": "Could not write the clipboard",
+    "tr": "Pano yazılamadı",
+    "de": "Zwischenablage konnte nicht geschrieben werden"
+  },
+  "Could not write to disk: %@": {
+    "en": "Could not write to disk: %@",
+    "tr": "Diske yazılamadı: %@",
+    "de": "Konnte nicht auf die Festplatte schreiben: %@"
+  },
+  "Cut": {
+    "en": "Cut",
+    "tr": "Kes",
+    "de": "Ausschneiden"
+  },
+  "Data arrived but the macOS notification permission is off": {
+    "en": "Data arrived but the macOS notification permission is off",
+    "tr": "Veri geldi ama macOS Bildirim İzni kapalı",
+    "de": "Daten sind angekommen, aber die macOS-Benachrichtigungsberechtigung ist deaktiviert"
+  },
+  "Declared size exceeded": {
+    "en": "Declared size exceeded",
+    "tr": "Beyan edilen boyut aşıldı",
+    "de": "Angegebene Größe überschritten"
+  },
+  "Delete": {
+    "en": "Delete",
+    "tr": "Sil",
+    "de": "Löschen"
+  },
+  "Device not found (%@)": {
+    "en": "Device not found (%@)",
+    "tr": "Cihaz bulunamadı (%@)",
+    "de": "Gerät nicht gefunden (%@)"
+  },
+  "Dial": {
+    "en": "Dial",
+    "tr": "Ara",
+    "de": "Wählen"
+  },
+  "Dial on Phone": {
+    "en": "Dial on Phone",
+    "tr": "Telefondan ara",
+    "de": "Auf dem Telefon wählen"
+  },
+  "Disconnect": {
+    "en": "Disconnect",
+    "tr": "Bağlantıyı Kes",
+    "de": "Trennen"
+  },
+  "Disconnect HFP": {
+    "en": "Disconnect HFP",
+    "tr": "HFP Bağlantısını Kes",
+    "de": "HFP trennen"
+  },
+  "Dismiss notification": {
+    "en": "Dismiss notification",
+    "tr": "Bildirimi kapat",
+    "de": "Benachrichtigung schließen"
+  },
+  "Dismiss on Phone": {
+    "en": "Dismiss on Phone",
+    "tr": "Telefonda Kapat",
+    "de": "Auf dem Telefon schließen"
+  },
+  "Do Not Disturb (mute Mac notifications)": {
+    "en": "Do Not Disturb (mute Mac notifications)",
+    "tr": "Rahatsız Etme (Mac bildirimlerini sustur)",
+    "de": "Nicht stören (Mac-Benachrichtigungen stummschalten)"
+  },
+  "Do Not Disturb (mute all Mac notifications)": {
+    "en": "Do Not Disturb (mute all Mac notifications)",
+    "tr": "Rahatsız Etme (Tüm Mac bildirimlerini sustur)",
+    "de": "Nicht stören (alle Mac-Benachrichtigungen stummschalten)"
+  },
+  "Do Not Disturb is on — notifications are muted but still appear in the list": {
+    "en": "Do Not Disturb is on — notifications are muted but still appear in the list",
+    "tr": "Rahatsız Etme açık — bildirimler susturuldu, listeye düşmeye devam ediyor",
+    "de": "„Nicht stören“ ist aktiv — Benachrichtigungen sind stumm, erscheinen aber weiterhin in der Liste"
+  },
+  "Download": {
+    "en": "Download",
+    "tr": "İndir",
+    "de": "Herunterladen"
+  },
+  "Dragging swipes.": {
+    "en": "Dragging swipes.",
+    "tr": "Sürüklemek kaydırma (swipe) yapar.",
+    "de": "Ziehen mit der Maus wischt auf dem Telefon."
+  },
+  "Drop files here": {
+    "en": "Drop files here",
+    "tr": "Dosyaları buraya sürükleyip bırakın",
+    "de": "Dateien hier ablegen"
+  },
+  "E2EE %@": {
+    "en": "E2EE %@",
+    "tr": "E2EE %@",
+    "de": "E2EE %@"
+  },
+  "E2EE not established!": {
+    "en": "E2EE not established!",
+    "tr": "E2EE kurulu değil!",
+    "de": "E2EE nicht aufgebaut!"
+  },
+  "E2EE: %@": {
+    "en": "E2EE: %@",
+    "tr": "E2EE: %@",
+    "de": "E2EE: %@"
+  },
+  "Edit": {
+    "en": "Edit",
+    "tr": "Düzen",
+    "de": "Bearbeiten"
+  },
+  "Edit in keypad": {
+    "en": "Edit in keypad",
+    "tr": "Tuş takımında düzenle",
+    "de": "Auf der Tastatur bearbeiten"
+  },
+  "Encrypted connection": {
+    "en": "Encrypted connection",
+    "tr": "Şifreli bağlantı",
+    "de": "Verschlüsselte Verbindung"
+  },
+  "Encrypted connection: %@": {
+    "en": "Encrypted connection: %@",
+    "tr": "Şifreli bağlantı: %@",
+    "de": "Verschlüsselte Verbindung: %@"
+  },
+  "Encrypted notification path phone → Mac verified.": {
+    "en": "Encrypted notification path phone → Mac verified.",
+    "tr": "Telefon → Mac şifreli bildirim yolu doğrulandı.",
+    "de": "Verschlüsselter Benachrichtigungsweg Telefon → Mac bestätigt."
+  },
+  "Encrypted transfer speed and SHA-256 test over local LAN TCP": {
+    "en": "Encrypted transfer speed and SHA-256 test over local LAN TCP",
+    "tr": "Yerel LAN TCP üzerinden şifreli aktarım hızı ve SHA-256 testi",
+    "de": "Verschlüsselte Übertragungsgeschwindigkeit und SHA-256-Test über lokales LAN-TCP"
+  },
+  "Encryption": {
+    "en": "Encryption",
+    "tr": "Şifreleme",
+    "de": "Verschlüsselung"
+  },
+  "End": {
+    "en": "End",
+    "tr": "Bitir",
+    "de": "Beenden"
+  },
+  "End-to-End Encryption & Persistent Device Identity (TOFU)": {
+    "en": "End-to-End Encryption & Persistent Device Identity (TOFU)",
+    "tr": "Uçtan Uca Şifreleme & Kalıcı Cihaz Kimliği (TOFU)",
+    "de": "Ende-zu-Ende-Verschlüsselung & persistente Geräteidentität (TOFU)"
+  },
+  "End-to-End Encryption Active (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)": {
+    "en": "End-to-End Encryption Active (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)",
+    "tr": "Uçtan Uca Şifreleme Etkin (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)",
+    "de": "Ende-zu-Ende-Verschlüsselung aktiv (P-256 ECDH + HKDF-SHA256 + AES-256-GCM)"
+  },
+  "End-to-End Test Center": {
+    "en": "End-to-End Test Center",
+    "tr": "Uçtan Uca Test Merkezi",
+    "de": "Ende-zu-Ende-Testzentrum"
+  },
+  "Error: %@": {
+    "en": "Error: %@",
+    "tr": "Hata: %@",
+    "de": "Fehler: %@"
+  },
+  "Every connection creates fresh ephemeral keys (forward secrecy) with counter-based replay protection.": {
+    "en": "Every connection creates fresh ephemeral keys (forward secrecy) with counter-based replay protection.",
+    "tr": "Her bağlantıda yeni geçici anahtar üretilir (ileri gizlilik) ve sayaç tabanlı tekrarlama koruması uygulanır.",
+    "de": "Jede Verbindung erzeugt neue kurzlebige Schlüssel (Forward Secrecy) mit zählerbasiertem Schutz vor Wiederholungsangriffen."
+  },
+  "Fetching from phone…": {
+    "en": "Fetching from phone…",
+    "tr": "Telefondan alınıyor…",
+    "de": "Wird vom Telefon abgerufen…"
+  },
+  "File": {
+    "en": "File",
+    "tr": "Dosya",
+    "de": "Ablage"
+  },
+  "File Received from Phone": {
+    "en": "File Received from Phone",
+    "tr": "Telefondan Dosya Geldi",
+    "de": "Datei vom Telefon empfangen"
+  },
+  "File incomplete (%@ / %@)": {
+    "en": "File incomplete (%@ / %@)",
+    "tr": "Dosya eksik geldi (%@ / %@)",
+    "de": "Datei unvollständig (%@ / %@)"
+  },
+  "Files & Links": {
+    "en": "Files & Links",
+    "tr": "Dosya & Bağlantı",
+    "de": "Dateien & Links"
+  },
+  "Files over 25 MB need both devices on the same Wi-Fi network.": {
+    "en": "Files over 25 MB need both devices on the same Wi-Fi network.",
+    "tr": "25 MB'tan büyük dosyalar için iki cihaz da aynı Wi-Fi ağında olmalı.",
+    "de": "Für Dateien über 25 MB müssen beide Geräte im selben WLAN sein."
+  },
+  "Filter": {
+    "en": "Filter",
+    "tr": "Filtre",
+    "de": "Filter"
+  },
+  "Fingerprint mismatch! Mac=%@ Phone=%@": {
+    "en": "Fingerprint mismatch! Mac=%@ Phone=%@",
+    "tr": "Parmak izi uyuşmadı! Mac=%@ Telefon=%@",
+    "de": "Fingerabdruck stimmt nicht überein! Mac=%@ Telefon=%@"
+  },
+  "Folders cannot be sent. Compress the folder first.": {
+    "en": "Folders cannot be sent. Compress the folder first.",
+    "tr": "Klasör gönderilemez. Önce klasörü sıkıştırın.",
+    "de": "Ordner lassen sich nicht senden. Komprimiere den Ordner zuerst."
+  },
+  "For touch input, PocketBridge must be on under Accessibility on the phone.": {
+    "en": "For touch input, PocketBridge must be on under Accessibility on the phone.",
+    "tr": "Dokunma için telefonda Erişilebilirlik → PocketBridge açık olmalı.",
+    "de": "Für Toucheingaben muss PocketBridge auf dem Telefon unter Bedienungshilfen aktiviert sein."
+  },
+  "HFP + SCO audio channel OPEN!": {
+    "en": "HFP + SCO audio channel OPEN!",
+    "tr": "HFP + SCO ses kanalı AÇIK!",
+    "de": "HFP- und SCO-Audiokanal offen!"
+  },
+  "HFP + SCO audio channel is currently OPEN": {
+    "en": "HFP + SCO audio channel is currently OPEN",
+    "tr": "HFP + SCO ses kanalı şu an AÇIK",
+    "de": "HFP- und SCO-Audiokanal ist gerade offen"
+  },
+  "HFP closed": {
+    "en": "HFP closed",
+    "tr": "HFP kapandı",
+    "de": "HFP geschlossen"
+  },
+  "HFP connected (SCO closed)": {
+    "en": "HFP connected (SCO closed)",
+    "tr": "HFP bağlı (SCO kapalı)",
+    "de": "HFP verbunden (SCO geschlossen)"
+  },
+  "HFP connected (SLC open)": {
+    "en": "HFP connected (SLC open)",
+    "tr": "HFP bağlı (SLC açık)",
+    "de": "HFP verbunden (SLC offen)"
+  },
+  "HFP connected — try SCO audio from the Calls tab": {
+    "en": "HFP connected — try SCO audio from the Calls tab",
+    "tr": "HFP bağlı — Aramalar sekmesinden SCO sesini deneyebilirsiniz",
+    "de": "HFP verbunden — probiere SCO-Audio im Tab „Anrufe“"
+  },
+  "HFP connecting…": {
+    "en": "HFP connecting…",
+    "tr": "HFP bağlanıyor…",
+    "de": "HFP verbindet…"
+  },
+  "HFP connection error (code %ld)": {
+    "en": "HFP connection error (code %ld)",
+    "tr": "HFP bağlantı hatası (kod %ld)",
+    "de": "HFP-Verbindungsfehler (Code %ld)"
+  },
+  "HFP could not be started": {
+    "en": "HFP could not be started",
+    "tr": "HFP başlatılamadı",
+    "de": "HFP konnte nicht gestartet werden"
+  },
+  "HFP not connected": {
+    "en": "HFP not connected",
+    "tr": "HFP bağlı değil",
+    "de": "HFP nicht verbunden"
+  },
+  "Handshake timed out": {
+    "en": "Handshake timed out",
+    "tr": "El sıkışma zaman aşımı",
+    "de": "Zeitüberschreitung beim Handshake"
+  },
+  "Hidden number": {
+    "en": "Hidden number",
+    "tr": "Gizli numara",
+    "de": "Unterdrückte Nummer"
+  },
+  "Hide Others": {
+    "en": "Hide Others",
+    "tr": "Diğerlerini Gizle",
+    "de": "Andere ausblenden"
+  },
+  "Hide PocketBridge": {
+    "en": "Hide PocketBridge",
+    "tr": "PocketBridge'i Gizle",
+    "de": "PocketBridge ausblenden"
+  },
+  "Home": {
+    "en": "Home",
+    "tr": "Ana ekran",
+    "de": "Startbildschirm"
+  },
+  "If Wi-Fi drops briefly, the stream reconnects by itself.": {
+    "en": "If Wi-Fi drops briefly, the stream reconnects by itself.",
+    "tr": "Wi-Fi kısa süre koparsa akış kendiliğinden yeniden bağlanır.",
+    "de": "Bricht das WLAN kurz ab, verbindet sich der Stream von selbst wieder."
+  },
+  "Incoming": {
+    "en": "Incoming",
+    "tr": "Gelen",
+    "de": "Eingehend"
+  },
+  "Incoming Call": {
+    "en": "Incoming Call",
+    "tr": "Gelen Arama",
+    "de": "Eingehender Anruf"
+  },
+  "Incoming files are saved to the PocketBridge folder in Downloads.": {
+    "en": "Incoming files are saved to the PocketBridge folder in Downloads.",
+    "tr": "Gelen dosyalar İndirilenler klasöründeki PocketBridge klasörüne kaydedilir.",
+    "de": "Eingehende Dateien werden im Ordner PocketBridge in Downloads gespeichert."
+  },
+  "Incoming notifications appear here and in Notification Center with their real app icons.": {
+    "en": "Incoming notifications appear here and in Notification Center with their real app icons.",
+    "tr": "Gelen bildirimler gerçek uygulama ikonlarıyla hem burada hem macOS Bildirim Merkezi'nde görünür.",
+    "de": "Eingehende Benachrichtigungen erscheinen hier und in der Mitteilungszentrale mit ihren echten App-Symbolen."
+  },
+  "Installed version": {
+    "en": "Installed version",
+    "tr": "Telefondaki sürüm",
+    "de": "Installierte Version"
+  },
+  "Installing update (version %ld).": {
+    "en": "Installing update (version %ld).",
+    "tr": "Güncelleme kuruluyor (sürüm %ld).",
+    "de": "Update wird installiert (Version %ld)."
+  },
+  "Invalid encrypted packet received": {
+    "en": "Invalid encrypted packet received",
+    "tr": "Geçersiz şifreli paket alındı",
+    "de": "Ungültiges verschlüsseltes Paket empfangen"
+  },
+  "Keypad": {
+    "en": "Keypad",
+    "tr": "Tuş Takımı",
+    "de": "Tastatur"
+  },
+  "Latency: %ld ms": {
+    "en": "Latency: %ld ms",
+    "tr": "Gecikme: %ld ms",
+    "de": "Latenz: %ld ms"
+  },
+  "Link opening, media, camera and call services ready": {
+    "en": "Link opening, media, camera and call services ready",
+    "tr": "Bağlantı açma, medya, kamera ve arama servisleri hazır",
+    "de": "Link-Öffnen, Medien, Kamera und Anrufdienste bereit"
+  },
+  "Link to open on phone (https://…)": {
+    "en": "Link to open on phone (https://…)",
+    "tr": "Telefonda açılacak bağlantı (https://…)",
+    "de": "Link für das Telefon (https://…)"
+  },
+  "Links & Clipboard": {
+    "en": "Links & Clipboard",
+    "tr": "Bağlantılar & Pano",
+    "de": "Links & Zwischenablage"
+  },
+  "Live": {
+    "en": "Live",
+    "tr": "Canlı",
+    "de": "Live"
+  },
+  "Live test notification from the phone to Notification Center": {
+    "en": "Live test notification from the phone to Notification Center",
+    "tr": "Telefondan Mac Bildirim Merkezi'ne canlı test bildirimi",
+    "de": "Live-Testbenachrichtigung vom Telefon in die Mitteilungszentrale"
+  },
+  "Loading older photos…": {
+    "en": "Loading older photos…",
+    "tr": "Daha eski fotoğraflar yükleniyor…",
+    "de": "Ältere Fotos werden geladen…"
+  },
+  "Local Wi-Fi IP, H.264 receiver and remote input service": {
+    "en": "Local Wi-Fi IP, H.264 receiver and remote input service",
+    "tr": "Yerel Wi-Fi IP, H.264 alıcı ve uzaktan dokunma servisi",
+    "de": "Lokale WLAN-IP, H.264-Empfänger und Dienst für Ferneingaben"
+  },
+  "Log": {
+    "en": "Log",
+    "tr": "Günlük",
+    "de": "Protokoll"
+  },
+  "Mac Bluetooth Address": {
+    "en": "Mac Bluetooth Address",
+    "tr": "Mac BT Adresi",
+    "de": "Mac-Bluetooth-Adresse"
+  },
+  "Mac IP: %@": {
+    "en": "Mac IP: %@",
+    "tr": "Mac IP: %@",
+    "de": "Mac-IP: %@"
+  },
+  "Mac permanent identity (SHA-256):": {
+    "en": "Mac permanent identity (SHA-256):",
+    "tr": "Mac Kalıcı Kimlik (SHA-256):",
+    "de": "Permanente Mac-Identität (SHA-256):"
+  },
+  "Media": {
+    "en": "Media",
+    "tr": "Medya",
+    "de": "Medien"
+  },
+  "Media & Now Playing": {
+    "en": "Media & Now Playing",
+    "tr": "Medya & Şu An Çalıyor",
+    "de": "Medien & Wiedergabe"
+  },
+  "Messages": {
+    "en": "Messages",
+    "tr": "Mesajlar",
+    "de": "Nachrichten"
+  },
+  "Minimize": {
+    "en": "Minimize",
+    "tr": "Küçült",
+    "de": "Im Dock ablegen"
+  },
+  "Mirroring was ended on the phone.": {
+    "en": "Mirroring was ended on the phone.",
+    "tr": "Yansıtma telefonda sonlandırıldı.",
+    "de": "Die Spiegelung wurde auf dem Telefon beendet."
+  },
+  "Missed": {
+    "en": "Missed",
+    "tr": "Cevapsız",
+    "de": "Verpasst"
+  },
+  "Missing permissions: %@": {
+    "en": "Missing permissions: %@",
+    "tr": "Eksik izinler: %@",
+    "de": "Fehlende Berechtigungen: %@"
+  },
+  "Move Audio to Mac": {
+    "en": "Move Audio to Mac",
+    "tr": "Sesi Mac'e Al",
+    "de": "Audio auf den Mac"
+  },
+  "Move Audio to Phone": {
+    "en": "Move Audio to Phone",
+    "tr": "Sesi Telefona Ver",
+    "de": "Audio aufs Telefon"
+  },
+  "Name or number": {
+    "en": "Name or number",
+    "tr": "İsim veya numara",
+    "de": "Name oder Nummer"
+  },
+  "New SMS": {
+    "en": "New SMS",
+    "tr": "Yeni SMS",
+    "de": "Neue SMS"
+  },
+  "Next Photo": {
+    "en": "Next Photo",
+    "tr": "Sonraki Fotoğraf",
+    "de": "Nächstes Foto"
+  },
+  "Next Track": {
+    "en": "Next Track",
+    "tr": "Sonraki Parça",
+    "de": "Nächster Titel"
+  },
+  "No E2EE verification reply from the phone": {
+    "en": "No E2EE verification reply from the phone",
+    "tr": "Telefondan E2EE doğrulama yanıtı gelmedi",
+    "de": "Keine E2EE-Bestätigung vom Telefon"
+  },
+  "No HFP record cached yet — try it live with Connect HFP in the Calls tab": {
+    "en": "No HFP record cached yet — try it live with Connect HFP in the Calls tab",
+    "tr": "HFP kaydı henüz önbellekte yok — Aramalar sekmesinden 'HFP Bağlan' ile canlı deneyin",
+    "de": "Noch kein HFP-Eintrag zwischengespeichert — probiere es live mit „HFP verbinden“ im Tab „Anrufe“"
+  },
+  "No Mac Wi-Fi IP": {
+    "en": "No Mac Wi-Fi IP",
+    "tr": "Mac Wi-Fi IP yok",
+    "de": "Keine WLAN-IP auf dem Mac"
+  },
+  "No calls yet.": {
+    "en": "No calls yet.",
+    "tr": "Arama kaydı boş.",
+    "de": "Noch keine Anrufe."
+  },
+  "No confirmation": {
+    "en": "No confirmation",
+    "tr": "Onay alınamadı",
+    "de": "Keine Bestätigung"
+  },
+  "No confirmation before the app quit": {
+    "en": "No confirmation before the app quit",
+    "tr": "Uygulama kapanmadan onay alınamadı",
+    "de": "Keine Bestätigung, bevor die App beendet wurde"
+  },
+  "No confirmation from the phone": {
+    "en": "No confirmation from the phone",
+    "tr": "Telefondan onay alınamadı",
+    "de": "Keine Bestätigung vom Telefon"
+  },
+  "No echo reply": {
+    "en": "No echo reply",
+    "tr": "Echo yanıtı gelmedi",
+    "de": "Keine Echo-Antwort"
+  },
+  "No file transfers yet. You can also send something here from the phone with Share → Send to Mac (PocketBridge) in any app.": {
+    "en": "No file transfers yet. You can also send something here from the phone with Share → Send to Mac (PocketBridge) in any app.",
+    "tr": "Henüz dosya aktarımı yok. Telefondan herhangi bir uygulamada Paylaş → Mac'e Gönder (PocketBridge) seçerek de buraya gönderebilirsiniz.",
+    "de": "Noch keine Dateiübertragungen. Du kannst auch vom Telefon aus in jeder App über „Teilen → An Mac senden (PocketBridge)“ etwas hierher senden."
+  },
+  "No local Wi-Fi IP found on the Mac — using the Bluetooth fallback": {
+    "en": "No local Wi-Fi IP found on the Mac — using the Bluetooth fallback",
+    "tr": "Mac yerel Wi-Fi IP bulunamadı — Bluetooth yedek yol kullanılır",
+    "de": "Keine lokale WLAN-IP auf dem Mac gefunden — Bluetooth-Ausweichweg wird verwendet"
+  },
+  "No local Wi-Fi found on the Mac for the update (Mac and phone must be on the same network).": {
+    "en": "No local Wi-Fi found on the Mac for the update (Mac and phone must be on the same network).",
+    "tr": "Güncelleme için Mac'te yerel Wi-Fi bulunamadı (Mac ve telefon aynı ağda olmalı).",
+    "de": "Für das Update wurde kein lokales WLAN auf dem Mac gefunden (Mac und Telefon müssen im selben Netzwerk sein)."
+  },
+  "No messages": {
+    "en": "No messages",
+    "tr": "Mesaj yok",
+    "de": "Keine Nachrichten"
+  },
+  "No messages found on the phone. Use the button at the top left to write a new one.": {
+    "en": "No messages found on the phone. Use the button at the top left to write a new one.",
+    "tr": "Telefonda SMS bulunamadı. Yeni mesaj için sol üstteki düğmeyi kullanın.",
+    "de": "Keine Nachrichten auf dem Telefon gefunden. Nutze die Schaltfläche oben links, um eine neue zu schreiben."
+  },
+  "No notifications yet": {
+    "en": "No notifications yet",
+    "tr": "Henüz bildirim yok",
+    "de": "Noch keine Benachrichtigungen"
+  },
+  "No notifications yet.": {
+    "en": "No notifications yet.",
+    "tr": "Henüz bildirim yok.",
+    "de": "Noch keine Benachrichtigungen."
+  },
+  "No paired Bluetooth device": {
+    "en": "No paired Bluetooth device",
+    "tr": "Eşleşmiş Bluetooth cihazı yok",
+    "de": "Kein gekoppeltes Bluetooth-Gerät"
+  },
+  "No photos": {
+    "en": "No photos",
+    "tr": "Fotoğraf yok",
+    "de": "Keine Fotos"
+  },
+  "No photos found on the phone.": {
+    "en": "No photos found on the phone.",
+    "tr": "Telefonda fotoğraf bulunamadı.",
+    "de": "Keine Fotos auf dem Telefon gefunden."
+  },
+  "No screen mirroring readiness reply": {
+    "en": "No screen mirroring readiness reply",
+    "tr": "Ekran yansıtma hazırlık yanıtı gelmedi",
+    "de": "Keine Antwort zur Spiegelungsbereitschaft"
+  },
+  "None": {
+    "en": "None",
+    "tr": "Yok",
+    "de": "Keine"
+  },
+  "Not connected": {
+    "en": "Not connected",
+    "tr": "Bağlı değil",
+    "de": "Nicht verbunden"
+  },
+  "Not connected — connect to your phone first.": {
+    "en": "Not connected — connect to your phone first.",
+    "tr": "Bağlı değil — önce telefona bağlanın.",
+    "de": "Nicht verbunden — verbinde zuerst dein Telefon."
+  },
+  "Not delivered": {
+    "en": "Not delivered",
+    "tr": "İletilemedi",
+    "de": "Nicht zugestellt"
+  },
+  "Not delivered — %@": {
+    "en": "Not delivered — %@",
+    "tr": "İletilemedi — %@",
+    "de": "Nicht zugestellt — %@"
+  },
+  "Not pinned yet": {
+    "en": "Not pinned yet",
+    "tr": "Henüz sabitlenmedi",
+    "de": "Noch nicht gepinnt"
+  },
+  "Nothing playing on the phone": {
+    "en": "Nothing playing on the phone",
+    "tr": "Telefonda çalan medya yok",
+    "de": "Auf dem Telefon spielt gerade nichts"
+  },
+  "Notification Center: On": {
+    "en": "Notification Center: On",
+    "tr": "Bildirim Merkezi: Açık",
+    "de": "Mitteilungszentrale: Ein"
+  },
+  "Notification bridge working": {
+    "en": "Notification bridge working",
+    "tr": "Bildirim Köprüsü Çalışıyor",
+    "de": "Benachrichtigungsbrücke funktioniert"
+  },
+  "Notification panel": {
+    "en": "Notification panel",
+    "tr": "Bildirim paneli",
+    "de": "Benachrichtigungsleiste"
+  },
+  "Notification permission off": {
+    "en": "Notification permission off",
+    "tr": "Bildirim İzni Kapalı",
+    "de": "Benachrichtigungsberechtigung deaktiviert"
+  },
+  "Notification test did not answer": {
+    "en": "Notification test did not answer",
+    "tr": "Bildirim testi yanıt vermedi",
+    "de": "Benachrichtigungs-Test hat nicht geantwortet"
+  },
+  "Notifications": {
+    "en": "Notifications",
+    "tr": "Bildirimler",
+    "de": "Mitteilungen"
+  },
+  "Notifications from Phone": {
+    "en": "Notifications from Phone",
+    "tr": "Telefondan Gelen Bildirimler",
+    "de": "Benachrichtigungen vom Telefon"
+  },
+  "Number": {
+    "en": "Number",
+    "tr": "Numara",
+    "de": "Nummer"
+  },
+  "Off": {
+    "en": "Off",
+    "tr": "Kapalı",
+    "de": "Aus"
+  },
+  "On phone: %@": {
+    "en": "On phone: %@",
+    "tr": "Telefonda: %@",
+    "de": "Auf dem Telefon: %@"
+  },
+  "On the phone, PocketBridge → Permissions → App permissions (Contacts) must be on.": {
+    "en": "On the phone, PocketBridge → Permissions → App permissions (Contacts) must be on.",
+    "tr": "Telefonda PocketBridge → İzinler → Uygulama izinleri (Rehber) açık olmalı.",
+    "de": "Auf dem Telefon muss PocketBridge → Berechtigungen → App-Berechtigungen (Kontakte) aktiviert sein."
+  },
+  "On the phone, open PocketBridge → Permissions → App permissions and allow SMS.": {
+    "en": "On the phone, open PocketBridge → Permissions → App permissions and allow SMS.",
+    "tr": "Telefonda PocketBridge → İzinler → Uygulama izinleri üzerinden SMS iznini verin.",
+    "de": "Öffne auf dem Telefon PocketBridge → Berechtigungen → App-Berechtigungen und erlaube SMS."
+  },
+  "On the phone, open PocketBridge → Permissions → App permissions and allow photos.": {
+    "en": "On the phone, open PocketBridge → Permissions → App permissions and allow photos.",
+    "tr": "Telefonda PocketBridge → İzinler → Uygulama izinleri üzerinden fotoğraf iznini verin.",
+    "de": "Öffne auf dem Telefon PocketBridge → Berechtigungen → App-Berechtigungen und erlaube Fotos."
+  },
+  "On the phone, open PocketBridge → Permissions → App permissions and allow the call log.": {
+    "en": "On the phone, open PocketBridge → Permissions → App permissions and allow the call log.",
+    "tr": "Telefonda PocketBridge → İzinler → Uygulama izinleri üzerinden arama kaydı iznini verin.",
+    "de": "Öffne auf dem Telefon PocketBridge → Berechtigungen → App-Berechtigungen und erlaube die Anrufliste."
+  },
+  "Once connected, notifications appear here and in Notification Center.": {
+    "en": "Once connected, notifications appear here and in Notification Center.",
+    "tr": "Telefona bağlanınca bildirimler burada ve macOS Bildirim Merkezi'nde görünür.",
+    "de": "Nach dem Verbinden erscheinen Benachrichtigungen hier und in der Mitteilungszentrale."
+  },
+  "Once connected, phone notifications appear here and in Notification Center with their real app icons.": {
+    "en": "Once connected, phone notifications appear here and in Notification Center with their real app icons.",
+    "tr": "Bağlandıktan sonra telefon bildirimleri burada ve macOS Bildirim Merkezi'nde gerçek uygulama ikonlarıyla görünür.",
+    "de": "Nach dem Verbinden erscheinen Telefonbenachrichtigungen hier und in der Mitteilungszentrale mit ihren echten App-Symbolen."
+  },
+  "Once connected, your contacts are fetched to this Mac, end-to-end encrypted, and stored.": {
+    "en": "Once connected, your contacts are fetched to this Mac, end-to-end encrypted, and stored.",
+    "tr": "Telefon bağlanınca rehber şifreli olarak bu Mac'e alınır ve saklanır.",
+    "de": "Nach dem Verbinden werden deine Kontakte Ende-zu-Ende-verschlüsselt auf diesen Mac übertragen und gespeichert."
+  },
+  "Once connected, your messages appear here, end-to-end encrypted.": {
+    "en": "Once connected, your messages appear here, end-to-end encrypted.",
+    "tr": "Bağlanınca SMS'ler şifreli olarak burada görünür.",
+    "de": "Nach dem Verbinden erscheinen deine Nachrichten hier, Ende-zu-Ende-verschlüsselt."
+  },
+  "Once connected, your recent calls appear here.": {
+    "en": "Once connected, your recent calls appear here.",
+    "tr": "Telefona bağlanınca son aramalar burada görünür.",
+    "de": "Nach dem Verbinden erscheinen hier deine letzten Anrufe."
+  },
+  "Once connected, your recent photos appear here.": {
+    "en": "Once connected, your recent photos appear here.",
+    "tr": "Telefona bağlanınca son fotoğraflar burada görünür.",
+    "de": "Nach dem Verbinden erscheinen hier deine letzten Fotos."
+  },
+  "One click tests Bluetooth, AES-256-GCM encryption, permissions, Notification Center, SMS, Universal Clipboard, 64 KB file integrity (SHA-256) and the HFP profile on both devices at once.": {
+    "en": "One click tests Bluetooth, AES-256-GCM encryption, permissions, Notification Center, SMS, Universal Clipboard, 64 KB file integrity (SHA-256) and the HFP profile on both devices at once.",
+    "tr": "Tek tuşla Bluetooth, AES-256-GCM şifreleme, izinler, Bildirim Merkezi, SMS, Evrensel Pano, 64 KB dosya bütünlüğü (SHA-256) ve HFP profilini iki cihazda aynı anda sınar.",
+    "de": "Ein Klick testet Bluetooth, AES-256-GCM-Verschlüsselung, Berechtigungen, Mitteilungszentrale, SMS, universelle Zwischenablage, 64-KB-Dateiintegrität (SHA-256) und das HFP-Profil auf beiden Geräten gleichzeitig."
+  },
+  "Open": {
+    "en": "Open",
+    "tr": "Aç",
+    "de": "Öffnen"
+  },
+  "Open Main Window": {
+    "en": "Open Main Window",
+    "tr": "Ana Pencereyi Aç",
+    "de": "Hauptfenster öffnen"
+  },
+  "Open in Preview": {
+    "en": "Open in Preview",
+    "tr": "Önizleme'de Aç",
+    "de": "In Vorschau öffnen"
+  },
+  "Open on Phone": {
+    "en": "Open on Phone",
+    "tr": "Telefonda Aç",
+    "de": "Auf dem Telefon öffnen"
+  },
+  "Outgoing": {
+    "en": "Outgoing",
+    "tr": "Giden",
+    "de": "Ausgehend"
+  },
+  "Overview": {
+    "en": "Overview",
+    "tr": "Genel Bakış",
+    "de": "Übersicht"
+  },
+  "P-256 ECDH + AES-256-GCM end-to-end encryption is active. The code must match the 6-digit code shown on the phone.": {
+    "en": "P-256 ECDH + AES-256-GCM end-to-end encryption is active. The code must match the 6-digit code shown on the phone.",
+    "tr": "P-256 ECDH + AES-256-GCM uçtan uca şifreleme etkin. Kod, telefondaki 6 haneli kodla aynı olmalıdır.",
+    "de": "Die Ende-zu-Ende-Verschlüsselung (P-256 ECDH + AES-256-GCM) ist aktiv. Der Code muss mit dem 6-stelligen Code auf dem Telefon übereinstimmen."
+  },
+  "P-256 ECDH session and 6-digit fingerprint match": {
+    "en": "P-256 ECDH session and 6-digit fingerprint match",
+    "tr": "P-256 ECDH oturumu ve 6 haneli parmak izi eşleşmesi",
+    "de": "P-256-ECDH-Sitzung und Übereinstimmung des 6-stelligen Fingerabdrucks"
+  },
+  "P-256 ECDSA identity pinned: %@…": {
+    "en": "P-256 ECDSA identity pinned: %@…",
+    "tr": "P-256 ECDSA kimlik pinli: %@…",
+    "de": "P-256-ECDSA-Identität gepinnt: %@…"
+  },
+  "Partial support": {
+    "en": "Partial support",
+    "tr": "Kısmi destek",
+    "de": "Teilweise Unterstützung"
+  },
+  "Paste": {
+    "en": "Paste",
+    "tr": "Yapıştır",
+    "de": "Einsetzen"
+  },
+  "Per-App Notification Filter": {
+    "en": "Per-App Notification Filter",
+    "tr": "Uygulama Bazlı Bildirim Filtresi",
+    "de": "Benachrichtigungsfilter pro App"
+  },
+  "Per-app notification filter and Do Not Disturb": {
+    "en": "Per-app notification filter and Do Not Disturb",
+    "tr": "Uygulama bazlı bildirim filtresi ve Rahatsız Etme",
+    "de": "Benachrichtigungsfilter pro App und „Nicht stören“"
+  },
+  "Persistent device identity not verified": {
+    "en": "Persistent device identity not verified",
+    "tr": "Kalıcı cihaz kimliği doğrulanmamış",
+    "de": "Persistente Geräteidentität nicht bestätigt"
+  },
+  "Phone": {
+    "en": "Phone",
+    "tr": "Telefon",
+    "de": "Telefon"
+  },
+  "Phone %ld": {
+    "en": "Phone %ld",
+    "tr": "Telefon %ld",
+    "de": "Telefon %ld"
+  },
+  "Phone App": {
+    "en": "Phone App",
+    "tr": "Telefon Uygulaması",
+    "de": "Telefon-App"
+  },
+  "Phone HFP Audio Gateway (0x111F) SDP record check": {
+    "en": "Phone HFP Audio Gateway (0x111F) SDP record check",
+    "tr": "Telefonun HFP Audio Gateway (0x111F) SDP kaydı kontrolü",
+    "de": "Prüfung des HFP-Audio-Gateway-SDP-Eintrags (0x111F) des Telefons"
+  },
+  "Phone HFP Audio Gateway (0x111F) found — switch to the Calls tab for a live test": {
+    "en": "Phone HFP Audio Gateway (0x111F) found — switch to the Calls tab for a live test",
+    "tr": "Telefonda HFP Audio Gateway (0x111F) bulundu — canlı test için Aramalar sekmesine geçin",
+    "de": "HFP-Audio-Gateway (0x111F) des Telefons gefunden — wechsle für einen Live-Test in den Tab „Anrufe“"
+  },
+  "Phone SMS database access and the SEND_SMS permission (sends no SMS)": {
+    "en": "Phone SMS database access and the SEND_SMS permission (sends no SMS)",
+    "tr": "Telefon SMS veritabanı erişimi ve SEND_SMS izni (SMS harcamaz)",
+    "de": "Zugriff auf die SMS-Datenbank des Telefons und die Berechtigung SEND_SMS (sendet keine SMS)"
+  },
+  "Phone aborted the transfer": {
+    "en": "Phone aborted the transfer",
+    "tr": "Telefon gönderimi yarıda kesti",
+    "de": "Telefon hat die Übertragung abgebrochen"
+  },
+  "Phone app updated (version %ld).": {
+    "en": "Phone app updated (version %ld).",
+    "tr": "Telefon uygulaması güncellendi (sürüm %ld).",
+    "de": "Telefon-App aktualisiert (Version %ld)."
+  },
+  "Phone closed the handshake after a timeout": {
+    "en": "Phone closed the handshake after a timeout",
+    "tr": "Telefon el sıkışmayı zaman aşımıyla kapattı",
+    "de": "Telefon hat den Handshake nach einer Zeitüberschreitung beendet"
+  },
+  "Phone not connected": {
+    "en": "Phone not connected",
+    "tr": "Telefon bağlı değil",
+    "de": "Telefon nicht verbunden"
+  },
+  "Phone not found": {
+    "en": "Phone not found",
+    "tr": "Telefon bulunamadı",
+    "de": "Telefon nicht gefunden"
+  },
+  "Phone refused the connection: %@": {
+    "en": "Phone refused the connection: %@",
+    "tr": "Telefon bağlantıyı reddetti: %@",
+    "de": "Telefon hat die Verbindung abgelehnt: %@"
+  },
+  "Phone refused the handshake: %@": {
+    "en": "Phone refused the handshake: %@",
+    "tr": "Telefon el sıkışmayı reddetti: %@",
+    "de": "Telefon hat den Handshake abgelehnt: %@"
+  },
+  "Phone unreachable (code %ld)": {
+    "en": "Phone unreachable (code %ld)",
+    "tr": "Telefona erişilemedi (kod %ld)",
+    "de": "Telefon nicht erreichbar (Code %ld)"
+  },
+  "Photos": {
+    "en": "Photos",
+    "tr": "Fotoğraflar",
+    "de": "Fotos"
+  },
+  "Photos permission required": {
+    "en": "Photos permission required",
+    "tr": "Fotoğraf izni gerekli",
+    "de": "Foto-Berechtigung erforderlich"
+  },
+  "Pinned phone identity:": {
+    "en": "Pinned phone identity:",
+    "tr": "Sabitlenen telefon kimliği:",
+    "de": "Gepinnte Telefonidentität:"
+  },
+  "Play / Pause": {
+    "en": "Play / Pause",
+    "tr": "Oynat / Duraklat",
+    "de": "Wiedergabe / Pause"
+  },
+  "Play / pause media on the phone": {
+    "en": "Play / pause media on the phone",
+    "tr": "Telefonda çalan medyayı başlat / duraklat",
+    "de": "Medien auf dem Telefon abspielen / pausieren"
+  },
+  "PocketBridge cannot connect to the phone. Reset the permission (the app restarts and asks again) or turn it on in System Settings.": {
+    "en": "PocketBridge cannot connect to the phone. Reset the permission (the app restarts and asks again) or turn it on in System Settings.",
+    "tr": "PocketBridge telefona bağlanamaz. İzni sıfırlayın (uygulama yeniden açılıp tekrar sorar) ya da Sistem Ayarları'ndan açın.",
+    "de": "PocketBridge kann sich nicht mit dem Telefon verbinden. Setze die Berechtigung zurück (die App startet neu und fragt erneut) oder aktiviere sie in den Systemeinstellungen."
+  },
+  "PocketBridge service is not running on the phone": {
+    "en": "PocketBridge service is not running on the phone",
+    "tr": "Telefonda PocketBridge servisi açık değil",
+    "de": "Der PocketBridge-Dienst läuft nicht auf dem Telefon"
+  },
+  "Preview": {
+    "en": "Preview",
+    "tr": "Önizle",
+    "de": "Vorschau"
+  },
+  "Previous Photo": {
+    "en": "Previous Photo",
+    "tr": "Önceki Fotoğraf",
+    "de": "Vorheriges Foto"
+  },
+  "Previous Track": {
+    "en": "Previous Track",
+    "tr": "Önceki Parça",
+    "de": "Vorheriger Titel"
+  },
+  "Quit": {
+    "en": "Quit",
+    "tr": "Çıkış",
+    "de": "Beenden"
+  },
+  "Quit PocketBridge": {
+    "en": "Quit PocketBridge",
+    "tr": "PocketBridge'den Çık",
+    "de": "PocketBridge beenden"
+  },
+  "Reading the contact list from the phone and search-by-name readiness": {
+    "en": "Reading the contact list from the phone and search-by-name readiness",
+    "tr": "Telefondan kişi listesi okuma ve isimle arama hazırlığı",
+    "de": "Lesen der Kontaktliste vom Telefon und Bereitschaft der Namenssuche"
+  },
+  "Recent Calls": {
+    "en": "Recent Calls",
+    "tr": "Son Aramalar",
+    "de": "Letzte Anrufe"
+  },
+  "Recent Notifications": {
+    "en": "Recent Notifications",
+    "tr": "Son Bildirimler",
+    "de": "Letzte Benachrichtigungen"
+  },
+  "Recent apps": {
+    "en": "Recent apps",
+    "tr": "Son uygulamalar",
+    "de": "Zuletzt verwendete Apps"
+  },
+  "Reconnecting": {
+    "en": "Reconnecting",
+    "tr": "Yeniden bağlanıyor",
+    "de": "Wird neu verbunden"
+  },
+  "Reconnecting…": {
+    "en": "Reconnecting…",
+    "tr": "Yeniden bağlanıyor…",
+    "de": "Wird neu verbunden…"
+  },
+  "Redo": {
+    "en": "Redo",
+    "tr": "Yinele",
+    "de": "Wiederholen"
+  },
+  "Refresh Contacts": {
+    "en": "Refresh Contacts",
+    "tr": "Rehberi Yenile",
+    "de": "Kontakte aktualisieren"
+  },
+  "Refresh SMS list from phone": {
+    "en": "Refresh SMS list from phone",
+    "tr": "Telefondan SMS listesini yenile",
+    "de": "SMS-Liste vom Telefon aktualisieren"
+  },
+  "Refresh call log from phone": {
+    "en": "Refresh call log from phone",
+    "tr": "Arama kaydını telefondan yenile",
+    "de": "Anrufliste vom Telefon aktualisieren"
+  },
+  "Refresh contacts from phone": {
+    "en": "Refresh contacts from phone",
+    "tr": "Rehberi telefondan yeniden al",
+    "de": "Kontakte vom Telefon neu laden"
+  },
+  "Refresh from phone": {
+    "en": "Refresh from phone",
+    "tr": "Telefondan yenile",
+    "de": "Vom Telefon neu laden"
+  },
+  "Refresh paired Bluetooth devices": {
+    "en": "Refresh paired Bluetooth devices",
+    "tr": "Eşleşmiş Bluetooth cihazlarını yenile",
+    "de": "Gekoppelte Bluetooth-Geräte neu laden"
+  },
+  "Reject": {
+    "en": "Reject",
+    "tr": "Reddet",
+    "de": "Ablehnen"
+  },
+  "Reject / End": {
+    "en": "Reject / End",
+    "tr": "Reddet / Bitir",
+    "de": "Ablehnen / Beenden"
+  },
+  "Rejected": {
+    "en": "Rejected",
+    "tr": "Reddedildi",
+    "de": "Abgelehnt"
+  },
+  "Reply": {
+    "en": "Reply",
+    "tr": "Yanıtla",
+    "de": "Antworten"
+  },
+  "Reply not sent": {
+    "en": "Reply not sent",
+    "tr": "Yanıt gönderilmedi",
+    "de": "Antwort nicht gesendet"
+  },
+  "Reset Permission and Ask Again": {
+    "en": "Reset Permission and Ask Again",
+    "tr": "İzni Sıfırla ve Yeniden Sor",
+    "de": "Berechtigung zurücksetzen und erneut fragen"
+  },
+  "Reset Pinned Phone Identity (to Pair a New Phone)": {
+    "en": "Reset Pinned Phone Identity (to Pair a New Phone)",
+    "tr": "Sabitlenen Telefon Kimliğini Sıfırla (Yeni Telefon Eşlemek İçin)",
+    "de": "Gepinnte Telefonidentität zurücksetzen (um ein neues Telefon zu koppeln)"
+  },
+  "Resolution": {
+    "en": "Resolution",
+    "tr": "Çözünürlük",
+    "de": "Auflösung"
+  },
+  "Ring Phone": {
+    "en": "Ring Phone",
+    "tr": "Telefonu Çaldır",
+    "de": "Klingeln lassen"
+  },
+  "Rotate the phone and the video switches between landscape and portrait by itself.": {
+    "en": "Rotate the phone and the video switches between landscape and portrait by itself.",
+    "tr": "Telefonu döndürünce görüntü kendiliğinden yatay/dikey olur.",
+    "de": "Dreh das Telefon, und das Video wechselt von selbst zwischen Quer- und Hochformat."
+  },
+  "Run All Tests": {
+    "en": "Run All Tests",
+    "tr": "Tüm Testleri Başlat",
+    "de": "Alle Tests ausführen"
+  },
+  "SHA-256 mismatch!": {
+    "en": "SHA-256 mismatch!",
+    "tr": "SHA-256 uyuşmadı!",
+    "de": "SHA-256 stimmt nicht überein!"
+  },
+  "SMS permission required": {
+    "en": "SMS permission required",
+    "tr": "SMS izni gerekli",
+    "de": "SMS-Berechtigung erforderlich"
+  },
+  "SMS permissions missing": {
+    "en": "SMS permissions missing",
+    "tr": "SMS izinleri eksik",
+    "de": "SMS-Berechtigungen fehlen"
+  },
+  "SMS read/send ready": {
+    "en": "SMS read/send ready",
+    "tr": "SMS okuma/gönderme hazır",
+    "de": "SMS lesen/senden bereit"
+  },
+  "SMS test timed out": {
+    "en": "SMS test timed out",
+    "tr": "SMS testi zaman aşımına uğradı",
+    "de": "SMS-Test: Zeitüberschreitung"
+  },
+  "SMS — %@": {
+    "en": "SMS — %@",
+    "tr": "SMS — %@",
+    "de": "SMS — %@"
+  },
+  "Screen Mirroring": {
+    "en": "Screen Mirroring",
+    "tr": "Ekran Yansıtma",
+    "de": "Bildschirmspiegelung"
+  },
+  "Security": {
+    "en": "Security",
+    "tr": "Güvenlik",
+    "de": "Sicherheit"
+  },
+  "Security & Connection": {
+    "en": "Security & Connection",
+    "tr": "Güvenlik & Bağlantı",
+    "de": "Sicherheit & Verbindung"
+  },
+  "Security warning: this is not the phone that was paired. If you set it up again, reset the pinned identity in the Security tab.": {
+    "en": "Security warning: this is not the phone that was paired. If you set it up again, reset the pinned identity in the Security tab.",
+    "tr": "Güvenlik uyarısı: Bu, eşleştirilen telefon değil. Telefonu yeniden kurduysanız Güvenlik sekmesinden sabitlenen kimliği sıfırlayın.",
+    "de": "Sicherheitswarnung: Das ist nicht das gekoppelte Telefon. Wenn du es neu eingerichtet hast, setze die gepinnte Identität im Tab „Sicherheit“ zurück."
+  },
+  "See your phone screen on your Mac": {
+    "en": "See your phone screen on your Mac",
+    "tr": "Telefon ekranını Mac'te görün",
+    "de": "Sieh deinen Telefonbildschirm auf dem Mac"
+  },
+  "Select All": {
+    "en": "Select All",
+    "tr": "Tümünü Seç",
+    "de": "Alles auswählen"
+  },
+  "Selected: %@ (%@)": {
+    "en": "Selected: %@ (%@)",
+    "tr": "Seçilen: %@ (%@)",
+    "de": "Ausgewählt: %@ (%@)"
+  },
+  "Send": {
+    "en": "Send",
+    "tr": "Gönder",
+    "de": "Senden"
+  },
+  "Send File": {
+    "en": "Send File",
+    "tr": "Dosya Gönder",
+    "de": "Datei senden"
+  },
+  "Send Mac Clipboard": {
+    "en": "Send Mac Clipboard",
+    "tr": "Mac Panosunu Gönder",
+    "de": "Zwischenablage senden"
+  },
+  "Send to Phone": {
+    "en": "Send to Phone",
+    "tr": "Telefona Gönder",
+    "de": "An Telefon senden"
+  },
+  "Sending…": {
+    "en": "Sending…",
+    "tr": "Gönderiliyor…",
+    "de": "Wird gesendet…"
+  },
+  "Sent encrypted · Saved to the PocketBridge folder in Downloads · Over 25 MB only on the same Wi-Fi network": {
+    "en": "Sent encrypted · Saved to the PocketBridge folder in Downloads · Over 25 MB only on the same Wi-Fi network",
+    "tr": "Şifreli gönderilir · İndirilenler › PocketBridge klasörüne kaydedilir · 25 MB üstü yalnızca aynı Wi-Fi ağında",
+    "de": "Verschlüsselt gesendet · Im Ordner PocketBridge in Downloads gespeichert · Über 25 MB nur im selben WLAN"
+  },
+  "Sent to the phone; installing…": {
+    "en": "Sent to the phone; installing…",
+    "tr": "Telefona gönderildi; kuruluyor…",
+    "de": "An das Telefon gesendet; wird installiert…"
+  },
+  "Session encryption:": {
+    "en": "Session encryption:",
+    "tr": "Oturum Şifrelemesi:",
+    "de": "Sitzungsverschlüsselung:"
+  },
+  "Show All": {
+    "en": "Show All",
+    "tr": "Tümünü Göster",
+    "de": "Alle einblenden"
+  },
+  "Show downloaded photos in Finder": {
+    "en": "Show downloaded photos in Finder",
+    "tr": "İndirilen fotoğrafları Finder'da aç",
+    "de": "Geladene Fotos im Finder zeigen"
+  },
+  "Show in Finder": {
+    "en": "Show in Finder",
+    "tr": "Finder'da Göster",
+    "de": "Im Finder zeigen"
+  },
+  "Signed handshake and pinned device fingerprint": {
+    "en": "Signed handshake and pinned device fingerprint",
+    "tr": "İmzalı el sıkışma ve pinlenmiş cihaz parmak izi",
+    "de": "Signierter Handshake und gepinnter Geräte-Fingerabdruck"
+  },
+  "Skipped (no Bluetooth connection)": {
+    "en": "Skipped (no Bluetooth connection)",
+    "tr": "Atlandı (Bluetooth bağlantısı yok)",
+    "de": "Übersprungen (keine Bluetooth-Verbindung)"
+  },
+  "Start Mirroring": {
+    "en": "Start Mirroring",
+    "tr": "Yansıtmayı Başlat",
+    "de": "Spiegelung starten"
+  },
+  "Start PocketBridge automatically at login": {
+    "en": "Start PocketBridge automatically at login",
+    "tr": "Oturum açıldığında PocketBridge'i otomatik başlat",
+    "de": "PocketBridge bei der Anmeldung automatisch starten"
+  },
+  "Startup & Conveniences": {
+    "en": "Startup & Conveniences",
+    "tr": "Otomatik Başlatma & Günlük Kolaylıklar",
+    "de": "Start & Komfort"
+  },
+  "Status: %@": {
+    "en": "Status: %@",
+    "tr": "Durum: %@",
+    "de": "Status: %@"
+  },
+  "Stop": {
+    "en": "Stop",
+    "tr": "Durdur",
+    "de": "Stopp"
+  },
+  "Stop Mirroring": {
+    "en": "Stop Mirroring",
+    "tr": "Yansıtmayı Durdur",
+    "de": "Spiegelung beenden"
+  },
+  "Stop Ringing": {
+    "en": "Stop Ringing",
+    "tr": "Çalmayı Durdur",
+    "de": "Klingeln beenden"
+  },
+  "Stop trying to connect": {
+    "en": "Stop trying to connect",
+    "tr": "Bağlanma denemelerini durdur",
+    "de": "Verbindungsversuche beenden"
+  },
+  "Synced contacts: %ld": {
+    "en": "Synced contacts: %ld",
+    "tr": "Eşitlenen kişi sayısı: %ld",
+    "de": "Abgeglichene Kontakte: %ld"
+  },
+  "System Settings": {
+    "en": "System Settings",
+    "tr": "Sistem Ayarları",
+    "de": "Systemeinstellungen"
+  },
+  "Take Photo": {
+    "en": "Take Photo",
+    "tr": "Fotoğraf Çek",
+    "de": "Foto aufnehmen"
+  },
+  "Tap a text field on the phone and type with the Mac keyboard. ⌘V pastes, Esc goes back.": {
+    "en": "Tap a text field on the phone and type with the Mac keyboard. ⌘V pastes, Esc goes back.",
+    "tr": "Telefonda bir yazı alanına tıklayın, Mac klavyesiyle yazın. ⌘V yapıştırır, Esc geri gider.",
+    "de": "Tippe auf dem Telefon in ein Textfeld und schreibe mit der Mac-Tastatur. ⌘V fügt ein, Esc geht zurück."
+  },
+  "Test Center": {
+    "en": "Test Center",
+    "tr": "Test Merkezi",
+    "de": "Testzentrum"
+  },
+  "Test notification posted to Notification Center": {
+    "en": "Test notification posted to Notification Center",
+    "tr": "Test bildirimi macOS Bildirim Merkezi'ne gönderildi",
+    "de": "Testbenachrichtigung an die Mitteilungszentrale gesendet"
+  },
+  "Testing…": {
+    "en": "Testing…",
+    "tr": "Test ediliyor…",
+    "de": "Wird getestet…"
+  },
+  "Text Message": {
+    "en": "Text Message",
+    "tr": "SMS Mesajı",
+    "de": "Textnachricht"
+  },
+  "Text corrupted": {
+    "en": "Text corrupted",
+    "tr": "Metin bozuldu",
+    "de": "Text beschädigt"
+  },
+  "That's all": {
+    "en": "That's all",
+    "tr": "Hepsi bu kadar",
+    "de": "Das war alles"
+  },
+  "The Wi-Fi connection dropped. The stream continues by itself once the phone is back.": {
+    "en": "The Wi-Fi connection dropped. The stream continues by itself once the phone is back.",
+    "tr": "Wi-Fi bağlantısı koptu. Telefon yeniden bağlanınca akış kendiliğinden devam eder.",
+    "de": "Die WLAN-Verbindung ist abgebrochen. Der Stream läuft von selbst weiter, sobald das Telefon wieder da ist."
+  },
+  "The file cannot be read.": {
+    "en": "The file cannot be read.",
+    "tr": "Dosya okunamıyor.",
+    "de": "Die Datei kann nicht gelesen werden."
+  },
+  "The new phone version ships inside the Mac app and is installed over Wi-Fi, encrypted, when the phone connects. Some phones ask for your confirmation first, for example those with Android 10 or 11.": {
+    "en": "The new phone version ships inside the Mac app and is installed over Wi-Fi, encrypted, when the phone connects. Some phones ask for your confirmation first, for example those with Android 10 or 11.",
+    "tr": "Yeni telefon sürümü Mac uygulamasıyla birlikte gelir ve bağlanınca Wi-Fi üzerinden şifreli olarak kurulur. Bazı telefonlar önce onayınızı ister, örneğin Android 10 ve 11 kullananlar.",
+    "de": "Die neue Telefon-Version ist in der Mac-App enthalten und wird beim Verbinden verschlüsselt über WLAN installiert. Manche Telefone fragen dich vorher nach einer Bestätigung, zum Beispiel solche mit Android 10 oder 11."
+  },
+  "The phone could not prove its identity.": {
+    "en": "The phone could not prove its identity.",
+    "tr": "Telefon kimliğini kanıtlayamadı.",
+    "de": "Das Telefon konnte seine Identität nicht nachweisen."
+  },
+  "The phone could not reconnect.": {
+    "en": "The phone could not reconnect.",
+    "tr": "Telefon yeniden bağlanamadı.",
+    "de": "Das Telefon konnte sich nicht wieder verbinden."
+  },
+  "The phone did not connect. Was screen sharing allowed there?": {
+    "en": "The phone did not connect. Was screen sharing allowed there?",
+    "tr": "Telefon bağlanmadı. Ekran paylaşımına orada izin verildi mi?",
+    "de": "Das Telefon hat sich nicht verbunden. Wurde die Bildschirmfreigabe dort erlaubt?"
+  },
+  "The phone does not know this Mac: tap Pair New Mac on the phone and connect again": {
+    "en": "The phone does not know this Mac: tap Pair New Mac on the phone and connect again",
+    "tr": "Telefon bu Mac'i tanımıyor: telefonda 'Yeni Mac Eşle'ye dokunup tekrar bağlanın",
+    "de": "Das Telefon kennt diesen Mac nicht: Tippe auf dem Telefon auf „Neuen Mac koppeln“ und verbinde erneut"
+  },
+  "The phone is not allowed to install the update yet. On the phone, open PocketBridge → Permissions → App update permission.": {
+    "en": "The phone is not allowed to install the update yet. On the phone, open PocketBridge → Permissions → App update permission.",
+    "tr": "Telefonun güncellemeyi kurma izni yok. Telefonda PocketBridge → İzinler → Uygulama güncelleme izni üzerinden izin verin.",
+    "de": "Das Telefon darf das Update noch nicht installieren. Öffne dort PocketBridge → Berechtigungen → Berechtigung für App-Updates."
+  },
+  "The phone is not on Wi-Fi; the update will be sent automatically once it connects to Wi-Fi.": {
+    "en": "The phone is not on Wi-Fi; the update will be sent automatically once it connects to Wi-Fi.",
+    "tr": "Telefon Wi-Fi'a bağlı değil; Wi-Fi'a bağlanınca güncelleme otomatik gönderilecek.",
+    "de": "Das Telefon ist nicht mit einem WLAN verbunden; das Update wird automatisch gesendet, sobald es sich mit einem WLAN verbindet."
+  },
+  "The phone is on mobile data; the update will be sent by itself once it joins Wi-Fi.": {
+    "en": "The phone is on mobile data; the update will be sent by itself once it joins Wi-Fi.",
+    "tr": "Telefon mobil veride; Wi-Fi'a geçince güncelleme kendiliğinden gönderilecek.",
+    "de": "Das Telefon nutzt mobile Daten; das Update wird von selbst gesendet, sobald es mit einem WLAN verbunden ist."
+  },
+  "The saved Mac identity on the phone is different: tap Pair New Mac on the phone and connect again": {
+    "en": "The saved Mac identity on the phone is different: tap Pair New Mac on the phone and connect again",
+    "tr": "Telefondaki kayıtlı Mac kimliği farklı: telefonda 'Yeni Mac Eşle'ye dokunup tekrar bağlanın",
+    "de": "Die gespeicherte Mac-Identität auf dem Telefon ist eine andere: Tippe auf dem Telefon auf „Neuen Mac koppeln“ und verbinde erneut"
+  },
+  "This Mac is not on a local network.": {
+    "en": "This Mac is not on a local network.",
+    "tr": "Bu Mac yerel bir ağda değil.",
+    "de": "Dieser Mac ist in keinem lokalen Netzwerk."
+  },
+  "This notification can no longer be answered": {
+    "en": "This notification can no longer be answered",
+    "tr": "Bu bildirime artık yanıt verilemiyor",
+    "de": "Auf diese Benachrichtigung kann nicht mehr geantwortet werden"
+  },
+  "This sender cannot be answered.": {
+    "en": "This sender cannot be answered.",
+    "tr": "Bu göndericiye yanıt yazılamaz.",
+    "de": "Diesem Absender kann man nicht antworten."
+  },
+  "Thumbnail size": {
+    "en": "Thumbnail size",
+    "tr": "Küçük resim boyutu",
+    "de": "Vorschaugröße"
+  },
+  "To:": {
+    "en": "To:",
+    "tr": "Kime:",
+    "de": "An:"
+  },
+  "Today": {
+    "en": "Today",
+    "tr": "Bugün",
+    "de": "Heute"
+  },
+  "Transfers": {
+    "en": "Transfers",
+    "tr": "Aktarımlar",
+    "de": "Übertragungen"
+  },
+  "Try Again": {
+    "en": "Try Again",
+    "tr": "Yeniden Dene",
+    "de": "Erneut versuchen"
+  },
+  "Turkish character integrity and round-trip speed (ms)": {
+    "en": "Turkish character integrity and round-trip speed (ms)",
+    "tr": "Türkçe karakter bütünlüğü ve gidiş-dönüş hızı (ms)",
+    "de": "Integrität türkischer Zeichen und Hin-und-zurück-Zeit (ms)"
+  },
+  "Type a name or number…": {
+    "en": "Type a name or number…",
+    "tr": "İsim veya numara yazın…",
+    "de": "Name oder Nummer eingeben…"
+  },
+  "UTF-8 integrity OK (%ld ms)": {
+    "en": "UTF-8 integrity OK (%ld ms)",
+    "tr": "UTF-8 bütünlüğü tamam (%ld ms)",
+    "de": "UTF-8-Integrität in Ordnung (%ld ms)"
+  },
+  "Undo": {
+    "en": "Undo",
+    "tr": "Geri Al",
+    "de": "Widerrufen"
+  },
+  "Universal Clipboard": {
+    "en": "Universal Clipboard",
+    "tr": "Evrensel Pano",
+    "de": "Zwischenablage"
+  },
+  "Universal Clipboard (automatic Mac → phone sync)": {
+    "en": "Universal Clipboard (automatic Mac → phone sync)",
+    "tr": "Evrensel Pano (otomatik Mac → telefon eşitleme)",
+    "de": "Universelle Zwischenablage (automatischer Mac → Telefon-Abgleich)"
+  },
+  "Unknown": {
+    "en": "Unknown",
+    "tr": "Bilinmeyen",
+    "de": "Unbekannt"
+  },
+  "Unknown Number": {
+    "en": "Unknown Number",
+    "tr": "Bilinmeyen Numara",
+    "de": "Unbekannte Nummer"
+  },
+  "Unknown test": {
+    "en": "Unknown test",
+    "tr": "Bilinmeyen test",
+    "de": "Unbekannter Test"
+  },
+  "Up to date": {
+    "en": "Up to date",
+    "tr": "Güncel",
+    "de": "Aktuell"
+  },
+  "Update Now": {
+    "en": "Update Now",
+    "tr": "Şimdi Güncelle",
+    "de": "Jetzt aktualisieren"
+  },
+  "Update failed: %@": {
+    "en": "Update failed: %@",
+    "tr": "Güncelleme başarısız: %@",
+    "de": "Update fehlgeschlagen: %@"
+  },
+  "Updating phone app (%ld → %ld)…": {
+    "en": "Updating phone app (%ld → %ld)…",
+    "tr": "Telefon uygulaması güncelleniyor (%ld → %ld)…",
+    "de": "Telefon-App wird aktualisiert (%ld → %ld)…"
+  },
+  "Verification code: %@": {
+    "en": "Verification code: %@",
+    "tr": "Doğrulama Kodu: %@",
+    "de": "Bestätigungscode: %@"
+  },
+  "Verification fingerprint: %@ — must match the code shown on the phone. Plain-text packets are rejected.": {
+    "en": "Verification fingerprint: %@ — must match the code shown on the phone. Plain-text packets are rejected.",
+    "tr": "Doğrulama Parmak İzi: %@ — Telefondaki kodla birebir aynı olmalıdır. Düz metin paketler reddedilir.",
+    "de": "Prüf-Fingerabdruck: %@ — muss mit dem Code auf dem Telefon übereinstimmen. Unverschlüsselte Pakete werden abgelehnt."
+  },
+  "Video streams end-to-end encrypted over local Wi-Fi.": {
+    "en": "Video streams end-to-end encrypted over local Wi-Fi.",
+    "tr": "Görüntü yerel Wi-Fi üzerinden uçtan uca şifreli akar.",
+    "de": "Das Video wird Ende-zu-Ende-verschlüsselt über das lokale WLAN gestreamt."
+  },
+  "Voicemail": {
+    "en": "Voicemail",
+    "tr": "Sesli mesaj",
+    "de": "Sprachmailbox"
+  },
+  "Volume Down": {
+    "en": "Volume Down",
+    "tr": "Sesi Kıs",
+    "de": "Leiser"
+  },
+  "Volume Up": {
+    "en": "Volume Up",
+    "tr": "Sesi Aç",
+    "de": "Lauter"
+  },
+  "Waiting": {
+    "en": "Waiting",
+    "tr": "Bekliyor",
+    "de": "Wartet"
+  },
+  "Waiting for confirmation on phone": {
+    "en": "Waiting for confirmation on phone",
+    "tr": "Telefonda onay bekleniyor",
+    "de": "Wartet auf Bestätigung auf dem Telefon"
+  },
+  "Waiting for contacts": {
+    "en": "Waiting for contacts",
+    "tr": "Rehber bekleniyor",
+    "de": "Wartet auf Kontakte"
+  },
+  "Waiting for the 'Update' confirmation on the phone": {
+    "en": "Waiting for the 'Update' confirmation on the phone",
+    "tr": "Telefonda 'Güncelle' onayı bekleniyor",
+    "de": "Warte auf die „Aktualisieren“-Bestätigung auf dem Telefon"
+  },
+  "Waiting for the encrypted session — connect to your phone first": {
+    "en": "Waiting for the encrypted session — connect to your phone first",
+    "tr": "Şifreli oturum bekleniyor — önce telefona bağlanın",
+    "de": "Warte auf die verschlüsselte Sitzung — verbinde zuerst dein Telefon"
+  },
+  "Wi-Fi": {
+    "en": "Wi-Fi",
+    "tr": "Wi-Fi",
+    "de": "WLAN"
+  },
+  "Wi-Fi connection lost": {
+    "en": "Wi-Fi connection lost",
+    "tr": "Wi-Fi bağlantısı koptu",
+    "de": "WLAN-Verbindung verloren"
+  },
+  "Wi-Fi test failed — Bluetooth fallback active": {
+    "en": "Wi-Fi test failed — Bluetooth fallback active",
+    "tr": "Wi-Fi testi başarısız — Bluetooth yedek aktif",
+    "de": "WLAN-Test fehlgeschlagen — Bluetooth-Ausweichweg aktiv"
+  },
+  "Wi-Fi unreachable (different network or firewall) — Bluetooth fallback active": {
+    "en": "Wi-Fi unreachable (different network or firewall) — Bluetooth fallback active",
+    "tr": "Wi-Fi'a erişilemedi (farklı ağ veya güvenlik duvarı) — Bluetooth yedek aktif",
+    "de": "WLAN nicht erreichbar (anderes Netzwerk oder Firewall) — Bluetooth-Ausweichweg aktiv"
+  },
+  "Window": {
+    "en": "Window",
+    "tr": "Pencere",
+    "de": "Fenster"
+  },
+  "Write a reply…": {
+    "en": "Write a reply…",
+    "tr": "Yanıt yazın…",
+    "de": "Antwort schreiben…"
+  },
+  "Yesterday": {
+    "en": "Yesterday",
+    "tr": "Dün",
+    "de": "Gestern"
+  },
+  "Your message…": {
+    "en": "Your message…",
+    "tr": "Mesajınız…",
+    "de": "Deine Nachricht…"
+  },
+  "Your phone is ringing": {
+    "en": "Your phone is ringing",
+    "tr": "Telefonunuz çalıyor",
+    "de": "Dein Telefon klingelt"
+  },
+  "Your reply…": {
+    "en": "Your reply…",
+    "tr": "Yanıtınız…",
+    "de": "Deine Antwort…"
+  },
+  "Zoom": {
+    "en": "Zoom",
+    "tr": "Büyüt/Küçült",
+    "de": "Zoomen"
+  },
+  "invalid packet": {
+    "en": "invalid packet",
+    "tr": "geçersiz paket",
+    "de": "ungültiges Paket"
+  },
+  "received": {
+    "en": "received",
+    "tr": "alındı",
+    "de": "empfangen"
+  },
+  "sent": {
+    "en": "sent",
+    "tr": "gönderildi",
+    "de": "gesendet"
+  },
+  "unknown reason": {
+    "en": "unknown reason",
+    "tr": "bilinmeyen sebep",
+    "de": "unbekannter Grund"
+  },
+  "NSBluetoothAlwaysUsageDescription": {
+    "en": "PocketBridge connects to your Android phone over Bluetooth to sync notifications, messages, calls, clipboard and files.",
+    "tr": "PocketBridge, bildirimleri, mesajları, aramaları, panoyu ve dosyaları eşitlemek için Bluetooth üzerinden Android telefonunuza bağlanır.",
+    "de": "PocketBridge verbindet sich über Bluetooth mit deinem Android-Telefon, um Benachrichtigungen, Nachrichten, Anrufe, Zwischenablage und Dateien abzugleichen."
+  }
+}

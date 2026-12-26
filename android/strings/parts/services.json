@@ -1,0 +1,132 @@
+{
+  "svc_update_perm_title": {
+    "en": "Permission needed to update",
+    "tr": "Güncelleme için izin gerekli",
+    "de": "Berechtigung für das Update erforderlich"
+  },
+  "svc_update_perm_text": {
+    "en": "Open PocketBridge and grant Permissions → App update permission.",
+    "tr": "PocketBridge'i açıp İzinler → Uygulama güncelleme iznini verin.",
+    "de": "Öffne PocketBridge und erteile unter Berechtigungen die „Berechtigung für App-Updates“."
+  },
+  "svc_update_ready_title": {
+    "en": "PocketBridge update ready",
+    "tr": "PocketBridge güncellemesi hazır",
+    "de": "PocketBridge-Update bereit"
+  },
+  "svc_update_ready_tap": {
+    "en": "Tap to install.",
+    "tr": "Kurmak için dokunun.",
+    "de": "Zum Installieren tippen."
+  },
+  "svc_update_ready_update": {
+    "en": "Tap to install, then tap 'Update'.",
+    "tr": "Kurmak için dokunun, sonra 'Güncelle'.",
+    "de": "Zum Installieren tippen, dann auf 'Aktualisieren' tippen."
+  },
+  "svc_update_not_confirmed": {
+    "en": "It was not confirmed on the phone.",
+    "tr": "Telefonda onaylanmadı.",
+    "de": "Es wurde auf dem Smartphone nicht bestätigt."
+  },
+  "svc_update_channel": {
+    "en": "PocketBridge updates",
+    "tr": "PocketBridge güncellemeleri",
+    "de": "PocketBridge-Updates"
+  },
+  "svc_mirror_notif_title": {
+    "en": "PocketBridge screen mirroring",
+    "tr": "PocketBridge Ekran Yansıtma",
+    "de": "PocketBridge-Bildschirmspiegelung"
+  },
+  "svc_mirror_notif_text": {
+    "en": "The screen is being streamed to the Mac, encrypted.",
+    "tr": "Ekran Mac'e şifreli olarak aktarılıyor",
+    "de": "Der Bildschirm wird verschlüsselt an den Mac übertragen."
+  },
+  "svc_screen_share_cancelled": {
+    "en": "Screen sharing cancelled.",
+    "tr": "Ekran paylaşımı iptal edildi.",
+    "de": "Bildschirmfreigabe abgebrochen."
+  },
+  "svc_tile_connected": {
+    "en": "Connected",
+    "tr": "Bağlı",
+    "de": "Verbunden"
+  },
+  "svc_tile_disconnected": {
+    "en": "Not connected",
+    "tr": "Bağlı değil",
+    "de": "Nicht verbunden"
+  },
+  "svc_not_connected": {
+    "en": "PocketBridge is not connected to the Mac.",
+    "tr": "PocketBridge Mac'e bağlı değil.",
+    "de": "PocketBridge ist nicht mit dem Mac verbunden."
+  },
+  "svc_clip_image_sending": {
+    "en": "Sending image to the Mac.",
+    "tr": "Görüntü Mac'e gönderiliyor.",
+    "de": "Bild wird an den Mac gesendet."
+  },
+  "svc_clip_image_from_mac": {
+    "en": "This image already came from the Mac.",
+    "tr": "Bu görüntü zaten Mac'ten geldi.",
+    "de": "Dieses Bild stammt bereits vom Mac."
+  },
+  "svc_clip_no_text": {
+    "en": "No text on the clipboard to send.",
+    "tr": "Panoda gönderilecek metin yok.",
+    "de": "Kein Text in der Zwischenablage zum Senden."
+  },
+  "svc_clip_text_sent": {
+    "en": "Clipboard sent to the Mac.",
+    "tr": "Pano Mac'e gönderildi.",
+    "de": "Zwischenablage an den Mac gesendet."
+  },
+  "svc_clip_text_too_long": {
+    "en": "This text is too long to send (more than 65,536 characters).",
+    "tr": "Bu metin göndermek için çok uzun (65.536 karakterden fazla).",
+    "de": "Dieser Text ist zu lang zum Senden (mehr als 65.536 Zeichen)."
+  },
+  "svc_clip_image_not_sent": {
+    "en": "The image could not be sent. The event log says why.",
+    "tr": "Görsel gönderilemedi. Nedeni olay günlüğünde yazıyor.",
+    "de": "Das Bild konnte nicht gesendet werden. Der Grund steht im Ereignisprotokoll."
+  },
+  "svc_call_failed": {
+    "en": "Could not start the call.",
+    "tr": "Arama başlatılamadı.",
+    "de": "Anruf konnte nicht gestartet werden."
+  },
+  "svc_link_failed": {
+    "en": "Could not open the link.",
+    "tr": "Link açılamadı.",
+    "de": "Link konnte nicht geöffnet werden."
+  },
+  "svc_share_file_sending": {
+    "en": "Sending file to the Mac...",
+    "tr": "Dosya Mac'e gönderiliyor...",
+    "de": "Datei wird an den Mac gesendet..."
+  },
+  "svc_share_link_opening": {
+    "en": "Opening the link on the Mac...",
+    "tr": "Link Mac'te açılıyor...",
+    "de": "Link wird auf dem Mac geöffnet..."
+  },
+  "svc_share_copied": {
+    "en": "Copied to the Mac clipboard.",
+    "tr": "Mac panosuna kopyalandı.",
+    "de": "In die Mac-Zwischenablage kopiert."
+  },
+  "svc_camera_open_failed": {
+    "en": "Could not open the camera.",
+    "tr": "Kamera açılamadı.",
+    "de": "Kamera konnte nicht geöffnet werden."
+  },
+  "svc_photo_sending": {
+    "en": "Sending photo to the Mac...",
+    "tr": "Fotoğraf Mac'e gönderiliyor...",
+    "de": "Foto wird an den Mac gesendet..."
+  }
+}

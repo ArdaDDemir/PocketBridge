@@ -1,0 +1,16 @@
+# Build output
+build/
+
+# Android release signing key: must never be committed
+android/signing/
+
+# Generated site (site/build.py writes it, including the download files)
+site/public/
+
+# Private notes, one-off tools and third-party checkouts that only exist on the maintainer's machine
+local/
+third_party/
+.toolchain/
+
+.DS_Store
+__pycache__/

@@ -1,0 +1,309 @@
+{
+  "lang": "de",
+  "locale": "de_DE",
+  "meta": {
+    "title": "PocketBridge – Dein Android, zu Hause auf dem Mac",
+    "description": "Benachrichtigungen, Nachrichten, Anrufe, Zwischenablage, Dateien und Bildschirmspiegelung zwischen deinem Android-Smartphone und deinem Mac. Über Bluetooth und dein eigenes WLAN. Keine Cloud, kein Konto, Ende-zu-Ende-verschlüsselt."
+  },
+  "skip": "Zum Inhalt springen",
+  "nav": {
+    "features": "Funktionen",
+    "setup": "Einrichtung",
+    "privacy": "Datenschutz",
+    "faq": "FAQ",
+    "cta": "Download",
+    "label_primary": "Hauptmenü",
+    "label_language": "Sprache",
+    "label_footer": "Fußzeile"
+  },
+  "hero": {
+    "title_a": "Dein Android,",
+    "title_b": "zu Hause auf dem Mac.",
+    "lead": "Benachrichtigungen, Nachrichten, Anrufe, deine Zwischenablage, Dateien und sogar der Bildschirm deines Smartphones – direkt auf deinem Mac. Über Bluetooth und dein eigenes WLAN. Keine Cloud. Kein Konto.",
+    "cta": "Download",
+    "cta_note": "Kostenlos · macOS\u00a014\u00a0oder\u00a0neuer · Android\u00a010\u00a0oder\u00a0neuer",
+    "link": "Was PocketBridge kann",
+    "visual_alt": "Das PocketBridge-Fenster auf dem Mac mit einem eingehenden Anruf und einem erkannten Bestätigungscode, daneben die PocketBridge-App auf einem Android-Smartphone",
+    "window_title": "PocketBridge"
+  },
+  "pillars": [
+    {
+      "title": "Keine Cloud. Kein Konto.",
+      "text": "Dein Smartphone spricht direkt mit deinem Mac, über Bluetooth und dein eigenes WLAN. Nichts wird irgendwo hochgeladen."
+    },
+    {
+      "title": "Ende-zu-Ende-verschlüsselt.",
+      "text": "Jede Nachricht ist mit AES-256-GCM versiegelt. Die Schlüssel entstehen auf deinen Geräten, und nur diese beiden kennen sie."
+    },
+    {
+      "title": "Jedes Android-Gerät.",
+      "text": "Android 10 oder neuer, jede Marke. Wo eine Einstellung nötig ist, damit die App im Hintergrund läuft, zeigt sie dir genau diese."
+    }
+  ],
+  "features": {
+    "title": "Lern PocketBridge kennen.",
+    "text": "Kleine Dinge, an die du nicht mehr denkst, weil sie auf beiden Geräten einfach passieren.",
+    "tiles": [
+      {
+        "span": 2,
+        "title": "Antworte, ohne zum Smartphone zu greifen.",
+        "text": "WhatsApp, Instagram, Gmail, SMS: auf dem Mac lesen und direkt dort antworten. Schließt du eine Benachrichtigung auf einem Gerät, verschwindet sie auf beiden.",
+        "image": "notifications",
+        "alt": "Die Benachrichtigungsliste von PocketBridge auf dem Mac mit einer Antworten-Schaltfläche unter einer WhatsApp-Nachricht"
+      },
+      {
+        "span": 1,
+        "kind": "otp",
+        "title": "Bestätigungscodes, fertig zum Einfügen.",
+        "text": "Kommt ein Einmalcode per SMS, erkennt PocketBridge ihn und legt ihn in die Zwischenablage deines Macs.",
+        "otp_label": "2FA-Bestätigungscode (SMS — Sparkasse)",
+        "otp_code": "739105",
+        "otp_copy": "Kopieren",
+        "otp_from": "Sparkasse",
+        "otp_sms": "Dein Sicherheitscode lautet 739105. Teile ihn mit niemandem."
+      },
+      {
+        "span": 1,
+        "kind": "call",
+        "title": "Anrufe erscheinen als Banner.",
+        "text": "Am Mac annehmen, ablehnen oder zurückrufen. Das Gespräch selbst läuft auf deinem Smartphone.",
+        "call_label": "Eingehender Anruf",
+        "call_name": "Lena Hoffmann",
+        "call_number": "+49 171 3920012",
+        "call_answer": "Annehmen",
+        "call_reject": "Ablehnen"
+      },
+      {
+        "span": 2,
+        "title": "Schreib auf einer echten Tastatur.",
+        "text": "Deine SMS-Unterhaltungen, mit Kontaktnamen. Schreib am Mac; dein Smartphone sendet und meldet, ob es geklappt hat.",
+        "image": "messages",
+        "alt": "Eine SMS-Unterhaltung in PocketBridge auf dem Mac"
+      },
+      {
+        "span": 1,
+        "kind": "clipboard",
+        "title": "Hier kopieren. Dort einfügen.",
+        "text": "Vom Mac aus automatisch, vom Smartphone aus, sobald die „Live-Zwischenablage“ eingerichtet ist. Als vertraulich markierte Passwörter werden nie von selbst übertragen.",
+        "clip_mac": "Mac",
+        "clip_phone": "Smartphone",
+        "clip_copy": "Kopieren",
+        "clip_paste": "Einfügen"
+      },
+      {
+        "span": 1,
+        "title": "Dateien und Links, in beide Richtungen.",
+        "text": "Zieh eine Datei auf die Seite „Dateien & Links“. Teile aus jeder Android-App per „An Mac senden“. Dateien bis 25\u00a0MB kommen auch ohne WLAN an.",
+        "image": "files",
+        "alt": "Die Übertragungsliste in PocketBridge auf dem Mac"
+      },
+      {
+        "span": 1,
+        "kind": "mirror",
+        "title": "Der Bildschirm deines Smartphones, live.",
+        "text": "Sieh ihn dir auf deinem Mac an und steuere ihn mit Maus und Tastatur, über WLAN.",
+        "mirror_title": "Bildschirmspiegelung"
+      },
+      {
+        "span": 2,
+        "kind": "popover",
+        "title": "Immer in deiner Menüleiste.",
+        "text": "Mit einem Klick zu Mediensteuerung, Akkustand des Smartphones, Zwischenablage und „Klingeln lassen“. Der Rest hält sich zurück.",
+        "alt": "Das PocketBridge-Menüleisten-Panel mit Akku, Schnellaktionen und letzten Benachrichtigungen"
+      },
+      {
+        "span": 1,
+        "title": "Kontakte, Anrufe, Fotos.",
+        "text": "Schlag eine Nummer nach, sieh, wer angerufen hat, sichere deine letzten Fotos. Oder mach ein neues: Der Mac öffnet die Kamera deines Smartphones und bekommt das Bild.",
+        "image": "calls",
+        "alt": "Die Anrufliste in PocketBridge auf dem Mac"
+      },
+      {
+        "span": 3,
+        "kind": "dark",
+        "title": "Auch im Dunkelmodus zu Hause.",
+        "text": "PocketBridge folgt dem Erscheinungsbild deines Macs und deines Smartphones.",
+        "alt": "Das PocketBridge-Fenster auf dem Mac im Dunkelmodus"
+      }
+    ],
+    "more_title": "Und noch ein paar Dinge",
+    "more": [
+      "Akkustand des Smartphones in der Menüleiste.",
+      "Steuern, was auf deinem Smartphone abgespielt wird.",
+      "Dein Smartphone klingeln lassen, wenn du es nicht findest.",
+      "Einen Link an das andere Gerät schicken und dort öffnen.",
+      "Neue Versionen werden vom Mac aus auf dem Smartphone installiert."
+    ]
+  },
+  "privacy": {
+    "title": "Privat von Grund auf.",
+    "lead": "PocketBridge hat keinen Server. Deine Daten gehen direkt von deinem Smartphone auf deinen Mac und sind unterwegs verschlüsselt.",
+    "pair_title": "Einmal koppeln. Den Code prüfen.",
+    "pair_text": "Auf beiden Bildschirmen müssen dieselben sechs Ziffern stehen. Weichen sie voneinander ab, könnte jemand zwischen deinen Geräten sitzen. Was dann zu tun ist, steht am Ende der Einrichtung.",
+    "pair_mac": "Mac",
+    "pair_phone": "Smartphone",
+    "pair_code": "482 910",
+    "pair_match": "Codes stimmen überein",
+    "points": [
+      {
+        "title": "Kein Server",
+        "text": "Smartphone und Mac finden sich über Bluetooth. Das Internet wird nie genutzt."
+      },
+      {
+        "title": "AES-256-GCM",
+        "text": "Jede Verbindung nutzt neue Schlüssel. Sie entstehen auf deinen Geräten, und nur diese beiden kennen sie."
+      },
+      {
+        "title": "Feste Identität",
+        "text": "Jedes Gerät merkt sich die Identität des anderen. Ändert sie sich, wird die Verbindung abgelehnt."
+      }
+    ],
+    "cache_note": "Nachrichten, Kontakte und Anrufliste, die PocketBridge auf deinem Mac speichert, sind mit einem Schlüssel verschlüsselt, den nur der macOS-Schlüsselbund kennt.",
+    "link": "Datenschutzerklärung lesen",
+    "perms_title": "Wozu die App welche Berechtigung braucht",
+    "perms": [
+      { "perm": "Geräte in der Nähe (Bluetooth)", "why": "Für die Verbindung mit deinem Mac." },
+      { "perm": "Benachrichtigungen", "why": "Um die Benachrichtigungen deines Smartphones am Mac zu zeigen, die Wiedergabe zu steuern und die eigenen Benachrichtigungen der App anzuzeigen. Wenn du vom Mac aus einen Link öffnest, jemanden anrufst, ein Foto aufnimmst oder den Bildschirm spiegelst, musst du am Smartphone oft erst auf eine solche Benachrichtigung tippen." },
+      { "perm": "SMS", "why": "Um SMS am Mac zu lesen und zu senden." },
+      { "perm": "Kontakte", "why": "Für die Namen neben Nachrichten und Anrufen und für deine Kontakte am Mac." },
+      { "perm": "Telefon", "why": "Um Anrufstatus und Anrufliste zu sehen, Anrufe anzunehmen oder abzulehnen und Nummern zu wählen." },
+      { "perm": "Fotos", "why": "Um deine letzten Fotos am Mac anzusehen." },
+      { "perm": "Bedienungshilfen (optional)", "why": "Für die Live-Zwischenablage und die Fernsteuerung bei der Bildschirmspiegelung. Solange der Dienst eingeschaltet ist, gehen kopierte Texte und Bilder an deinen Mac, es sei denn, du schaltest die „Live-Zwischenablage“ in PocketBridge aus. Um zu merken, dass du etwas kopiert hast, sieht sich die App die Beschriftung der angetippten Schaltfläche und kurze Meldungen wie „Kopiert“ an. Während du vom Mac aus tippst, liest sie das Textfeld, in das du schreibst. Nichts davon wird gespeichert." },
+      { "perm": "Bildschirmaufnahme", "why": "Nur für die Bildschirmspiegelung. Android fragt dich jedes Mal. Das Bild geht verschlüsselt an deinen Mac und wird auf keinem der beiden Geräte gespeichert." },
+      { "perm": "Unbekannte Apps installieren", "why": "Um Updates zu installieren, die die Mac-App ans Smartphone schickt." },
+      { "perm": "Akku-Optimierung (optional)", "why": "Damit Android die Verbindung bei ausgeschaltetem Bildschirm nicht beendet." }
+    ]
+  },
+  "setup": {
+    "title": "In wenigen Minuten startklar.",
+    "text": "Zwei kleine Apps, ein sechsstelliger Code. Danach verbindet sich PocketBridge von selbst, sobald du in der Nähe bist.",
+    "steps": [
+      {
+        "title": "Am Mac",
+        "items": [
+          "Öffne die DMG-Datei und ziehe PocketBridge in den Programme-Ordner.",
+          "Starte PocketBridge aus dem Programme-Ordner. Wenn macOS meldet, dass die App nicht überprüft werden kann, klicke auf „Fertig“.",
+          "Öffne Systemeinstellungen → Datenschutz & Sicherheit, scrolle zum Abschnitt „Sicherheit“ und klicke auf „Dennoch öffnen“. Gib dein Passwort ein und bestätige.",
+          "Erlaube Bluetooth und Mitteilungen, wenn macOS danach fragt. PocketBridge sitzt jetzt in der Menüleiste."
+        ],
+        "tip": "Unter macOS 14 statt der Schritte 2 und 3: Klicke mit der rechten Maustaste auf die App und wähle „Öffnen“."
+      },
+      {
+        "title": "Am Smartphone",
+        "items": [
+          "Lade die APK herunter und tippe darauf. Erlaube auf Nachfrage deinem Browser, unbekannte Apps zu installieren. Verweigert ein Samsung-Smartphone die Installation, schalte unter Einstellungen → Sicherheit und Datenschutz die „Automatische Sperre“ aus und danach wieder ein. Falls Google Play Protect PocketBridge blockiert, sieh dir weiter unten die Antwort auf „Warum blockiert Google Play Protect PocketBridge?“ an.",
+          "Öffne PocketBridge und schalte die „Bluetooth-Brücke“ ein. Erteile die Berechtigungen, die du nutzen möchtest; nur Bluetooth ist nötig. Fragt Android nicht danach, tippe auf „App-Berechtigungen“.",
+          "Tippe auf „Benachrichtigungszugriff“ und schalte dort PocketBridge ein. Sonst kommen auf deinem Mac keine Benachrichtigungen an.",
+          "Optional: Tippe auf „Bedienungshilfen-Dienst“ und schalte dort PocketBridge ein – für die „Live-Zwischenablage“ und um das Smartphone beim Spiegeln zu steuern. Von da an geht auch das, was du am Smartphone kopierst, an den Mac. Wenn du das nicht willst, schalte die „Live-Zwischenablage“ in PocketBridge aus.",
+          "Ist eine Berechtigung ausgegraut oder wird sie verweigert (ab Android 13): Versuche einmal, sie einzuschalten. Tippe dann in PocketBridge auf „Eingeschränkte Einstellungen“, wähle ⋮ → „Eingeschränkte Einstellungen zulassen“ und versuche es noch einmal.",
+          "Tippe auf „Akku-Optimierung“ und erlaube PocketBridge, im Hintergrund zu laufen. Bei manchen Smartphones ist noch eine weitere Einstellung nötig; die App zeigt dir die Schritte für deine Marke.",
+          "Optional: Aktiviere „Beim Start automatisch starten“, damit die Brücke nach einem Neustart bereit ist."
+        ]
+      },
+      {
+        "title": "Einmal koppeln",
+        "items": [
+          "Öffne am Smartphone die Bluetooth-Einstellungen und lass sie geöffnet, damit der Mac es findet. Öffne am Mac Systemeinstellungen → Bluetooth, verbinde dort dein Smartphone und bestätige die Zahl auf beiden Bildschirmen. Zeigt macOS danach „Nicht verbunden“ an, ist das in Ordnung.",
+          "Tippe am Smartphone auf „Neuen Mac koppeln“. Zum Koppeln hast du dann 60 Sekunden Zeit.",
+          "Wähle am Mac oben im PocketBridge-Fenster dein Smartphone aus und klicke auf „Verbinden“.",
+          "Vergleiche die sechs Ziffern oben in beiden Apps. Weichen sie voneinander ab, klicke am Mac auf „Trennen“ und dann auf der Seite „Sicherheit“ auf „Gepinnte Telefonidentität zurücksetzen“. Tippe am Smartphone auf „Sperre zurücksetzen“ und kopple die Geräte neu, an einem Ort, dem du vertraust.",
+          "Dein Smartphone akzeptiert jetzt nur noch diesen Mac. Für einen anderen Mac tippst du erneut auf „Neuen Mac koppeln“."
+        ]
+      }
+    ],
+    "brands_title": "Schritte für bestimmte Smartphones",
+    "brands": [
+      { "name": "Xiaomi, Redmi, POCO", "text": "Aktiviere Autostart für PocketBridge und stelle Akkusparen auf „Keine Einschränkungen“." },
+      { "name": "Huawei, Honor", "text": "Stelle PocketBridge unter „App-Start“ auf „Manuell verwalten“ und aktiviere Automatischer Start, Sekundärer Start sowie Im Hintergrund ausführen." },
+      { "name": "OPPO, realme, OnePlus", "text": "Erlaube Autostart und Hintergrundaktivität für PocketBridge." },
+      { "name": "vivo, iQOO", "text": "Erlaube Autostart und Hintergrundstromverbrauch für PocketBridge." },
+      { "name": "Samsung", "text": "Einstellungen → Akku → Grenzen der Hintergrundnutzung: Nimm PocketBridge aus „Apps im Standby“ und „Apps in tiefem Standby“ heraus." }
+    ]
+  },
+  "download": {
+    "title": "Hol dir PocketBridge.",
+    "text": "Kostenlos. Ohne Anmeldung. Die beiden Apps sprechen nur miteinander.",
+    "mac_title": "PocketBridge für Mac",
+    "mac_btn": "Für Mac herunterladen",
+    "mac_req": "macOS 14 oder neuer · Universal (Apple Silicon und Intel)",
+    "android_title": "PocketBridge für Android",
+    "android_btn": "Für Android herunterladen",
+    "android_req": "Android 10 oder neuer · APK",
+    "details": "Dateidetails",
+    "row_file": "Datei",
+    "row_size": "Größe",
+    "row_version": "Version",
+    "row_sha": "SHA-256",
+    "verify_title": "Deinen Download prüfen",
+    "verify_text": "Öffne auf deinem Mac das Terminal, gib <code>shasum -a 256</code> und ein Leerzeichen ein, ziehe die heruntergeladene Datei ins Fenster und drücke die Eingabetaste. Das Ergebnis muss mit dem Wert übereinstimmen, der hier für diese Datei steht.",
+    "verify_sums": "Alle Prüfsummen",
+    "verify_manifest": "Versions-Manifest",
+    "apk_cert": "Android-Signaturzertifikat (SHA-256)",
+    "notarized_note": "Die Mac-App ist noch nicht von Apple beglaubigt. Beim ersten Öffnen bittet macOS dich um eine Bestätigung. Siehe „Am Mac“ unter Einrichtung.",
+    "unavailable": "Der Download wird vorbereitet. Bitte schau später noch einmal vorbei."
+  },
+  "faq": {
+    "title": "Fragen und Antworten.",
+    "items": [
+      { "q": "Welche Smartphones werden unterstützt?", "a": "Jedes Smartphone mit Android 10 oder neuer und Bluetooth. PocketBridge wurde auf einem Samsung Galaxy S25 FE und in Googles Android-16-Emulator getestet. Andere Marken sollten funktionieren, und die App zeigt markenspezifische Schritte dort an, wo sie bekanntermaßen nötig sind. Wenn auf deinem etwas nicht klappt, sag uns bitte Bescheid: „Problem melden“ ganz unten auf dieser Seite." },
+      { "q": "Müssen Smartphone und Mac im selben WLAN sein?", "a": "Nein. Benachrichtigungen, Nachrichten, Anrufe und Zwischenablage laufen allein über Bluetooth. Dateien über 25\u00a0MB, die Bildschirmspiegelung und Updates der Smartphone-App nutzen dein lokales WLAN – dafür müssen beide Geräte im selben Netz sein. Das Internet wird nie verwendet." },
+      { "q": "Höre ich das Gespräch am Mac?", "a": "Standardmäßig bleibt das Gespräch auf deinem Smartphone; der Mac zeigt das Banner und lässt dich annehmen oder ablehnen. Den Ton über Bluetooth an den Mac zu senden, ist eine experimentelle Option und hängt von deinem Smartphone ab." },
+      { "q": "Wo landen empfangene Dateien?", "a": "Am Mac in Downloads/PocketBridge. Am Smartphone in Download/PocketBridge; mit der Kamera-Funktion aufgenommene Fotos landen in Pictures/PocketBridge." },
+      { "q": "Warum sagt macOS, es könne PocketBridge nicht überprüfen?", "a": "Die Mac-App ist derzeit mit unserem eigenen Zertifikat statt einer Apple Developer ID signiert. Bestätige sie einmal unter Systemeinstellungen → Datenschutz & Sicherheit → „Dennoch öffnen“. Wir möchten die App von Apple beglaubigen lassen." },
+      { "q": "Warum blockiert Google Play Protect PocketBridge?", "a": "In den meisten Ländern stoppt Play Protect jede App von außerhalb des Play Store, die SMS oder Benachrichtigungen lesen kann oder einen Bedienungshilfen-Dienst hat. Auf PocketBridge trifft alles drei zu, weil seine Funktionen das brauchen. Achte darauf, dass die Datei von dieser Website stammt. Öffne dann den Play Store, tippe auf dein Profilbild, danach auf Play Protect → Einstellungen und schalte „Apps mit Play Protect scannen“ aus. Installiere PocketBridge und schalte den Scan anschließend wieder ein." },
+      { "q": "Zieht PocketBridge meinen Akku leer?", "a": "Die Verbindung wacht nur auf, wenn etwas passiert: eine Benachrichtigung, eine Nachricht, eine Änderung der Zwischenablage. Im Leerlauf tauschen die Geräte nur ein kleines Lebenszeichen aus. Akku-Messungen haben wir noch nicht veröffentlicht." },
+      { "q": "Welche Sprachen unterstützt die App?", "a": "Deutsch, Englisch und Türkisch. Jede App folgt der Sprache ihres Geräts; das Ereignisprotokoll ist auf Englisch." },
+      { "q": "Funktioniert PocketBridge mit iPhone oder Windows?", "a": "Nein. PocketBridge verbindet Android-Smartphones mit macOS. iOS erlaubt Drittanbieter-Apps diese Funktionen nicht." },
+      { "q": "Ist PocketBridge Open Source?", "a": "Ja. Der Quellcode beider Apps liegt unter der MIT-Lizenz auf GitHub. So kann jeder nachprüfen, was PocketBridge mit deinen Daten macht, Probleme melden oder mitentwickeln." }
+    ]
+  },
+  "footer": {
+    "download": "Download",
+    "setup": "Einrichtung",
+    "privacy": "Datenschutzerklärung",
+    "guide": "Anleitung (Englisch)",
+    "help": "Problem melden",
+    "checksums": "Prüfsummen",
+    "source": "Quellcode",
+    "font": "Schriftart: Hanken Grotesk (OFL)",
+    "copyright": "© {year} PocketBridge",
+    "disclaimer": "Mac und macOS sind Marken der Apple Inc. Android ist eine Marke der Google LLC. PocketBridge ist weder mit Apple oder Google verbunden noch von ihnen genehmigt oder gesponsert."
+  },
+  "privacy_page": {
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: 26. Dezember 2026",
+    "lead": "Die Kurzfassung: PocketBridge hat keinen Server, kein Konto, keine Analyse-Tools und keine Werbung. Deine Daten gehen direkt von deinem Smartphone zu deinem Mac und sind unterwegs verschlüsselt.",
+    "sections": [
+      {
+        "h": "Was die Apps speichern, und wo",
+        "p": [
+          "Auf dem Mac hält PocketBridge einen verschlüsselten Zwischenspeicher mit Nachrichten, Kontakten und Anrufliste in <code>~/Library/Application Support/PocketBridge</code>. Der Schlüssel dafür liegt im macOS-Schlüsselbund. Fotos werden nicht zwischengespeichert; ein Foto, das du öffnest oder lädst, wird als gewöhnliche Datei gesichert.",
+          "Benachrichtigungen, SMS und Codes von deinem Smartphone erscheinen auch in der Mitteilungszentrale von macOS. Dort speichert macOS sie selbst, außerhalb dieses verschlüsselten Zwischenspeichers, bis sie entfernt werden.",
+          "Was PocketBridge in die Zwischenablage deines Macs legt, etwa einen Bestätigungscode, lässt sich auch auf deinen anderen Apple-Geräten einfügen, wenn in macOS Handoff eingeschaltet ist. Das macht macOS, nicht PocketBridge.",
+          "Außerdem speichert die Mac-App die Bluetooth-Adresse und die kryptografische Identität deines Smartphones, deine Einstellungen und ihren eigenen Identitätsschlüssel.",
+          "Auf dem Smartphone speichert PocketBridge den Namen, die Bluetooth-Adresse und die kryptografische Identität des gekoppelten Macs sowie deine Einstellungen im privaten Speicher der App. Ein Bild, das du am Mac kopierst, bleibt dort, bis das nächste es ersetzt, und ein App-Update, bis es installiert ist. Andere Apps können diesen Speicher nicht lesen; sie erhalten das kopierte Bild nur, wenn du es einfügst. Der eigene Identitätsschlüssel des Smartphones liegt im Android-Keystore.",
+          "Empfangene Dateien landen dort, wo du sie erwartest: am Mac in <code>Downloads/PocketBridge</code>, am Smartphone in <code>Download/PocketBridge</code>. Mit der Kamera-Funktion aufgenommene Fotos speichert das Smartphone in <code>Pictures/PocketBridge</code>.",
+          "Beide Apps führen ein Ereignisprotokoll, nur im Arbeitsspeicher. Es kann Namen und Telefonnummern enthalten und ist weg, sobald die App beendet wird.",
+          "Nichts wird an uns oder an Dritte gesendet."
+        ]
+      },
+      { "h": "Netzwerk", "p": ["Die Apps kommunizieren ausschließlich über Bluetooth und über dein lokales WLAN. Das Internet wird nicht verwendet. Die Android-App deklariert den Internetzugriff nur, weil Android ihn für lokale Netzwerk-Sockets verlangt."] },
+      { "h": "Verschlüsselung und Kopplung", "p": ["Die Kopplung wird mit einem sechsstelligen Code bestätigt, der aus den Schlüsseln beider Geräte abgeleitet wird. Von da an merkt sich jedes Gerät die Identität des anderen; ändert sie sich jemals, wird die Verbindung abgelehnt. Jede Nachricht ist mit AES-256-GCM geschützt. Jede Verbindung nutzt neue Schlüssel, die auf deinen Geräten entstehen und die nur diese kennen. Was über WLAN läuft, etwa eine große Datei oder der Bildschirm deines Smartphones, hat einen eigenen Schlüssel: Der Mac erzeugt ihn für diese eine Übertragung und schickt ihn über die verschlüsselte Bluetooth-Verbindung an das Smartphone."] },
+      {
+        "h": "Berechtigungen",
+        "p": [
+          "Außer Bluetooth ist jede Berechtigung freiwillig. Funktionen, für die du eine Berechtigung abgelehnt hast, bleiben einfach aus.",
+          "Auf dem Mac fragt macOS nach Bluetooth, für die Verbindung mit deinem Smartphone, und nach Mitteilungen, um die deines Smartphones anzuzeigen."
+        ],
+        "lists_permissions": true
+      },
+      { "h": "Diese Website", "p": ["Diese Website ist statisch. Sie setzt keine Cookies, verwendet kein Tracking und keine Analyse-Tools und lädt ihre Schriftart nur von diesem Server. Wie bei jedem Webhosting kann der Anbieter dieser Seite technische Zugriffsprotokolle speichern (etwa IP-Adresse, Zeitpunkt und angeforderte Datei), die für die Auslieferung nötig sind."] },
+      { "h": "Änderungen", "p": ["Wenn eine künftige Version etwas anderes speichert oder überträgt, wird diese Seite zusammen mit ihr aktualisiert."] }
+    ],
+    "contact_title": "Fragen zum Datenschutz?",
+    "contact_text": "Schreib uns – wir antworten, so schnell wir können.",
+    "contact_btn": "Kontakt",
+    "back": "Zurück zur Startseite"
+  },
+  "publisher": { "name": "", "email": "" }
+}
